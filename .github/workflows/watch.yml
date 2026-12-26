@@ -1,0 +1,64 @@
+name: 盯岗位
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # 每小时的07分和37分各跑一次（避开整点拥堵）
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 要做什么
+        type: choice
+        default: 正常跑一轮
+        options: [正常跑一轮, 发测试邮件, 自动找官网入口, 检查所有来源, 全部重查一遍]
+permissions:
+  contents: write
+concurrency:
+  group: watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: 取回上次的数据
+        id: restore
+        run: |
+          # 只有确认 data 分支不存在时才当作第一次运行；网络出错就停下，避免覆盖旧数据
+          code=0; git ls-remote --exit-code origin refs/heads/data || code=$?
+          if [ "$code" = "2" ]; then echo "第一次运行"; mkdir -p data; exit 0; fi
+          [ "$code" = "0" ] || exit 1
+          git fetch -q --depth=1 origin data
+          mkdir -p data && git archive FETCH_HEAD data | tar -x
+      - name: 运行
+        env:
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          case "$MODE" in
+            发测试邮件)   python -m tracker.main --testmail ;;
+            自动找官网入口) python -m tracker.discover ;;
+            检查所有来源) python -m tracker.main --check ;;
+            全部重查一遍) python -m tracker.main --all ;;
+            *)            python -m tracker.main ;;
+          esac
+      - name: 保存新找到的官网入口
+        if: inputs.mode == '自动找官网入口'
+        run: |
+          git diff --quiet config/companies.json && exit 0
+          git -c user.name=job-tracker -c user.email=job-tracker@users.noreply.github.com commit -qm "自动找到新的官网入口" config/companies.json
+          git push -q
+      - name: 存数据到 data 分支
+        if: always() && steps.restore.outcome == 'success'
+        run: |
+          [ -f data/state.json ] || exit 0
+          mkdir /tmp/out && cp -r data /tmp/out/ && cd /tmp/out
+          git init -q -b data && git add .
+          git -c user.name=job-tracker -c user.email=job-tracker@users.noreply.github.com commit -qm "$(date -u '+%F %H:%M') UTC"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data

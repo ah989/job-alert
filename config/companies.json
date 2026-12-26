@@ -1,0 +1,9930 @@
+[
+{
+"name": "海通国际",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"海通国际"
+],
+"sources": [
+{
+"board": "hti_careers",
+"host": "htisec.wd3.myworkdayjobs.com",
+"tenant": "htisec",
+"type": "workday"
+}
+]
+},
+{
+"name": "景顺 Invesco",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Invesco",
+"Invesco UK",
+"景顺"
+],
+"sources": [
+{
+"board": "IVZ",
+"host": "invesco.wd1.myworkdayjobs.com",
+"tenant": "invesco",
+"type": "workday"
+}
+]
+},
+{
+"name": "Jane Street",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Jane Street",
+"Jane Street HK",
+"Jane Street SG"
+],
+"sources": [
+{
+"type": "greenhouse",
+"board": "janestreet"
+}
+]
+},
+{
+"name": "德意志银行 Deutsche Bank",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Deutsche Bank",
+"德意志银行"
+],
+"sources": [
+{
+"board": "DBWebsite",
+"host": "db.wd3.myworkdayjobs.com",
+"tenant": "db",
+"type": "workday"
+}
+]
+},
+{
+"name": "太古集团 Swire",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港+内地",
+"feed": [
+"Swire",
+"Swire Coca-Cola 太古可口可乐",
+"Swire Pacific 太古集团",
+"太古集团"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.swire.com/en/careers/swire-summer-internship-programme"
+}
+]
+},
+{
+"name": "香港科技园公司 HKSTP",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"HKSTP",
+"HKSTP 香港科技园公司",
+"香港科技园公司"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.hkstp.org/en/talent/early-career-and-internship/hkstp-internship-programme"
+}
+]
+},
+{
+"name": "香港生产力促进局 HKPC",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"HKPC",
+"HKPC - Hong Kong Productivity Council",
+"香港生产力促进局"
+],
+"sources": [
+{
+"base": "https://careers.hkpc.org",
+"type": "successfactors"
+}
+]
+},
+{
+"name": "招银国际 CMBI",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"CMBI",
+"招银国际"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.cmbi.com.hk/zh-CN/campus"
+}
+]
+},
+{
+"name": "星展银行 DBS",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"DBS",
+"DBS Bank",
+"dbs",
+"星展银行"
+],
+"sources": [
+{
+"board": "DBS_Careers",
+"host": "dbs.wd3.myworkdayjobs.com",
+"tenant": "dbs",
+"type": "workday"
+}
+]
+},
+{
+"name": "瑞穗 Mizuho",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Mizuho",
+"Mizuho Bank",
+"mizuho",
+"瑞穗"
+],
+"sources": [
+{
+"board": "External",
+"host": "mizuhogroup.wd102.myworkdayjobs.com",
+"tenant": "mizuhogroup",
+"type": "workday"
+},
+{
+"board": "mizuhoamericas",
+"host": "mizuho.wd1.myworkdayjobs.com",
+"tenant": "mizuho",
+"type": "workday"
+}
+]
+},
+{
+"name": "彭博 Bloomberg",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Bloomberg",
+"彭博"
+],
+"sources": [
+{
+"type": "avature",
+"base": "https://bloomberg.avature.net/careers"
+}
+]
+},
+{
+"name": "富瑞 Jefferies",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Jefferies",
+"富瑞"
+],
+"sources": [
+{
+"host": "hdid.fa.us2.oraclecloud.com",
+"site": "CX_1",
+"type": "oracle"
+}
+]
+},
+{
+"name": "Tradeweb",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Tradeweb"
+],
+"sources": []
+},
+{
+"name": "渣打银行 Standard Chartered",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Standard Chartered",
+"Standard Chartered 渣打",
+"渣打银行",
+"Standard Chartered Bank"
+],
+"sources": [
+{
+"type": "sf_jobs",
+"base": "https://jobs.standardchartered.com",
+"places": [
+"Hong Kong"
+]
+}
+]
+},
+{
+"name": "法国外贸银行 Natixis",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Natixis",
+"Natixis CIB Hong Kong",
+"Natixis Corporate & Investment Banking",
+"法国外贸银行"
+],
+"sources": [
+{
+"type": "natixis"
+}
+]
+},
+{
+"name": "韦莱韬悦 WTW",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"WTW",
+"韦莱韬悦"
+],
+"sources": [
+{
+"type": "oracle",
+"host": "eedu.fa.em3.oraclecloud.com",
+"site": "CX_1003"
+}
+]
+},
+{
+"name": "AlphaSights",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"AlphaSights"
+],
+"sources": [
+{
+"type": "greenhouse",
+"board": "alphasights"
+}
+]
+},
+{
+"name": "Wizpresso 濃說",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Wizpresso",
+"Wizpresso 濃說",
+"濃說"
+],
+"sources": [
+{
+"type": "careers_page",
+"base": "https://wizpresso.careers-page.com"
+}
+]
+},
+{
+"name": "联想 Lenovo",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港+内地",
+"feed": [
+"Lenovo",
+"Lenovo 联想",
+"联想"
+],
+"sources": [
+{
+"type": "avature",
+"base": "https://jobs.lenovo.com/en_US/careers"
+}
+]
+},
+{
+"name": "海纳国际 SIG Susquehanna",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"SIG Susquehanna",
+"海纳国际"
+],
+"sources": []
+},
+{
+"name": "Schonfeld",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Schonfeld"
+],
+"sources": [
+{
+"board": "schonfeld",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Qube Research & Technologies",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Qube Research & Technologies"
+],
+"sources": [
+{
+"board": "quberesearchandtechnologies",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "DV Trading",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"DV Trading",
+"DV Trading Inc.",
+"DV Trading LLC"
+],
+"sources": [
+{
+"board": "dvtrading",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Citadel / Citadel Securities",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"CITADEL",
+"CITADEL Pacific Ltd.",
+"Citadel",
+"Citadel Securities"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.citadelsecurities.com/careers/internships/",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "纽约梅隆银行 BNY",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "香港",
+"feed": [
+"BNY",
+"纽约梅隆银行"
+],
+"sources": [
+{
+"host": "eofe.fa.us2.oraclecloud.com",
+"site": "CX_3001",
+"type": "oracle"
+}
+]
+},
+{
+"name": "巴克莱 Barclays",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Barclays",
+"巴克莱"
+],
+"sources": [
+{
+"board": "External_Career_Site_Barclays",
+"host": "barclays.wd3.myworkdayjobs.com",
+"tenant": "barclays",
+"type": "workday"
+}
+]
+},
+{
+"name": "三菱日联 MUFG",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"MUFG",
+"Mitsubishi UFJ Financial Group (MUFG)",
+"三菱日联"
+],
+"sources": [
+{
+"type": "workday",
+"host": "mufgub.wd3.myworkdayjobs.com",
+"tenant": "mufgub",
+"board": "MUFG-Careers"
+}
+]
+},
+{
+"name": "富达国际 Fidelity",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Fidelity",
+"Fidelity International",
+"Fidelity National Information Services",
+"富达国际"
+],
+"sources": [
+{
+"board": "001",
+"host": "fil.wd3.myworkdayjobs.com",
+"tenant": "fil",
+"type": "workday"
+}
+]
+},
+{
+"name": "品浩 PIMCO",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"PIMCO",
+"品浩"
+],
+"sources": [
+{
+"type": "workday",
+"host": "pimco.wd1.myworkdayjobs.com",
+"tenant": "pimco",
+"board": "pimco-careers"
+}
+]
+},
+{
+"name": "基汇资本 Gaw Capital",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Gaw Capital",
+"基汇资本"
+],
+"sources": []
+},
+{
+"name": "富卫保险 FWD",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"FWD",
+"FWD Group Management Holdings Limited",
+"FWD Insurance",
+"FWD Life Insurance Corporation",
+"FWD Life Insurance Group",
+"fwd",
+"富卫保险"
+],
+"sources": [
+{
+"board": "FWDcareersite",
+"host": "fwd.wd3.myworkdayjobs.com",
+"tenant": "fwd",
+"type": "workday"
+}
+]
+},
+{
+"name": "摩根士丹利证券（中国）",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"摩根士丹利",
+"摩根士丹利证券"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.morganstanleychina.com/people/students-and-graduates",
+"strict": 1
+}
+]
+},
+{
+"name": "汇丰中国",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"汇丰中国",
+"汇丰控股"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://campus.51job.com/hsbc/sip.html"
+},
+{
+"type": "page",
+"url": "https://campus.51job.com/hsbc",
+"strict": 1
+}
+]
+},
+{
+"name": "渣打中国",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"渣打中国"
+],
+"sources": [
+{
+"type": "sf_jobs",
+"base": "https://jobs.standardchartered.com",
+"places": [
+"China"
+]
+}
+]
+},
+{
+"name": "中信里昂 CITIC CLSA",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"CITIC CLSA",
+"中信里昂"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.clsa.com/internship-programme-2/"
+}
+]
+},
+{
+"name": "平安银行",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"平安银行"
+],
+"sources": [
+{
+"type": "pingan",
+"unit": "平安银行"
+}
+]
+},
+{
+"name": "网易互娱",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"网易互娱"
+],
+"sources": [
+{
+"type": "netease_games"
+}
+]
+},
+{
+"name": "Third Bridge 高临",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Third Bridge",
+"Third Bridge Group",
+"高临"
+],
+"sources": [
+{
+"board": "thirdbridge",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "国泰航空 Cathay Pacific",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Cathay Pacific",
+"Cathay Pacific 国泰航空",
+"国泰航空"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.cathaypacific.com/en/careers/our-teams/early-careers-students-and-graduates"
+}
+]
+},
+{
+"name": "香港赛马会 HKJC",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"HKJC",
+"香港赛马会",
+"The Hong Kong Jockey Club",
+"Hong Kong Jockey Club -THE-"
+],
+"sources": [
+{
+"type": "successfactors",
+"base": "https://careers.hkjc.com"
+},
+{
+"type": "page",
+"url": "https://careers.hkjc.com/SIP/content/How-to-Apply/?locale=en_GB"
+}
+]
+},
+{
+"name": "vivo",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"vivo"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://hr-campus.vivo.com"
+}
+]
+},
+{
+"name": "南华期货",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"南华期货"
+],
+"sources": [
+{
+"base": "https://nawaa.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "金风科技",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"金风科技"
+],
+"sources": [
+{
+"base": "https://goldwind.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "中国海外发展 COLI",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"COLI",
+"China Overseas Land & Investment Limited",
+"China Overseas Land & Investment Ltd",
+"China Overseas Land & Investment Ltd.",
+"中国海外发展"
+],
+"sources": []
+},
+{
+"name": "溢达集团 Esquel",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Esquel",
+"Esquel Group",
+"溢达集团"
+],
+"sources": [
+{
+"type": "workable",
+"board": "esquel-group"
+}
+]
+},
+{
+"name": "港铁公司 MTR",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"MTR",
+"MTR Corporation 港铁公司",
+"MTR 港鐵",
+"港铁公司"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.mtr.com.hk/en/corporate/careers/internship.html"
+}
+]
+},
+{
+"name": "Quantbot Technologies",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Quantbot Technologies"
+],
+"sources": []
+},
+{
+"name": "IMC Trading",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"IMC Trading"
+],
+"sources": [
+{
+"board": "imc",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Point72",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Point72"
+],
+"sources": [
+{
+"type": "greenhouse",
+"board": "point72"
+}
+]
+},
+{
+"name": "Polymer Capital",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Polymer Capital",
+"Polymer Capital Hong Kong",
+"Polymer Capital Singapore"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://polymercapital.com/join-us/",
+"strict": 1
+}
+]
+},
+{
+"name": "千禧 Millennium",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Millennium",
+"Millennium Management",
+"Millennium Technology Services",
+"千禧"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.mlp.com/careers/students/",
+"strict": 1
+}
+]
+},
+{
+"name": "聚宽投资",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "内地",
+"feed": [
+"聚宽投资"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "joinquant",
+"path": "campus-recruitment",
+"site": 92347,
+"type": "moka"
+}
+]
+},
+{
+"name": "普信 T. Rowe Price",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "香港",
+"feed": [
+"T. Rowe Price",
+"T. Rowe Price Hong Kong",
+"普信"
+],
+"sources": [
+{
+"board": "TRowePriceInternational",
+"host": "troweprice.wd5.myworkdayjobs.com",
+"tenant": "troweprice",
+"type": "workday"
+}
+]
+},
+{
+"name": "中信证券",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港+内地",
+"feed": [
+"中信证券"
+],
+"sources": [
+{
+"type": "citics"
+}
+]
+},
+{
+"name": "华泰证券 / 华泰国际",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港+内地",
+"feed": [
+"Huatai International Financial Holdings Company Limited",
+"Huatai Securities (HK)",
+"Huatai Securities (Singapore)",
+"华泰国际",
+"华泰证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU6013d14e5d83dc11e4a8ae4d",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "广发证券 / 广发控股香港",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港+内地",
+"feed": [
+"GF Holdings (Hong Kong) Corporation Limited",
+"GF Securities (Hong Kong)",
+"Gfi World",
+"广发控股香港",
+"广发证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU625527c30dcad4021443cdda",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "国泰海通证券",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"国泰海通",
+"国泰海通证券"
+],
+"sources": [
+{
+"type": "gtht"
+}
+]
+},
+{
+"name": "中信建投证券",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"中信建投",
+"中信建投证券"
+],
+"sources": [
+{
+"base": "https://csc108.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "工银瑞信基金",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"工银瑞信基金"
+],
+"sources": [
+{
+"type": "hotjob",
+"host": "icbcubs.hotjob.cn",
+"su": ""
+}
+]
+},
+{
+"name": "工商银行",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"工商银行"
+],
+"sources": [
+{
+"type": "icbc"
+}
+]
+},
+{
+"name": "微众银行",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"微众银行"
+],
+"sources": [
+{
+"type": "moka",
+"host": "app-tc.mokahr.com",
+"path": "campus-recruitment",
+"org": "webankhr",
+"site": 18005
+}
+]
+},
+{
+"name": "中国信保 Sinosure",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"Sinosure",
+"中国信保"
+],
+"sources": [
+{
+"type": "sinosure"
+}
+]
+},
+{
+"name": "中国外汇交易中心",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"中国外汇交易中心"
+],
+"sources": []
+},
+{
+"name": "中证指数公司",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"中证指数公司"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.csindex.com.cn/#/about/joinUs",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "中国银行",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"中国银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.boc.cn/aboutboc/bi4/"
+}
+]
+},
+{
+"name": "招商银行",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"招商银行"
+],
+"sources": [
+{
+"type": "cmbchina",
+"rt": "DF94FD6D-26D3-4A19-9E69-577C4BA1DE82"
+}
+]
+},
+{
+"name": "中金公司 CICC",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"CICC",
+"中金公司"
+],
+"sources": [
+{
+"base": "https://cicc.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "光大证券（含光证国际）",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"光大证券"
+],
+"sources": []
+},
+{
+"name": "蚂蚁集团",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"蚂蚁集团"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://talent.antgroup.com",
+"strict": 1
+}
+]
+},
+{
+"name": "野村东方国际证券",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"野村东方国际证券"
+],
+"sources": [
+{
+"base": "https://nomuraoi-sec.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "高盛（中国）",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"高盛",
+"高盛高华"
+],
+"sources": [
+{
+"host": "hdpc.fa.us2.oraclecloud.com",
+"site": "cx_2001",
+"type": "oracle"
+},
+{
+"host": "hdpc.fa.us2.oraclecloud.com",
+"site": "cx_3001",
+"type": "oracle"
+}
+]
+},
+{
+"name": "博时基金",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"博时基金"
+],
+"sources": [
+{
+"host": "bosera.hotjob.cn",
+"su": "SU65f940241c240e0a2275bda8",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "Payoneer 派安盈",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"Payoneer",
+"派安盈"
+],
+"sources": []
+},
+{
+"name": "天弘基金",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"天弘基金"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "thfund",
+"path": "social-recruitment",
+"site": 46218,
+"type": "moka"
+}
+]
+},
+{
+"name": "网商银行",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"网商银行"
+],
+"sources": []
+},
+{
+"name": "中国平安集团（含平安科技）",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"中国平安",
+"中国平安集团",
+"平安集团"
+],
+"sources": [
+{
+"type": "pingan"
+}
+]
+},
+{
+"name": "复星财富",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"复星财富"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "fosunwealth",
+"path": "campus-recruitment",
+"site": 170612,
+"type": "moka"
+}
+]
+},
+{
+"name": "银联国际",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"银联国际"
+],
+"sources": [
+{
+"type": "hotjob",
+"host": "wecruit.hotjob.cn",
+"su": "SU67a9b71a1eb80559cd5aceac"
+}
+]
+},
+{
+"name": "度小满",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"度小满",
+"度小满金融"
+],
+"sources": [
+{
+"host": "duxiaoman.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "收钱吧",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"收钱吧"
+],
+"sources": [
+{
+"base": "https://shouqianba.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "字节跳动 ByteDance",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "香港+内地",
+"feed": [
+"ByteDance",
+"字节跳动"
+],
+"sources": [
+{
+"host": "jobs.bytedance.com",
+"path": "campus",
+"type": "feishu"
+}
+]
+},
+{
+"name": "京东",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "香港+内地",
+"feed": [
+"JD.com / JD Logistics 京东 / 京东物流",
+"京东"
+],
+"sources": [
+{
+"board": "Campus_Career_Site",
+"host": "jd.wd103.myworkdayjobs.com",
+"tenant": "jd",
+"type": "workday"
+}
+]
+},
+{
+"name": "携程 Trip.com",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Trip.com",
+"Trip.com Group",
+"携程"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "trip",
+"path": "social-recruitment",
+"site": 70415,
+"type": "moka"
+}
+]
+},
+{
+"name": "腾讯 Tencent",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"Tencent",
+"Tencent Cloud",
+"腾讯"
+],
+"sources": [
+{
+"type": "tencent"
+},
+{
+"board": "Tencent_Careers",
+"host": "tencent.wd1.myworkdayjobs.com",
+"tenant": "tencent",
+"type": "workday"
+}
+]
+},
+{
+"name": "阿里巴巴",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"Alibaba Group 阿里巴巴",
+"阿里巴巴"
+],
+"sources": [
+{
+"type": "alibaba"
+}
+]
+},
+{
+"name": "美团",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"美团"
+],
+"sources": [
+{
+"type": "meituan"
+}
+]
+},
+{
+"name": "百度",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"百度"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://talent.baidu.com/",
+"strict": 1
+}
+]
+},
+{
+"name": "拼多多",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"拼多多"
+],
+"sources": [
+{
+"type": "pdd"
+}
+]
+},
+{
+"name": "快手",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"快手"
+],
+"sources": [
+{
+"type": "kuaishou"
+}
+]
+},
+{
+"name": "小红书",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"小红书"
+],
+"sources": [
+{
+"type": "xiaohongshu"
+}
+]
+},
+{
+"name": "哔哩哔哩",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"哔哩哔哩"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://campus.bilibili.com",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "亚马逊 Amazon",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Amazon",
+"Amazon  Holding Company Limited",
+"亚马逊",
+"亚马逊中国"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.amazon.jobs/content/zh/career-programs/university",
+"strict": 1
+}
+]
+},
+{
+"name": "滴滴",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"滴滴"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "didiglobal",
+"path": "social-recruitment",
+"site": 6222,
+"type": "moka"
+}
+]
+},
+{
+"name": "淘天集团",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"淘天集团"
+],
+"sources": []
+},
+{
+"name": "阿里云",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"阿里云",
+"阿里云智能"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.aliyun.com/en/off-campus/position-list",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "得物",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"得物"
+],
+"sources": [
+{
+"host": "poizon.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "希音 SHEIN",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"SHEIN",
+"希音"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "shein",
+"path": "campus-recruitment",
+"site": 2932,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "shein",
+"path": "social-recruitment",
+"site": 2933,
+"type": "moka"
+}
+]
+},
+{
+"name": "安克创新 Anker",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"Anker",
+"安克创新"
+],
+"sources": [
+{
+"host": "anker-in.jobs.feishu.cn",
+"path": "campushirecn",
+"type": "feishu"
+},
+{
+"host": "anker-in.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "致欧科技 SONGMICS",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"SONGMICS",
+"致欧科技"
+],
+"sources": [
+{
+"host": "songmicshome.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "扬腾创新",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"扬腾创新"
+],
+"sources": [
+{
+"base": "https://yangtenginnovation-compus.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "哈啰",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"哈啰",
+"哈啰出行"
+],
+"sources": [
+{
+"base": "https://hellobike.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "汽车之家",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"汽车之家"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://talent.autohome.com.cn/campus-recruit-list.html",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "网易集团",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"网易",
+"网易集团"
+],
+"sources": []
+},
+{
+"name": "上海人工智能实验室",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"上海人工智能实验室"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.shlab.org.cn/joinus",
+"strict": 1
+}
+]
+},
+{
+"name": "莉莉丝",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"莉莉丝"
+],
+"sources": [
+{
+"host": "lilithgames.jobs.feishu.cn",
+"path": "intern",
+"type": "feishu"
+},
+{
+"host": "lilithgames.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+}
+]
+},
+{
+"name": "好未来",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"好未来",
+"好未来集团"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "tal",
+"path": "campus-recruitment",
+"site": 164593,
+"type": "moka"
+}
+]
+},
+{
+"name": "远景动力 AESC",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"AESC",
+"远景动力"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "envisiongroup",
+"path": "campus-recruitment",
+"site": 43123,
+"type": "moka"
+}
+]
+},
+{
+"name": "蔚来",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"蔚来"
+],
+"sources": [
+{
+"host": "nio.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+},
+{
+"host": "nio.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+},
+{
+"host": "nio.jobs.feishu.cn",
+"path": "intern",
+"type": "feishu"
+}
+]
+},
+{
+"name": "理想汽车",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"理想汽车"
+],
+"sources": [
+{
+"host": "li.jobs.feishu.cn",
+"path": "referral",
+"type": "feishu"
+},
+{
+"host": "li.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "小鹏汽车",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"小鹏汽车"
+],
+"sources": [
+{
+"host": "xiaopeng.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+},
+{
+"host": "xiaopeng.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "比亚迪",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"比亚迪"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.byd.com",
+"strict": 1
+}
+]
+},
+{
+"name": "博世 Bosch",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Bosch",
+"Bosch 博世",
+"博世"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "bosch",
+"path": "campus-recruitment",
+"site": 75909,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "bosch",
+"path": "campus-recruitment",
+"site": 150946,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "bosch",
+"path": "campus-recruitment",
+"site": 142589,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "bosch",
+"path": "campus-recruitment",
+"site": 73873,
+"type": "moka"
+}
+]
+},
+{
+"name": "特斯拉 Tesla",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Tesla",
+"特斯拉",
+"特斯拉上海超级工厂"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "tesla",
+"path": "campus-recruitment",
+"site": 41460,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "tesla",
+"path": "social-recruitment",
+"site": 46129,
+"type": "moka"
+}
+]
+},
+{
+"name": "远景科技集团（含远景能源）",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"远景科技集团"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "envisiongroup",
+"path": "campus-recruitment",
+"site": 43123,
+"type": "moka"
+}
+]
+},
+{
+"name": "正浩创新 EcoFlow",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"EcoFlow",
+"正浩创新"
+],
+"sources": [
+{
+"host": "ecoflow.jobs.feishu.cn",
+"path": "602892",
+"type": "feishu"
+}
+]
+},
+{
+"name": "梅赛德斯-奔驰中国",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"梅赛德斯-奔驰",
+"梅赛德斯奔驰中国"
+],
+"sources": []
+},
+{
+"name": "大众汽车中国",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"大众汽车中国",
+"大众汽车投资"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "vwa",
+"path": "campus-recruitment",
+"site": 142785,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "vwa",
+"path": "campus-recruitment",
+"site": 118095,
+"type": "moka"
+}
+]
+},
+{
+"name": "佛瑞亚 FORVIA",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"FORVIA",
+"佛瑞亚"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "faurecia",
+"path": "campus-recruitment",
+"site": 146093,
+"type": "moka"
+}
+]
+},
+{
+"name": "宁德时代",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"宁德时代",
+"宁德时代新能源科技",
+"宁德时代科学通用人工智能学院"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "catlhr",
+"path": "social-recruitment",
+"site": 98098,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "catlhr",
+"path": "campus-recruitment",
+"site": 148948,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "catlhr",
+"path": "social-recruitment",
+"site": 96144,
+"type": "moka"
+}
+]
+},
+{
+"name": "普华永道 PwC",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"PwC",
+"普华永道"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "pwc",
+"path": "social-recruitment",
+"site": 140014,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "pwc",
+"path": "campus-recruitment",
+"site": 148260,
+"type": "moka"
+}
+]
+},
+{
+"name": "德勤 Deloitte",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Deloitte",
+"Deloitte 德勤",
+"德勤"
+],
+"sources": [
+{
+"type": "hotjob",
+"host": "wecruit.hotjob.cn",
+"su": "SU64365a780dcad43c5ae82bab"
+}
+]
+},
+{
+"name": "安永 EY",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"EY 安永",
+"安永"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "ey",
+"path": "campus-recruitment",
+"site": 147388,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "ey",
+"path": "social-recruitment",
+"site": 47410,
+"type": "moka"
+}
+]
+},
+{
+"name": "毕马威 KPMG",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"KPMG",
+"KPMG China",
+"毕马威"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "kpmg",
+"path": "campus-recruitment",
+"site": 74356,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "kpmg",
+"path": "social-recruitment",
+"site": 74216,
+"type": "moka"
+}
+]
+},
+{
+"name": "苹果 Apple",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Apple",
+"苹果"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://jobs.apple.com/zh-cn/search?team=Internships-STDNT-INTRN",
+"strict": 1
+}
+]
+},
+{
+"name": "小米",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"小米"
+],
+"sources": [
+{
+"host": "mi.jobs.feishu.cn",
+"path": "internship",
+"type": "feishu"
+}
+]
+},
+{
+"name": "OPPO",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"OPPO"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.oppo.com",
+"strict": 1
+}
+]
+},
+{
+"name": "荣耀",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"荣耀"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.honor.com/cn/career/",
+"strict": 1
+}
+]
+},
+{
+"name": "TCL",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"TCL",
+"TCL环保科技",
+"TCL科技"
+],
+"sources": [
+{
+"base": "https://sc.hotjob.cn/wt/TCL",
+"type": "hotjob_wt"
+}
+]
+},
+{
+"name": "IBM",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"IBM"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.ibm.com/careers/career-opportunities",
+"strict": 1
+}
+]
+},
+{
+"name": "戴尔 Dell",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"Dell",
+"戴尔"
+],
+"sources": [
+{
+"type": "oracle",
+"host": "iawmqy.fa.ocs.oraclecloud.com",
+"site": "careers"
+}
+]
+},
+{
+"name": "波士顿咨询 BCG",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"BCG",
+"Boston Consulting Group 波士顿咨询",
+"波士顿咨询"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.bcg.com/global/en/internship-opportunities",
+"strict": 1
+}
+]
+},
+{
+"name": "卧安机器人 SwitchBot",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"SwitchBot",
+"卧安机器人"
+],
+"sources": [
+{
+"base": "https://woanhome.zhiye.com",
+"type": "beisen"
+},
+{
+"base": "https://switchbot1.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "石头科技 Roborock",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"Roborock",
+"石头科技"
+],
+"sources": [
+{
+"base": "https://roborock.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "影石 Insta360",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"Insta360",
+"影石",
+"影石Insta360"
+],
+"sources": [
+{
+"host": "arashivision.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+}
+]
+},
+{
+"name": "拓竹 Bambu Lab",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"Bambu Lab",
+"拓竹",
+"拓竹科技"
+],
+"sources": [
+{
+"host": "bambulab.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+},
+{
+"host": "bambulab.jobs.feishu.cn",
+"path": "experienced",
+"type": "feishu"
+}
+]
+},
+{
+"name": "创客工场 xTool",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"xTool",
+"创客工场"
+],
+"sources": [
+{
+"host": "xtool.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "商米科技",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"商米科技"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "sunmi",
+"path": "social-recruitment",
+"site": 118589,
+"type": "moka"
+}
+]
+},
+{
+"name": "Amer Sports 亚玛芬",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"Amer Sports",
+"亚玛芬"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "amersports",
+"path": "social-recruitment",
+"site": 149369,
+"type": "moka"
+}
+]
+},
+{
+"name": "达势股份（达美乐中国）",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"达势股份"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "dominos",
+"path": "social-recruitment",
+"site": 7133,
+"type": "moka"
+}
+]
+},
+{
+"name": "霸王茶姬",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"霸王茶姬"
+],
+"sources": [
+{
+"host": "chagee.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+}
+]
+},
+{
+"name": "麦肯锡 McKinsey",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"McKinsey",
+"McKinsey & Company 麦肯锡",
+"麦肯锡"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.mckinsey.com/careers/students",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "埃森哲 Accenture",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Accenture",
+"Accenture 埃森哲",
+"埃森哲",
+"埃森哲中国"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careersite.tupu360.com/accentureats/position/index?recruitmentType=INTERNSHIPRECRUITMENT",
+"strict": 1
+}
+]
+},
+{
+"name": "美的集团",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"美的集团"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.midea.com",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "海尔集团",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"海尔集团"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://maker.haier.net/client/campus/dynamic.html",
+"strict": 1
+}
+]
+},
+{
+"name": "厦门国际银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"厦门国际银行"
+],
+"sources": [
+{
+"type": "beisen_html",
+"base": "https://xib.zhiye.com"
+}
+]
+},
+{
+"name": "申万宏源证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"申万宏源",
+"申万宏源证券"
+],
+"sources": []
+},
+{
+"name": "中国银河证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中国银河证券",
+"银河证券"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://chinastock.zhiye.com"
+}
+]
+},
+{
+"name": "国金证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国金证券"
+],
+"sources": [
+{
+"base": "https://gjzq.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "兴业证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"兴业证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU68fb2499b7da1347a9dd852c",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "国投证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国投证券"
+],
+"sources": [
+{
+"type": "hotjob",
+"host": "wecruit.hotjob.cn",
+"su": "SU625d4a0b2f9d24287db127c8"
+}
+]
+},
+{
+"name": "天风证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"天风证券"
+],
+"sources": [
+{
+"type": "hotjob",
+"host": "wecruit.hotjob.cn",
+"su": "SU6114cab40dcad4106ffc953b"
+}
+]
+},
+{
+"name": "长江证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"长江证券"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://cjzq.zhiye.com"
+}
+]
+},
+{
+"name": "浙商证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"浙商证券"
+],
+"sources": []
+},
+{
+"name": "长城证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"长城证券"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://cgws1.zhiye.com"
+}
+]
+},
+{
+"name": "东北证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"东北证券"
+],
+"sources": [
+{
+"base": "https://nesc.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "财通证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"财通证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU60613f74bef57c36adc66d0b",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "开源证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"开源证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU654f2e0b3538bc6c4d600eab",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "国海证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国海证券"
+],
+"sources": []
+},
+{
+"name": "平安证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"平安证券"
+],
+"sources": [
+{
+"type": "pingan",
+"unit": "平安证券"
+}
+]
+},
+{
+"name": "中德证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中德证券"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.zdzq.com.cn/index.php?c=content&a=list&catid=301",
+"strict": 1
+}
+]
+},
+{
+"name": "嘉实基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"嘉实基金",
+"嘉实基金管理"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "jsfund",
+"path": "campus-recruitment",
+"site": 44330,
+"type": "moka"
+}
+]
+},
+{
+"name": "南方基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"南方基金"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU6138665dbef57c3b63841399",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "华夏基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"华夏基金"
+],
+"sources": [
+{
+"type": "beisen_html",
+"base": "https://chinaamc.zhiye.com",
+"intern": "/sxszw",
+"campus": "/yjszw"
+}
+]
+},
+{
+"name": "广发基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"广发基金"
+],
+"sources": [
+{
+"type": "feishu",
+"host": "gffunds.jobs.feishu.cn",
+"path": "833056"
+}
+]
+},
+{
+"name": "万家基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"万家基金"
+],
+"sources": [
+{
+"base": "https://wjasset.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "长城基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"长城基金"
+],
+"sources": [
+{
+"base": "https://greatwallfund.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "银河基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"银河基金"
+],
+"sources": []
+},
+{
+"name": "兴业基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"兴业基金"
+],
+"sources": []
+},
+{
+"name": "国泰海通资管",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"上海国泰海通证券资产管理",
+"国泰海通资管"
+],
+"sources": []
+},
+{
+"name": "源乐晟资产",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"源乐晟资产"
+],
+"sources": []
+},
+{
+"name": "中欧瑞博",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中欧瑞博"
+],
+"sources": []
+},
+{
+"name": "资舟投资",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"资舟投资"
+],
+"sources": []
+},
+{
+"name": "经纬创投",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"经纬创投"
+],
+"sources": []
+},
+{
+"name": "凯辉基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"凯辉基金"
+],
+"sources": []
+},
+{
+"name": "正心谷资本",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"正心谷资本"
+],
+"sources": []
+},
+{
+"name": "云岫资本",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"云岫资本"
+],
+"sources": []
+},
+{
+"name": "光源资本",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"光源资本"
+],
+"sources": []
+},
+{
+"name": "建投投资",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"建投投资"
+],
+"sources": []
+},
+{
+"name": "建设银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"建设银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.ccb.com/cn/job/mycenter/index.html",
+"strict": 1
+}
+]
+},
+{
+"name": "农业银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"农业银行"
+],
+"sources": []
+},
+{
+"name": "交通银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"交通银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.bankcomm.com",
+"strict": 1
+}
+]
+},
+{
+"name": "邮储银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"邮储银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.psbc.com/cn/gyyc/rczp/xyzp/",
+"strict": 1
+}
+]
+},
+{
+"name": "兴业银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"兴业银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.cib.com.cn",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "民生银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"民生银行"
+],
+"sources": [
+{
+"type": "cmbc"
+}
+]
+},
+{
+"name": "中信银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中信银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.citicbank.com",
+"strict": 1
+}
+]
+},
+{
+"name": "浦发银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"浦发银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.spdb.com.cn/notices",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "广发银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"广发银行"
+],
+"sources": []
+},
+{
+"name": "浙商银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"浙商银行"
+],
+"sources": []
+},
+{
+"name": "宁波银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"宁波银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://zhaopin.nbcb.com.cn",
+"strict": 1
+}
+]
+},
+{
+"name": "南京银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"南京银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.njcb.com.cn",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "江苏银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"江苏银行"
+],
+"sources": []
+},
+{
+"name": "杭州银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"杭州银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://myjob.hzbank.com.cn/hzzp-apply/",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "上海农商银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"上海农商银行"
+],
+"sources": []
+},
+{
+"name": "珠海华润银行",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"珠海华润银行"
+],
+"sources": [
+{
+"type": "hotjob",
+"host": "wecruit.hotjob.cn",
+"su": "SU638d61cd0dcad444a273670c"
+}
+]
+},
+{
+"name": "中邮理财",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中邮理财"
+],
+"sources": []
+},
+{
+"name": "泰康保险集团（含泰康资产）",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"泰康",
+"泰康保险集团"
+],
+"sources": [
+{
+"base": "https://jobtaikang.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "阳光保险集团",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"阳光保险",
+"阳光保险集团"
+],
+"sources": [
+{
+"base": "https://sunzhaopin.sinosig.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "中国人寿",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中国人寿"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://chinalife.zhiye.com"
+}
+]
+},
+{
+"name": "国寿资产",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国寿资产"
+],
+"sources": []
+},
+{
+"name": "国寿投资",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国寿投资"
+],
+"sources": []
+},
+{
+"name": "华夏久盈资管",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"华夏久盈资管"
+],
+"sources": []
+},
+{
+"name": "五矿信托",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"五矿信托"
+],
+"sources": []
+},
+{
+"name": "建元信托",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"建元信托"
+],
+"sources": []
+},
+{
+"name": "中信金融资产",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中信金融资产"
+],
+"sources": []
+},
+{
+"name": "深圳证券交易所",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"深圳证券交易所"
+],
+"sources": []
+},
+{
+"name": "中国太平",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"中国太平"
+],
+"sources": [
+{
+"base": "https://cntaiping.zhiye.com",
+"type": "beisen"
+},
+{
+"base": "https://cntp.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "越秀资本",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"越秀资本"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU5f2a6d7e9b0d7882cc51349e",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "招商证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"招商证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU629dbc0c0dcad452299bc0f7",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "国信证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国信证券"
+],
+"sources": [
+{
+"base": "https://guosen.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "东方证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"东方证券"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "dfzq",
+"path": "campus_apply",
+"site": 5546,
+"type": "moka"
+}
+]
+},
+{
+"name": "东吴证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"东吴证券"
+],
+"sources": [
+{
+"base": "https://dwzq.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "国联民生证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国联民生证券"
+],
+"sources": [
+{
+"base": "https://glsc.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "山西证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"山西证券"
+],
+"sources": []
+},
+{
+"name": "金元证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"金元证券"
+],
+"sources": []
+},
+{
+"name": "国盛证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国盛证券"
+],
+"sources": [
+{
+"host": "gszq.hotjob.cn",
+"su": "SU6879a7b3e57172288b60df9d",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "五矿证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"五矿证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU63045367bef57c3179e6fb63",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "华鑫证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"华鑫证券"
+],
+"sources": [
+{
+"base": "https://cfsc.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "东亚前海证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"东亚前海证券"
+],
+"sources": [
+{
+"base": "https://sc.hotjob.cn/wt/easec",
+"type": "hotjob_wt"
+}
+]
+},
+{
+"name": "国新证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国新证券"
+],
+"sources": [
+{
+"base": "https://crsec.zhiye.com",
+"type": "beisen_html",
+"intern": "/Intern",
+"campus": "/Campus"
+}
+]
+},
+{
+"name": "易方达基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"易方达基金"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU67ac68866202cc7916aea66e",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "招商基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"招商基金"
+],
+"sources": [
+{
+"base": "https://cmfchina.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "汇添富基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"汇添富基金"
+],
+"sources": [
+{
+"base": "https://htffund.zhiye.com",
+"type": "beisen_html",
+"intern": "/Intern",
+"campus": "/Campus"
+}
+]
+},
+{
+"name": "鹏华基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"鹏华基金"
+],
+"sources": []
+},
+{
+"name": "中欧基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中欧基金"
+],
+"sources": [
+{
+"base": "https://zofund.zhiye.com",
+"type": "beisen_html",
+"intern": "/intern",
+"campus": "/campus"
+}
+]
+},
+{
+"name": "景顺长城基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"景顺长城基金"
+],
+"sources": [
+{
+"base": "https://invescogreatwall.zhiye.com",
+"type": "beisen_html",
+"intern": "/Intern",
+"campus": "/Campus"
+}
+]
+},
+{
+"name": "国寿安保基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国寿安保基金"
+],
+"sources": []
+},
+{
+"name": "申万菱信基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"申万菱信基金",
+"申万菱信基金管理"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "swsmu",
+"path": "social-recruitment",
+"site": 74259,
+"type": "moka"
+}
+]
+},
+{
+"name": "创金合信基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"创金合信基金"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "cjhxfund",
+"path": "social-recruitment",
+"site": 41867,
+"type": "moka"
+}
+]
+},
+{
+"name": "中信保诚基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中信保诚基金"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.citicprufunds.com.cn/pc/joinwe",
+"strict": 1
+}
+]
+},
+{
+"name": "博道基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"博道基金"
+],
+"sources": []
+},
+{
+"name": "高毅资产",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"高毅资产"
+],
+"sources": []
+},
+{
+"name": "磐松资产",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"上海磐松私募基金管理",
+"磐松资产"
+],
+"sources": [
+{
+"base": "https://pinestoneasset.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "高瓴创投",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"高瓴创投"
+],
+"sources": []
+},
+{
+"name": "国新基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国新基金"
+],
+"sources": []
+},
+{
+"name": "深圳天使母基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"深圳天使母基金"
+],
+"sources": []
+},
+{
+"name": "汇丰环球客户服务",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"汇丰环球客户服务"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://portal.careers.hsbc.com",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "道富 State Street",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"State Street",
+"道富"
+],
+"sources": [
+{
+"type": "workday",
+"host": "statestreet.wd1.myworkdayjobs.com",
+"tenant": "statestreet",
+"board": "Global"
+}
+]
+},
+{
+"name": "长江养老",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"长江养老"
+],
+"sources": [
+{
+"base": "https://cjpension1.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "中信保诚人寿",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中信保诚人寿"
+],
+"sources": [
+{
+"base": "https://citicprulife.zhiye.com",
+"type": "beisen_html",
+"intern": "/shixisheng?class=3",
+"campus": "/xiaozhao?class=2"
+}
+]
+},
+{
+"name": "华润信托",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"华润信托"
+],
+"sources": []
+},
+{
+"name": "上海国际货币经纪",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"上海国际货币经纪"
+],
+"sources": []
+},
+{
+"name": "商汤科技",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"商汤科技"
+],
+"sources": [
+{
+"host": "sensetime.jobs.feishu.cn",
+"path": "edu",
+"type": "feishu"
+}
+]
+},
+{
+"name": "纵腾集团",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"纵腾",
+"纵腾集团"
+],
+"sources": [
+{
+"base": "https://zongteng.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "极兔速递 J&T",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"J&T",
+"极兔速递"
+],
+"sources": [
+{
+"host": "jtexpress.jobs.feishu.cn",
+"path": "478610",
+"type": "feishu"
+}
+]
+},
+{
+"name": "白贝壳 babycare",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"babycare",
+"白贝壳"
+],
+"sources": [
+{
+"base": "https://babycare.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "美腕",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"美腕"
+],
+"sources": [
+{
+"base": "https://meione-talent.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "贝壳找房",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"贝壳",
+"贝壳找房"
+],
+"sources": [
+{
+"base": "https://ke.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "同程旅行",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"同程旅行"
+],
+"sources": []
+},
+{
+"name": "懂车帝",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"懂车帝"
+],
+"sources": [
+{
+"host": "dcar.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+},
+{
+"host": "dcar.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "知乎",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"知乎"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "zhihu",
+"path": "campus-recruitment",
+"site": 68321,
+"type": "moka"
+}
+]
+},
+{
+"name": "Soul",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Soul"
+],
+"sources": [
+{
+"host": "soulapp.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "挚文集团",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"挚文集团"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "immomo",
+"path": "social-recruitment",
+"site": 2049,
+"type": "moka"
+}
+]
+},
+{
+"name": "KEEP",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"KEEP"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://hr.keep.com",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "万兴科技",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"万兴科技"
+],
+"sources": [
+{
+"base": "https://wondersharecampus.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "易点天下",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"易点天下"
+],
+"sources": [
+{
+"base": "https://eclicktech.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "合合信息",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"合合信息"
+],
+"sources": [
+{
+"base": "https://intsig.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "金山云",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"金山云"
+],
+"sources": [
+{
+"base": "https://jssoft.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "神州数码",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"神州数码"
+],
+"sources": [
+{
+"base": "https://digitalchina.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "亚信科技",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"亚信科技"
+],
+"sources": []
+},
+{
+"name": "月之暗面 Moonshot",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Moonshot",
+"月之暗面"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "moonshot",
+"path": "campus-recruitment",
+"site": 148507,
+"type": "moka"
+}
+]
+},
+{
+"name": "MiniMax",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"MiniMax"
+],
+"sources": [
+{
+"host": "vrfi1sk8a0.jobs.feishu.cn",
+"path": "379481",
+"type": "feishu"
+}
+]
+},
+{
+"name": "智谱",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"智谱",
+"智谱AI"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "zphz",
+"path": "campus-recruitment",
+"site": 148984,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "zphz",
+"path": "social-recruitment",
+"site": 148983,
+"type": "moka"
+}
+]
+},
+{
+"name": "阶跃星辰",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"阶跃星辰"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "step",
+"path": "campus-recruitment",
+"site": 94905,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "step",
+"path": "social-recruitment",
+"site": 94904,
+"type": "moka"
+}
+]
+},
+{
+"name": "三七互娱",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"三七互娱"
+],
+"sources": [
+{
+"base": "https://37wan.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "作业帮",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"作业帮"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "zuoyebang",
+"path": "social-recruitment",
+"site": 41328,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "zuoyebang",
+"path": "campus-recruitment",
+"site": 148035,
+"type": "moka"
+}
+]
+},
+{
+"name": "晶科能源",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"晶科能源",
+"晶科集团"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "jinkosolar",
+"path": "social-recruitment",
+"site": 75956,
+"type": "moka"
+}
+]
+},
+{
+"name": "国家电投",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"国家电投"
+],
+"sources": []
+},
+{
+"name": "长江三峡集团",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"长江三峡集团"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.ctg.com.cn/sxjt/rlzy71/rlzydt/index.html",
+"strict": 1
+}
+]
+},
+{
+"name": "申能集团",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"申能集团"
+],
+"sources": []
+},
+{
+"name": "深蓝汽车",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"深蓝汽车"
+],
+"sources": []
+},
+{
+"name": "岚图汽车",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"岚图汽车"
+],
+"sources": []
+},
+{
+"name": "中国一汽",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中国一汽"
+],
+"sources": [
+{
+"host": "faw-zhaopin.hotjob.cn",
+"su": "SU62d7ff10bef57c58929dbfdb",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "宇通集团",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"宇通集团"
+],
+"sources": []
+},
+{
+"name": "吉利",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"吉利"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "geely",
+"path": "campus-recruitment",
+"site": 78436,
+"type": "moka"
+}
+]
+},
+{
+"name": "日立能源 Hitachi Energy",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Hitachi Energy",
+"日立能源"
+],
+"sources": [
+{
+"board": "hitachi",
+"host": "hitachi.wd1.myworkdayjobs.com",
+"tenant": "hitachi",
+"type": "workday"
+},
+{
+"base": "https://hitachienergy.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "西门子 Siemens",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Siemens",
+"Siemens 西门子",
+"西门子"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://jobs.siemens.com.cn/siemens/position/index?recruitmentType=INTERNSHIPRECRUITMENT",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "特来电",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"特来电",
+"特来电新能源"
+],
+"sources": []
+},
+{
+"name": "伊顿 Eaton",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Eaton",
+"伊顿",
+"伊顿中国"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "eaton",
+"path": "social-recruitment",
+"site": 166618,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "eaton",
+"path": "social-recruitment",
+"site": 147226,
+"type": "moka"
+}
+]
+},
+{
+"name": "中核产业基金",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中核产业基金",
+"中核产业基金管理",
+"中核集团"
+],
+"sources": [
+{
+"base": "https://cnnc.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "零跑汽车",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"零跑汽车"
+],
+"sources": [
+{
+"base": "https://leapmotor.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "赛力斯",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"赛力斯"
+],
+"sources": [
+{
+"base": "https://sokon.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "阿维塔",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"阿维塔"
+],
+"sources": [
+{
+"host": "xcn5vbnquq58.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+}
+]
+},
+{
+"name": "北汽集团",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"北汽集团"
+],
+"sources": [
+{
+"base": "https://baicgroup.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "东风汽车",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"东风汽车"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "dfmc",
+"path": "campus-recruitment",
+"site": 182169,
+"type": "moka"
+},
+{
+"host": "app.mokahr.com",
+"org": "dfmc",
+"path": "campus-recruitment",
+"site": 164438,
+"type": "moka"
+}
+]
+},
+{
+"name": "沃尔沃汽车",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"沃尔沃汽车"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "volvocars",
+"path": "social-recruitment",
+"site": 56033,
+"type": "moka"
+}
+]
+},
+{
+"name": "法雷奥 Valeo",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Valeo",
+"法雷奥",
+"法雷奥企业管理"
+],
+"sources": [
+{
+"type": "workday",
+"host": "valeo.wd3.myworkdayjobs.com",
+"tenant": "valeo",
+"board": "valeo_jobs"
+}
+]
+},
+{
+"name": "Momenta",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Momenta"
+],
+"sources": [
+{
+"host": "momenta.jobs.feishu.cn",
+"path": "intern",
+"type": "feishu"
+},
+{
+"host": "momenta.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+}
+]
+},
+{
+"name": "施耐德电气 Schneider",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Schneider",
+"Schneider Electric 施耐德电气",
+"施耐德电气"
+],
+"sources": []
+},
+{
+"name": "中国联通",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"China Unicom",
+"China Unicom (Hong Kong) Operations Limited",
+"中国联通"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://xiaoyuan.zhaopin.com/job/CC145093010J40895285905?srccode=448002",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "华为",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Huawei 华为",
+"华为"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://career.huawei.com/cn/campus-recruitment",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "招商局集团",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"招商局集团"
+],
+"sources": [
+{
+"base": "https://cmhk.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "联合利华 Unilever",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Unilever",
+"联合利华"
+],
+"sources": [
+{
+"type": "workday",
+"host": "unilever.wd3.myworkdayjobs.com",
+"tenant": "unilever",
+"board": "Unilever_Experienced_Professionals"
+},
+{
+"type": "page",
+"url": "https://careers.unilever.com/china",
+"strict": 1
+}
+]
+},
+{
+"name": "欧莱雅 L'Oréal",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"L'Oréal",
+"欧莱雅"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.loreal.com/en/internship-apprenticeship",
+"strict": 1
+}
+]
+},
+{
+"name": "玛氏 Mars",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Mars",
+"Marsh McLennan",
+"玛氏"
+],
+"sources": [
+{
+"type": "workday",
+"host": "mars.wd3.myworkdayjobs.com",
+"tenant": "mars",
+"board": "External"
+}
+]
+},
+{
+"name": "雀巢 Nestlé",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Nestlé",
+"雀巢"
+],
+"sources": [
+{
+"type": "moka",
+"host": "app.mokahr.com",
+"path": "campus-recruitment",
+"org": "nestlezgc",
+"site": 91899
+}
+]
+},
+{
+"name": "强生 J&J",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"J&J",
+"强生"
+],
+"sources": [
+{
+"type": "workday",
+"host": "jj.wd5.myworkdayjobs.com",
+"tenant": "jj",
+"board": "JJ"
+}
+]
+},
+{
+"name": "微软 Microsoft",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Microsoft",
+"微软"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.microsoft.com/v2/global/en/programs/students.html",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "大华股份",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"大华股份"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://dahua.zhiye.com"
+}
+]
+},
+{
+"name": "金山办公 WPS",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"WPS",
+"金山办公"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "wps",
+"path": "campus-recruitment",
+"site": 41436,
+"type": "moka"
+}
+]
+},
+{
+"name": "帆软",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"帆软"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://join.fanruan.com",
+"strict": 1
+}
+]
+},
+{
+"name": "安踏集团",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"安踏集团"
+],
+"sources": []
+},
+{
+"name": "中国电信（含天翼云）",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中国电信",
+"中国电信北海分公司",
+"中国电信南宁分公司",
+"中国电信来宾分公司",
+"中国电信梧州分公司",
+"中国电信河池分公司",
+"中国电信玉林分公司",
+"中国电信百色分公司",
+"中国电信股份有限公司安徽分公司",
+"中国电信贵港分公司",
+"中国电信钦州分公司"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.chinatelecom.com.cn",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "中国五矿",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中国五矿"
+],
+"sources": [
+{
+"type": "hotjob",
+"host": "wecruit.hotjob.cn",
+"su": "SU62f37858bef57c29ead8adab"
+}
+]
+},
+{
+"name": "康师傅",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"康师傅"
+],
+"sources": []
+},
+{
+"name": "宝洁 P&G（内地）",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"P&G",
+"P&G 宝洁",
+"宝洁"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "pg",
+"path": "social-recruitment",
+"site": 91934,
+"type": "moka"
+}
+]
+},
+{
+"name": "达能 Danone",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Danone",
+"达能"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "danone",
+"path": "campus-recruitment",
+"site": 170511,
+"type": "moka"
+}
+]
+},
+{
+"name": "华特迪士尼",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"The Walt Disney Company",
+"The Walt Disney Company (Hong Kong) Ltd.",
+"华特迪士尼"
+],
+"sources": [
+{
+"board": "disneycareer",
+"host": "disney.wd5.myworkdayjobs.com",
+"tenant": "disney",
+"type": "workday"
+},
+{
+"board": "disneycareerdc",
+"host": "disney.wd5.myworkdayjobs.com",
+"tenant": "disney",
+"type": "workday"
+}
+]
+},
+{
+"name": "华润集团",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"华润集团"
+],
+"sources": []
+},
+{
+"name": "顺丰",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"顺丰"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://campus.sf-express.com",
+"strict": 1
+}
+]
+},
+{
+"name": "阿斯利康 AstraZeneca",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"AstraZeneca",
+"阿斯利康",
+"阿斯利康中国"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "astrazeneca",
+"path": "campus-recruitment",
+"site": 148833,
+"type": "moka"
+}
+]
+},
+{
+"name": "韶音",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"韶音"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "aftershokzhr",
+"path": "campus-recruitment",
+"site": 36940,
+"type": "moka"
+}
+]
+},
+{
+"name": "传音控股",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"传音控股"
+],
+"sources": [
+{
+"base": "https://transsion.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "顾家家居",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"顾家家居"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "kuka",
+"path": "campus-recruitment",
+"site": 172508,
+"type": "moka"
+}
+]
+},
+{
+"name": "海康威视",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"海康威视"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://campushr.hikvision.com",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "飞利浦 Philips",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Philips",
+"飞利浦"
+],
+"sources": [
+{
+"type": "workday",
+"host": "philips.wd3.myworkdayjobs.com",
+"tenant": "philips",
+"board": "jobs-and-careers"
+}
+]
+},
+{
+"name": "致同会计师事务所",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"致同",
+"致同会计师事务所"
+],
+"sources": [
+{
+"base": "https://grantthornton.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "瑞幸咖啡",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"瑞幸咖啡"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "lkcoffee",
+"path": "campus-recruitment",
+"site": 45257,
+"type": "moka"
+}
+]
+},
+{
+"name": "元气森林",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"元气森林"
+],
+"sources": [
+{
+"host": "k11pnjpvz1.jobs.feishu.cn",
+"path": "index",
+"type": "feishu"
+},
+{
+"host": "k11pnjpvz1.jobs.feishu.cn",
+"path": "352020",
+"type": "feishu"
+},
+{
+"host": "k11pnjpvz1.jobs.feishu.cn",
+"path": "126537",
+"type": "feishu"
+}
+]
+},
+{
+"name": "健合集团",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"健合",
+"健合集团"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "hhgroup",
+"path": "campus-recruitment",
+"site": 164490,
+"type": "moka"
+}
+]
+},
+{
+"name": "汤臣倍健",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"汤臣倍健"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "tcbj",
+"path": "social-recruitment",
+"site": 172576,
+"type": "moka"
+}
+]
+},
+{
+"name": "珀莱雅",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"珀莱雅"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://jobs.proya.com/campus/position/list",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "百丽集团",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"百丽集团"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "bellejt",
+"path": "campus-recruitment",
+"site": 164044,
+"type": "moka"
+}
+]
+},
+{
+"name": "H&M",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"H&M",
+"HMINTLHLDGS"
+],
+"sources": [
+{
+"base": "https://hm.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "康宁 Corning",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Corning",
+"康宁"
+],
+"sources": [
+{
+"base": "https://corningjobs.corning.com",
+"type": "successfactors"
+}
+]
+},
+{
+"name": "泡泡玛特",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"泡泡玛特"
+],
+"sources": [
+{
+"base": "https://popmart.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "中国移动",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"China Mobile International 中国移动国际",
+"中国移动"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.10086.cn",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "中远海运",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"中远海运",
+"中远海运化工物流",
+"中远海运科技"
+],
+"sources": [
+{
+"type": "iguopin",
+"company": "10685294861878308",
+"site": "https://coscoshipping.iguopin.com/"
+}
+]
+},
+{
+"name": "百事 PepsiCo",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"PepsiCo",
+"百事"
+],
+"sources": []
+},
+{
+"name": "可口可乐 Coca-Cola",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Coca-Cola",
+"Swire Coca-Cola 太古可口可乐",
+"可口可乐"
+],
+"sources": [
+{
+"type": "workday",
+"host": "coke.wd1.myworkdayjobs.com",
+"tenant": "coke",
+"board": "coca-cola-careers"
+}
+]
+},
+{
+"name": "利洁时 Reckitt",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Reckitt",
+"利洁时"
+],
+"sources": []
+},
+{
+"name": "耐克 Nike",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Nike",
+"耐克"
+],
+"sources": [
+{
+"board": "nke",
+"host": "nike.wd1.myworkdayjobs.com",
+"tenant": "nike",
+"type": "workday"
+}
+]
+},
+{
+"name": "迪卡侬 Decathlon",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Decathlon",
+"迪卡侬"
+],
+"sources": []
+},
+{
+"name": "宜家 IKEA",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"IKEA",
+"宜家"
+],
+"sources": []
+},
+{
+"name": "马士基 Maersk",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Maersk",
+"马士基"
+],
+"sources": [
+{
+"board": "Maersk_Careers",
+"host": "maersk.wd3.myworkdayjobs.com",
+"tenant": "maersk",
+"type": "workday"
+}
+]
+},
+{
+"name": "DHL",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"DHL",
+"DHL GLOBAL FORWARDING (HONG KONG) LIMITED"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.dhl.com/amer/en/students-graduates",
+"strict": 1
+}
+]
+},
+{
+"name": "中粮集团",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中粮集团"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://campus.51job.com/cofco",
+"strict": 1
+}
+]
+},
+{
+"name": "伊利集团",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"伊利集团"
+],
+"sources": [
+{
+"type": "hotjob_wt",
+"base": "https://yili.hotjob.cn/wt/yili"
+}
+]
+},
+{
+"name": "蒙牛",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"蒙牛"
+],
+"sources": [
+{
+"base": "https://mengniu.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "英伟达 NVIDIA",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"NVIDIA",
+"英伟达"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "nvidia",
+"path": "campus-recruitment",
+"site": 47111,
+"type": "moka"
+},
+{
+"board": "NVIDIAExternalCareerSite",
+"host": "nvidia.wd5.myworkdayjobs.com",
+"tenant": "nvidia",
+"type": "workday"
+}
+]
+},
+{
+"name": "SAP",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"SAP"
+],
+"sources": []
+},
+{
+"name": "凯读投资",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"凯读投资"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "kendallsquarecap",
+"path": "social-recruitment",
+"site": 144869,
+"type": "moka"
+}
+]
+},
+{
+"name": "洛书投资",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"洛书投资",
+"洛书投资(Luoshu Investment)"
+],
+"sources": []
+},
+{
+"name": "均成资产",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "内地",
+"feed": [
+"均成资产"
+],
+"sources": []
+},
+{
+"name": "黑翼资产",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "内地",
+"feed": [
+"黑翼资产"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "blackwingasset1",
+"path": "social-recruitment",
+"site": 147370,
+"type": "moka"
+}
+]
+},
+{
+"name": "深度求索 DeepSeek",
+"cat": "2 电商互联网",
+"fit": "冲刺",
+"star": false,
+"loc": "内地",
+"feed": [
+"DeepSeek",
+"深度求索"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "high-flyer",
+"path": "social-recruitment",
+"site": 140576,
+"type": "moka"
+}
+]
+},
+{
+"name": "津投资本",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"津投资本"
+],
+"sources": []
+},
+{
+"name": "厚雪资本",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"厚雪资本"
+],
+"sources": []
+},
+{
+"name": "恒丰银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"恒丰银行"
+],
+"sources": []
+},
+{
+"name": "重庆农商银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"重庆农商银行"
+],
+"sources": []
+},
+{
+"name": "重庆三峡银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"重庆三峡银行"
+],
+"sources": []
+},
+{
+"name": "中原银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"中原银行"
+],
+"sources": []
+},
+{
+"name": "温州银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"温州银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://hr.wzbank.cn/department/detailInfomore.action?pageNumber=1&zpqd=504",
+"strict": 1
+}
+]
+},
+{
+"name": "常熟农商银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"常熟农商银行"
+],
+"sources": []
+},
+{
+"name": "瑞丰农商银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"瑞丰农商银行"
+],
+"sources": []
+},
+{
+"name": "浙商期货",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"浙商期货"
+],
+"sources": []
+},
+{
+"name": "大连商品交易所",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"大连商品交易所"
+],
+"sources": []
+},
+{
+"name": "南京证券",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"南京证券"
+],
+"sources": [
+{
+"base": "https://njzq.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "渤海证券",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"渤海证券"
+],
+"sources": [
+{
+"base": "https://bhzq.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "西南证券",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"西南证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU61d3efeabef57c13bcba2eea",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "西部证券",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"西部证券"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU614049aebef57c3b638d207c",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "联储证券",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"联储证券"
+],
+"sources": [
+{
+"base": "https://www.hotjob.cn/wt/lczq",
+"type": "hotjob_wt"
+}
+]
+},
+{
+"name": "东莞证券",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"东莞证券"
+],
+"sources": []
+},
+{
+"name": "华安证券",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"华安证券"
+],
+"sources": []
+},
+{
+"name": "万联证券",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"万联证券"
+],
+"sources": [
+{
+"base": "https://wlzq.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "华富基金",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"华富基金"
+],
+"sources": [
+{
+"base": "https://hffund.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "恒越基金",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"恒越基金"
+],
+"sources": []
+},
+{
+"name": "圆信永丰基金",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"圆信永丰基金"
+],
+"sources": []
+},
+{
+"name": "浙商基金",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"浙商基金"
+],
+"sources": []
+},
+{
+"name": "泰隆银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"泰隆银行",
+"浙江泰隆商业银行"
+],
+"sources": [
+{
+"base": "https://zjtlcb1.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "四川银行",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"四川银行"
+],
+"sources": []
+},
+{
+"name": "中国人保",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"中国人保"
+],
+"sources": [
+{
+"base": "https://picc.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "新华保险",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"新华保险"
+],
+"sources": [
+{
+"base": "https://nci.zhiye.com",
+"type": "beisen_html",
+"intern": "/sxszp?class=3",
+"campus": "/xyzp?class=2"
+}
+]
+},
+{
+"name": "大家保险",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"大家保险",
+"大家财产保险有限责任公司江苏分公司"
+],
+"sources": [
+{
+"base": "https://djbx.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "中信建投期货",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"中信建投",
+"中信建投期货"
+],
+"sources": [
+{
+"base": "https://cfc108.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "国投期货",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"国投期货"
+],
+"sources": [
+{
+"host": "wecruit.hotjob.cn",
+"su": "SU625d4a0b2f9d24287db127c8",
+"type": "hotjob"
+}
+]
+},
+{
+"name": "国海良时期货",
+"cat": "1 金融",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"国海良时期货"
+],
+"sources": []
+},
+{
+"name": "中创新航",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"中创新航"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://calbjs.zhiye.com"
+}
+]
+},
+{
+"name": "亿华通",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"亿华通"
+],
+"sources": []
+},
+{
+"name": "南方电网",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"南方电网"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://zhaopin.csg.cn",
+"strict": 1
+}
+]
+},
+{
+"name": "卓驭科技",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"卓驭科技"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://we.zyt.com/5/jobs",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "欣旺达",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"欣旺达"
+],
+"sources": [
+{
+"base": "https://sunwodacampus.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "汇川技术",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"汇川技术",
+"深圳市汇川技术"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://recruit.inovance.com/",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "麦格米特",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"深圳麦格米特电气",
+"麦格米特"
+],
+"sources": [
+{
+"base": "https://megmeet.hotjob.cn/wt/Megmeet",
+"type": "hotjob_wt"
+}
+]
+},
+{
+"name": "中节能太阳能",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"中节能太阳能",
+"中节能太阳能科技"
+],
+"sources": []
+},
+{
+"name": "中国电建",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"中国电建"
+],
+"sources": [
+{
+"base": "https://jxepdipowerchina.zhiye.com",
+"type": "beisen"
+},
+{
+"base": "https://bhidi.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "斯堪尼亚 Scania",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"Scania",
+"斯堪尼亚"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "scania",
+"path": "social-recruitment",
+"site": 151606,
+"type": "moka"
+}
+]
+},
+{
+"name": "麦格纳 Magna",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"Magna",
+"麦格纳"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.magna.com/careers/students",
+"strict": 1
+}
+]
+},
+{
+"name": "均胜电子",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"均胜电子"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "joyson",
+"path": "campus-recruitment",
+"site": 94311,
+"type": "moka"
+}
+]
+},
+{
+"name": "德赛西威",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"德赛西威"
+],
+"sources": [
+{
+"host": "yesv-desaysv.jobs.feishu.cn",
+"path": "campus",
+"type": "feishu"
+},
+{
+"host": "yesv-desaysv.jobs.feishu.cn",
+"path": "884400",
+"type": "feishu"
+}
+]
+},
+{
+"name": "佑驾创新",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"佑驾创新"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "minieye",
+"path": "campus-recruitment",
+"site": 118571,
+"type": "moka"
+}
+]
+},
+{
+"name": "禾赛科技",
+"cat": "3 新能源与能源",
+"fit": "低",
+"star": false,
+"loc": "内地",
+"feed": [
+"禾赛",
+"禾赛科技"
+],
+"sources": [
+{
+"host": "kwh0jtf778.jobs.feishu.cn",
+"path": "229043",
+"type": "feishu"
+}
+]
+},
+{
+"name": "中信建投国际",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"China Securities (International) Finance Holding Company Limited",
+"中信建投",
+"中信建投国际"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://csc108.zhiye.com"
+}
+]
+},
+{
+"name": "国投证券国际",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Sdic Securities International Financial Holdings Limited",
+"国投证券国际"
+],
+"sources": []
+},
+{
+"name": "天风国际证券",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"TF International Securities",
+"TF International Securities Group Limited",
+"Tf International Securities",
+"天风国际证券"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.tfisec.com",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "建银国际 CCB Intl",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"CCB International (Holdings) Limited",
+"CCB Intl",
+"建银国际"
+],
+"sources": []
+},
+{
+"name": "瑞银 UBS",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"UBS",
+"瑞银"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.ubs.com/global/en/careers/early-careers.html",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "法国巴黎银行 BNP Paribas",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"BNP Paribas",
+"BNP Paribas Asset Management",
+"法国巴黎银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.bnpparibas.com.hk/en/careers/early-careers/",
+"strict": 1
+}
+]
+},
+{
+"name": "东方汇理 Crédit Agricole CIB",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Crédit Agricole CIB",
+"Crédit Agricole S.A.",
+"东方汇理"
+],
+"sources": []
+},
+{
+"name": "西班牙对外银行 BBVA",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"BBVA",
+"西班牙对外银行"
+],
+"sources": [
+{
+"type": "workday",
+"host": "bbva.wd3.myworkdayjobs.com",
+"tenant": "bbva",
+"board": "BBVA"
+}
+]
+},
+{
+"name": "BDA Partners",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"BDA Partners"
+],
+"sources": []
+},
+{
+"name": "FTI Consulting",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"FTI Consulting",
+"FTI Consulting, Inc."
+],
+"sources": [
+{
+"board": "FTIConsultingCareers",
+"host": "fticonsulting.wd108.myworkdayjobs.com",
+"tenant": "fticonsulting",
+"type": "workday"
+}
+]
+},
+{
+"name": "AlixPartners 艾睿铂",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"AlixPartners",
+"艾睿铂"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.alixpartners.com/careers/students-and-recent-graduates/internships/",
+"strict": 1
+}
+]
+},
+{
+"name": "Alpha FMC",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Alpha FMC",
+"Alpha Financial Markets Consulting - Early Careers"
+],
+"sources": [
+{
+"board": "alphafmcrolesearlycareers",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Synpulse",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Synpulse"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.synpulse.com/en/career",
+"strict": 1
+}
+]
+},
+{
+"name": "博时国际 Bosera Intl",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Bosera Asset Management (International) Co., Limited",
+"Bosera Intl",
+"博时国际"
+],
+"sources": []
+},
+{
+"name": "华夏基金（香港）",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"China Asset Management (Hong Kong)",
+"华夏基金"
+],
+"sources": [
+{
+"type": "beisen_html",
+"base": "https://chinaamc.zhiye.com",
+"intern": "/sxszw",
+"campus": "/yjszw"
+}
+]
+},
+{
+"name": "国寿富兰克林资产",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"China Life Franklin Asset Management Co., Ltd",
+"国寿富兰克林资产"
+],
+"sources": []
+},
+{
+"name": "高腾国际 GaoTeng",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"GaoTeng",
+"GaoTeng Global Asset Management Limited",
+"高腾国际"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.gaotengasset.com/job?id=33",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "阳光资产管理（香港）",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Sunshine Asset Management (HK)",
+"阳光资产管理"
+],
+"sources": [
+{
+"base": "https://sunzhaopin.sinosig.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "Grand Alliance 资产管理",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Grand Alliance",
+"Grand Alliance Asset Management Limited",
+"资产管理"
+],
+"sources": []
+},
+{
+"name": "诺亚香港 ARK Wealth",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"ARK Wealth",
+"ARK Wealth Management-NOAH",
+"诺亚香港"
+],
+"sources": []
+},
+{
+"name": "瑞士皇家集团 LGT",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"LGT",
+"LGT Crestone Wealth Management Limited",
+"瑞士皇家集团"
+],
+"sources": [
+{
+"type": "workday",
+"host": "lgt.wd3.myworkdayjobs.com",
+"tenant": "lgt",
+"board": "lgtcurrentvacancies"
+}
+]
+},
+{
+"name": "Endowus 智安投",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Endowus",
+"智安投"
+],
+"sources": []
+},
+{
+"name": "AQUMON",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"AQUMON",
+"Aqumon"
+],
+"sources": []
+},
+{
+"name": "iFAST 奕丰",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"iFAST",
+"iFAST Corporation",
+"iFAST Financial",
+"奕丰"
+],
+"sources": []
+},
+{
+"name": "Privé Technologies",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Private Advertiser",
+"Privé Technologies"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.privetechnologies.com/careers",
+"strict": 1
+}
+]
+},
+{
+"name": "骏利亨德森 Janus Henderson",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Janus Henderson",
+"Janus Henderson Investors",
+"骏利亨德森"
+],
+"sources": [
+{
+"base": "https://jobs.janushenderson.com",
+"type": "successfactors"
+}
+]
+},
+{
+"name": "威灵顿 Wellington",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Wellington",
+"Wellington Management",
+"wellington",
+"威灵顿"
+],
+"sources": [
+{
+"board": "External",
+"host": "wellington.wd5.myworkdayjobs.com",
+"tenant": "wellington",
+"type": "workday"
+},
+{
+"board": "eFC",
+"host": "wellington.wd5.myworkdayjobs.com",
+"tenant": "wellington",
+"type": "workday"
+},
+{
+"board": "Campus",
+"host": "wellington.wd5.myworkdayjobs.com",
+"tenant": "wellington",
+"type": "workday"
+}
+]
+},
+{
+"name": "大都会投资管理 MetLife IM",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"MetLife",
+"MetLife IM",
+"MetLife Investment Management",
+"大都会投资管理"
+],
+"sources": []
+},
+{
+"name": "黑石 Blackstone",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Blackstone",
+"blackstone",
+"黑石"
+],
+"sources": [
+{
+"board": "Blackstone_Careers",
+"host": "blackstone.wd1.myworkdayjobs.com",
+"tenant": "blackstone",
+"type": "workday"
+}
+]
+},
+{
+"name": "阿波罗 Apollo",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Apollo",
+"Apollo Global",
+"Apollo Global Management, Inc.",
+"阿波罗"
+],
+"sources": [
+{
+"board": "Apollo_Careers",
+"host": "athene.wd5.myworkdayjobs.com",
+"tenant": "athene",
+"type": "workday"
+}
+]
+},
+{
+"name": "贝恩资本 Bain Capital",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Bain Capital",
+"baincapital",
+"贝恩资本"
+],
+"sources": [
+{
+"board": "External_Private",
+"host": "baincapital.wd1.myworkdayjobs.com",
+"tenant": "baincapital",
+"type": "workday"
+}
+]
+},
+{
+"name": "香港投资公司 HKIC",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"HKIC",
+"Hong Kong Investment Corporation Limited (HKIC)",
+"香港投资公司"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.hkic.org.hk/en/careers"
+}
+]
+},
+{
+"name": "香港证监会 SFC",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"SFC",
+"Securities and Futures Commission",
+"Securities and Futures Commission (SFC)",
+"香港证监会"
+],
+"sources": []
+},
+{
+"name": "晨星 Morningstar",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Morningstar",
+"morningstar",
+"晨星"
+],
+"sources": [
+{
+"board": "morningstar",
+"host": "morningstar.wd5.myworkdayjobs.com",
+"tenant": "morningstar",
+"type": "workday"
+}
+]
+},
+{
+"name": "牛津经济研究院 Oxford Economics",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Oxford Economics",
+"牛津经济研究院"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.oxfordeconomics.com/early-careers-programmes/",
+"strict": 1
+}
+]
+},
+{
+"name": "邓白氏 Dun & Bradstreet",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"DUN & BRADSTREET (HK) LTD",
+"Dun & Bradstreet",
+"dun bradstreet",
+"邓白氏"
+],
+"sources": [
+{
+"board": "dnb",
+"type": "lever"
+}
+]
+},
+{
+"name": "环联 TransUnion",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"TransUnion",
+"TransUnion LLC",
+"环联"
+],
+"sources": [
+{
+"board": "TransUnion",
+"host": "transunion.wd5.myworkdayjobs.com",
+"tenant": "transunion",
+"type": "workday"
+}
+]
+},
+{
+"name": "Solactive",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Solactive",
+"Solactive AG",
+"solactive"
+],
+"sources": []
+},
+{
+"name": "FCC Analytics",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"FCC ANALYTICS",
+"FCC Analytics"
+],
+"sources": []
+},
+{
+"name": "长桥证券 Longbridge",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Longbridge",
+"Longbridge Group",
+"Longbridge Singapore",
+"长桥证券"
+],
+"sources": []
+},
+{
+"name": "老虎证券 Tiger Brokers",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Tiger Brokers",
+"Tiger Brokers Hong Kong",
+"老虎证券"
+],
+"sources": [
+{
+"type": "feishu",
+"host": "tigertech.jobs.feishu.cn",
+"path": "043962"
+}
+]
+},
+{
+"name": "微牛证券 Webull",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Webull",
+"Webull Securities Limited",
+"微牛证券"
+],
+"sources": []
+},
+{
+"name": "华盛证券 Valuable Capital",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Valuable Capital",
+"Valuable Capital Limited",
+"华盛证券"
+],
+"sources": []
+},
+{
+"name": "富融银行 Ele Bank",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Ele Bank",
+"Ele Bank Limited",
+"富融银行"
+],
+"sources": []
+},
+{
+"name": "KPay",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"KPay",
+"KPay Group"
+],
+"sources": [
+{
+"type": "moka",
+"host": "hire-r1.mokahr.com",
+"path": "social-recruitment",
+"org": "kpay",
+"site": 100004037
+}
+]
+},
+{
+"name": "Aspire",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Aspire",
+"Aspire IT Services",
+"Aspire Software"
+],
+"sources": []
+},
+{
+"name": "安盛 AXA",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"AXA",
+"AXA Hong Kong and Macau",
+"AXA UK",
+"AXA XL",
+"安盛"
+],
+"sources": []
+},
+{
+"name": "怡安 Aon",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Aon",
+"怡安"
+],
+"sources": []
+},
+{
+"name": "中国银行香港分行",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"BANK OF CHINA LIMITED",
+"Bank of China (Hong Kong) 中银香港",
+"中国银行",
+"中国银行香港分行"
+],
+"sources": []
+},
+{
+"name": "交通银行香港分行",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Bank of Communications Co., Ltd. Hong Kong Branch",
+"Bank of Communications Co.,Ltd.",
+"Bank of Communications Hong Kong Branch",
+"交通银行",
+"交通银行香港分行"
+],
+"sources": []
+},
+{
+"name": "友邦保险 AIA",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"AIA",
+"AIA Australia",
+"AIA Australia Limited",
+"AIA Group",
+"AIA Group Limited",
+"AIA Hong Kong and Macau",
+"aia",
+"友邦保险"
+],
+"sources": [
+{
+"board": "External",
+"host": "aia.wd3.myworkdayjobs.com",
+"tenant": "aia",
+"type": "workday"
+}
+]
+},
+{
+"name": "周大福人寿 CTF Life",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"CTF Life",
+"周大福",
+"周大福人寿"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://ctf.zhiye.com"
+}
+]
+},
+{
+"name": "保泰人寿 Bowtie",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Bowtie",
+"Bowtie Life Insurance Company",
+"Bowtie Life Insurance Company Limited",
+"保泰人寿"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://career.bowtie.com.hk/pages/intern-recruitment",
+"strict": 1
+}
+]
+},
+{
+"name": "众安银行 ZA",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"众安银行"
+],
+"sources": []
+},
+{
+"name": "WeLab Bank",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"WeLab Bank"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://welab.bamboohr.com/careers",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "恒生银行 Hang Seng",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Hang Seng",
+"Hang Seng Bank 恒生银行",
+"恒生银行"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.hangseng.com/en-hk/about/careers/internship-opportunities/"
+}
+]
+},
+{
+"name": "交银国际 BOCOM Intl",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"BOCOM Intl",
+"交银国际"
+],
+"sources": [
+{
+"base": "https://jiaoyinguoji.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "华兴资本 China Renaissance",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"China Renaissance",
+"China Renaissance Securities (Hong Kong) Limited",
+"华兴资本"
+],
+"sources": []
+},
+{
+"name": "中信银行（国际）",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"中信银行"
+],
+"sources": [
+{
+"type": "workday",
+"host": "cncbinternational.wd3.myworkdayjobs.com",
+"tenant": "cncbinternational",
+"board": "CNCBIExternalCareerSite"
+}
+]
+},
+{
+"name": "富途 Futu",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Futu",
+"Futu Holdings",
+"Futu Holdings Limited",
+"富途"
+],
+"sources": [
+{
+"host": "app.mokahr.com",
+"org": "futu5",
+"path": "campus-recruitment",
+"site": 141186,
+"type": "moka"
+}
+]
+},
+{
+"name": "宏利 Manulife",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Manulife",
+"Manulife Financial",
+"Manulife Financial Inc",
+"Manulife Hong Kong and Macau",
+"Manulife Investment Management",
+"Manulife/John Hancock",
+"宏利"
+],
+"sources": [
+{
+"board": "MFCJH_Jobs",
+"host": "manulife.wd3.myworkdayjobs.com",
+"tenant": "manulife",
+"type": "workday"
+},
+{
+"board": "MFCJH_AdminJobs",
+"host": "manulife.wd3.myworkdayjobs.com",
+"tenant": "manulife",
+"type": "workday"
+}
+]
+},
+{
+"name": "保诚香港 Prudential",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Prudential",
+"Prudential Com Sg",
+"Prudential Corporation Asia Ltd",
+"Prudential Hong Kong",
+"Prudential Plc",
+"Prudential Singapore",
+"prudential",
+"保诚香港"
+],
+"sources": [
+{
+"board": "prudential",
+"host": "prudential.wd3.myworkdayjobs.com",
+"tenant": "prudential",
+"type": "workday"
+}
+]
+},
+{
+"name": "永明金融 Sun Life",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Sun Life",
+"Sun Life Financial, Inc.",
+"Sun Life Hong Kong Limited",
+"永明金融"
+],
+"sources": [
+{
+"board": "Experienced",
+"host": "sunlife.wd3.myworkdayjobs.com",
+"tenant": "sunlife",
+"type": "workday"
+},
+{
+"board": "Experienced-Jobs",
+"host": "sunlife.wd3.myworkdayjobs.com",
+"tenant": "sunlife",
+"type": "workday"
+}
+]
+},
+{
+"name": "苏黎世保险 Zurich",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Zurich",
+"Zurich Insurance",
+"Zurich Insurance Company Ltd",
+"Zurich Insurance UK",
+"苏黎世保险",
+"苏黎世保险中国"
+],
+"sources": []
+},
+{
+"name": "达信 Marsh",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"MARSH MCLENNAN",
+"Marsh",
+"Marsh & McLennan Companies Inc",
+"Marsh Agency",
+"Marsh LLC",
+"Marsh McLennan",
+"达信"
+],
+"sources": [
+{
+"board": "MMC",
+"host": "mmc.wd1.myworkdayjobs.com",
+"tenant": "mmc",
+"type": "workday"
+}
+]
+},
+{
+"name": "安联投资 Allianz GI",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Allianz GI",
+"安联投资"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.allianz.com/global/en/allianz-commercial-early-careers",
+"strict": 1
+}
+]
+},
+{
+"name": "ING",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"ING",
+"ING Bank"
+],
+"sources": [
+{
+"board": "ICSGBLCOR",
+"host": "ing.wd3.myworkdayjobs.com",
+"tenant": "ing",
+"type": "workday"
+}
+]
+},
+{
+"name": "华利安 Houlihan Lokey",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Houlihan Lokey",
+"华利安"
+],
+"sources": [
+{
+"board": "Campus",
+"host": "hl.wd1.myworkdayjobs.com",
+"tenant": "hl",
+"type": "workday"
+}
+]
+},
+{
+"name": "路博迈 Neuberger Berman",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Neuberger Berman",
+"Neuberger Berman Group",
+"路博迈"
+],
+"sources": [
+{
+"board": "NBCareers",
+"host": "nb.wd1.myworkdayjobs.com",
+"tenant": "nb",
+"type": "workday"
+}
+]
+},
+{
+"name": "MSCI 明晟",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"MSCI",
+"MSCI Inc.",
+"明晟"
+],
+"sources": []
+},
+{
+"name": "标普全球 S&P Global",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"S&P Global",
+"S&P Global Inc.",
+"标普全球"
+],
+"sources": [
+{
+"board": "SPGI_Careers",
+"host": "spgi.wd5.myworkdayjobs.com",
+"tenant": "spgi",
+"type": "workday"
+}
+]
+},
+{
+"name": "穆迪 Moody's",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Moody's",
+"Moody's Corporation",
+"穆迪"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.moodys.com/en/category/early-career-opportunities-and-programs-jobs/49841/9442032/1",
+"strict": 1
+}
+]
+},
+{
+"name": "Keeta（美团香港）",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Keeta"
+],
+"sources": []
+},
+{
+"name": "Moloco",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Moloco"
+],
+"sources": [
+{
+"board": "moloco",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Google",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Google"
+],
+"sources": [
+{
+"type": "google"
+}
+]
+},
+{
+"name": "SAS",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"SAS"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.sas.com/en_us/careers/students-and-graduates/internships-and-fellowships.html",
+"strict": 1
+}
+]
+},
+{
+"name": "慧科讯业 Wisers",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Wisers",
+"Wisers Information Limited",
+"慧科讯业"
+],
+"sources": []
+},
+{
+"name": "货拉拉 Lalamove",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Lalamove",
+"货拉拉"
+],
+"sources": [
+{
+"board": "lalamove",
+"type": "lever"
+},
+{
+"host": "app.mokahr.com",
+"org": "huolalahr",
+"path": "campus-recruitment",
+"site": 98660,
+"type": "moka"
+}
+]
+},
+{
+"name": "Carousell",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Carousell",
+"Carousell Group"
+],
+"sources": [
+{
+"board": "CarousellGroup",
+"type": "smartrecruiters"
+}
+]
+},
+{
+"name": "树联绿碳 LeafIoT",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"LeafIoT",
+"LeafIoT Technology Limited 樹聯綠碳科技有限公司",
+"树联绿碳"
+],
+"sources": []
+},
+{
+"name": "Climind",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Climind"
+],
+"sources": []
+},
+{
+"name": "香港碳交易 Carbon Exchange",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Carbon Exchange",
+"Carbon Exchange (Hong Kong) Limited",
+"香港碳交易"
+],
+"sources": []
+},
+{
+"name": "罗技 Logitech",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Logitech",
+"罗技"
+],
+"sources": [
+{
+"board": "Logitech",
+"host": "logitech.wd5.myworkdayjobs.com",
+"tenant": "logitech",
+"type": "workday"
+}
+]
+},
+{
+"name": "Ekimetrics",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港",
+"feed": [
+"Ekimetrics"
+],
+"sources": [
+{
+"board": "ekimetrics",
+"type": "lever"
+}
+]
+},
+{
+"name": "Wavestone",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Wavestone"
+],
+"sources": [
+{
+"board": "Wavestone1",
+"type": "smartrecruiters"
+}
+]
+},
+{
+"name": "Everest Group",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Everest Global (EVG)",
+"Everest Group"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.everestglobal.com/us-en/career-opportunities/early-talent/internship",
+"strict": 1
+}
+]
+},
+{
+"name": "Emerton",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"EMERTON GROUP",
+"Emerton",
+"emertongroup"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.emerton.co/careers",
+"strict": 1
+}
+]
+},
+{
+"name": "捷成集团 Jebsen",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Jebsen",
+"Jebsen Group",
+"捷成集团"
+],
+"sources": [
+{
+"base": "https://jobs.jebsen.com",
+"type": "successfactors"
+}
+]
+},
+{
+"name": "CBRE 世邦魏理仕",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"CBRE",
+"CBRE Asia Pacific",
+"CBRE Limited",
+"世邦魏理仕"
+],
+"sources": []
+},
+{
+"name": "怡和集团 Jardine",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Jardine",
+"Jardine Engineering Corporation",
+"怡和集团"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.jardines.com/en/careers",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "ERM 环境资源管理",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"ERM",
+"erm",
+"环境资源管理"
+],
+"sources": [
+{
+"board": "ERM_ExperiencedProfessionals",
+"host": "erm.wd3.myworkdayjobs.com",
+"tenant": "erm",
+"type": "workday"
+}
+]
+},
+{
+"name": "CIGP",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"CIGP",
+"CIGP - Compagnie d'Investissements et de Gestion Privée"
+],
+"sources": []
+},
+{
+"name": "ZWC Partners",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"ZWC Management Limited",
+"ZWC Partners"
+],
+"sources": []
+},
+{
+"name": "德意志交易所 Deutsche Börse",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Deutsche Börse",
+"Deutsche Börse Group",
+"德意志交易所"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.deutsche-boerse.com/trainee",
+"strict": 1
+}
+]
+},
+{
+"name": "Computershare",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Computershare",
+"Computershare Australia",
+"Computershare Hong Kong"
+],
+"sources": [
+{
+"host": "fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "computersharecareers",
+"type": "oracle"
+},
+{
+"host": "fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_2001",
+"type": "oracle"
+}
+]
+},
+{
+"name": "CertiK",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"CertiK",
+"Certik"
+],
+"sources": [
+{
+"board": "certik",
+"type": "lever"
+}
+]
+},
+{
+"name": "RedotPay",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"RedotPay"
+],
+"sources": [
+{
+"host": "hire-r1.mokahr.com",
+"org": "redotpay",
+"path": "social-recruitment",
+"site": 100008889,
+"type": "moka"
+}
+]
+},
+{
+"name": "安信信贷 PrimeCredit",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"PrimeCredit",
+"PrimeCredit Limited",
+"安信信贷"
+],
+"sources": []
+},
+{
+"name": "HashKey 集团",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"HashKey",
+"HashKey Group",
+"集团"
+],
+"sources": [
+{
+"host": "hire-r1.mokahr.com",
+"org": "hashkey",
+"path": "social-recruitment",
+"site": 100000086,
+"type": "moka"
+}
+]
+},
+{
+"name": "OSL",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"OSL"
+],
+"sources": []
+},
+{
+"name": "Hex Trust",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Hex Trust"
+],
+"sources": [
+{
+"board": "hextrust",
+"type": "workable"
+}
+]
+},
+{
+"name": "币安 Binance",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Binance",
+"binance",
+"币安"
+],
+"sources": [
+{
+"board": "binance",
+"type": "greenhouse"
+},
+{
+"board": "binance",
+"type": "lever"
+}
+]
+},
+{
+"name": "Bitget",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Bitget"
+],
+"sources": []
+},
+{
+"name": "KuCoin",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"KuCoin",
+"KuCoin Exchange"
+],
+"sources": []
+},
+{
+"name": "MEXC",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"MEXC"
+],
+"sources": []
+},
+{
+"name": "Amber Group",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Amber Group"
+],
+"sources": []
+},
+{
+"name": "Spartan Group",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Spartan Group",
+"The Spartan Group"
+],
+"sources": []
+},
+{
+"name": "Marex",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Marex",
+"marex"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.marex.com/careers/student-graduate-careers/",
+"strict": 1
+}
+]
+},
+{
+"name": "忠意保险 Generali",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Generali",
+"Generali Hong Kong",
+"Generali Life (Hong Kong) Limited",
+"忠意保险"
+],
+"sources": []
+},
+{
+"name": "富邦人寿（香港）",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"FUBON LIFE INSURANCE (HONG KONG) COMPANY LIMITED",
+"Fubon Bank",
+"Fubon Bank (Hong Kong) Limited",
+"富邦人寿"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.fubonlife.com.hk/life_hk/html/en/career-opportunity.html",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "汉诺威再保险 Hannover Re",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Hannover Re",
+"Hannover Ruck SE",
+"汉诺威再保险"
+],
+"sources": []
+},
+{
+"name": "世联保险 Allied World",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Allied World",
+"Allied World Assurance Company",
+"世联保险"
+],
+"sources": [
+{
+"board": "AlliedWorld_Careers",
+"host": "awac.wd108.myworkdayjobs.com",
+"tenant": "awac",
+"type": "workday"
+}
+]
+},
+{
+"name": "全美人寿 Transamerica",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Transamerica",
+"Transamerica Life (Bermuda) Ltd",
+"Transamerica Life Bermuda",
+"transamerica",
+"全美人寿"
+],
+"sources": [
+{
+"board": "TLB",
+"host": "transamerica.wd5.myworkdayjobs.com",
+"tenant": "transamerica",
+"type": "workday"
+}
+]
+},
+{
+"name": "Howden 豪顿",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Howden",
+"Howden Private Wealth",
+"豪顿"
+],
+"sources": []
+},
+{
+"name": "慕尼黑再保险 Munich Re",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Munich Re",
+"慕尼黑再保险"
+],
+"sources": []
+},
+{
+"name": "SCOR 再保险",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"SCOR",
+"再保险"
+],
+"sources": [
+{
+"host": "fa-errt-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_2001",
+"type": "oracle"
+},
+{
+"host": "fa-errt-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "jobsearch",
+"type": "oracle"
+},
+{
+"host": "fa-errt-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX",
+"type": "oracle"
+}
+]
+},
+{
+"name": "美国再保险 RGA",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"RGA",
+"rga",
+"美国再保险"
+],
+"sources": []
+},
+{
+"name": "Milliman 明德",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Milliman",
+"明德"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.milliman.com/",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "Bybit",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Bybit",
+"Bybit Limited"
+],
+"sources": [
+{
+"board": "bybit",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Odoo",
+"cat": "2 电商互联网",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Odoo"
+],
+"sources": []
+},
+{
+"name": "Prophet 铂慧",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Prophet",
+"铂慧"
+],
+"sources": [
+{
+"type": "greenhouse",
+"board": "prophet"
+}
+]
+},
+{
+"name": "Alaya Consulting",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Alaya Consulting",
+"Alaya Consulting Limited"
+],
+"sources": []
+},
+{
+"name": "RONIN Research",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"RONIN Research",
+"RONIN Research (HK) Limited"
+],
+"sources": []
+},
+{
+"name": "WPP Media",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"WPP Media"
+],
+"sources": [
+{
+"board": "wppmedia",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "信永中和（香港）",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"SHINEWING (HK) CPA Limited",
+"信永中和"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://job.shinewing.com/job/campus",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "BDO 香港立信德豪",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"BDO",
+"香港立信德豪"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.bdo.com.hk/en-gb/careers/students-graduates",
+"strict": 1
+}
+]
+},
+{
+"name": "Prada",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Prada"
+],
+"sources": [
+{
+"base": "https://jobs.pradagroup.com",
+"type": "successfactors"
+}
+]
+},
+{
+"name": "英美烟草 BAT",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"BAT",
+"英美烟草"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.bat.com/en/early-careers",
+"strict": 1
+}
+]
+},
+{
+"name": "华纳兄弟探索",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Warner Bros.",
+"Warner Bros. Discovery",
+"华纳兄弟探索"
+],
+"sources": [
+{
+"board": "global",
+"host": "warnerbros.wd5.myworkdayjobs.com",
+"tenant": "warnerbros",
+"type": "workday"
+}
+]
+},
+{
+"name": "瑰丽酒店集团 Rosewood",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Rosewood",
+"Rosewood Hotel Group",
+"瑰丽酒店集团"
+],
+"sources": []
+},
+{
+"name": "鹰君集团 Great Eagle",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Great Eagle",
+"Great Eagle Holdings",
+"鹰君集团"
+],
+"sources": [
+{
+"host": "fa-eqgp-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_1001",
+"type": "oracle"
+}
+]
+},
+{
+"name": "恒隆地产 Hang Lung",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Hang Lung",
+"Hang Lung Properties",
+"Hang Lung Properties Ltd",
+"恒隆地产"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.hanglung.com/zh-cn/careers/internship-program",
+"strict": 1
+}
+]
+},
+{
+"name": "QIMA 启迈",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"QIMA",
+"qima",
+"启迈"
+],
+"sources": [
+{
+"board": "QIMA",
+"type": "smartrecruiters"
+}
+]
+},
+{
+"name": "招商轮船",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"招商轮船"
+],
+"sources": [
+{
+"base": "https://cmhk.zhiye.com",
+"type": "beisen"
+}
+]
+},
+{
+"name": "香港电讯 / 电讯盈科 HKT",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"HKT",
+"PCCW",
+"PCCW Global",
+"PCCW-HKT DataCom Services Ltd",
+"电讯盈科",
+"香港电讯"
+],
+"sources": [
+{
+"base": "https://job.pccw.com",
+"type": "successfactors"
+}
+]
+},
+{
+"name": "中国移动香港",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"China Mobile Hong Kong Company Limited",
+"中国移动",
+"中国移动香港"
+],
+"sources": []
+},
+{
+"name": "CASETiFY",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"CASETiFY",
+"Casetify"
+],
+"sources": [
+{
+"board": "casetify",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "连卡佛 Lane Crawford",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Lane Crawford",
+"Lane Crawford Ltd",
+"连卡佛"
+],
+"sources": [
+{
+"base": "https://careers.lanecrawford.com.hk",
+"type": "successfactors"
+}
+]
+},
+{
+"name": "DFI 零售集团",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"DFI",
+"DFI Retail Group",
+"零售集团"
+],
+"sources": []
+},
+{
+"name": "德昌电机 Johnson Electric",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Johnson Electric",
+"Johnson Electric 德昌电机",
+"德昌电机"
+],
+"sources": [
+{
+"board": "Career_JE",
+"host": "johnsonelectric.wd3.myworkdayjobs.com",
+"tenant": "johnsonelectric",
+"type": "workday"
+}
+]
+},
+{
+"name": "嘉里物流 Kerry Logistics",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Kerry Logistics",
+"Kerry Logistics 嘉里物流",
+"嘉里物流"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.kln.com/en/careers/young-executives-academy/hong-kong",
+"strict": 1
+}
+]
+},
+{
+"name": "Hypebeast",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Hypebeast",
+"hypebeast"
+],
+"sources": [
+{
+"board": "hypebeast",
+"type": "lever"
+}
+]
+},
+{
+"name": "历峰集团 Richemont",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Richemont",
+"Richemont Asia Pacific Limited",
+"Richemont Australia Pty Ltd",
+"richemont",
+"历峰集团"
+],
+"sources": [
+{
+"board": "broadbean_external",
+"host": "richemont.wd3.myworkdayjobs.com",
+"tenant": "richemont",
+"type": "workday"
+},
+{
+"board": "richemont",
+"host": "richemont.wd3.myworkdayjobs.com",
+"tenant": "richemont",
+"type": "workday"
+}
+]
+},
+{
+"name": "爱马仕 Hermès",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Hermès",
+"Hermès International",
+"爱马仕"
+],
+"sources": [
+{
+"host": "fa-eoic-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "jobsearch",
+"type": "oracle"
+},
+{
+"host": "fa-eoic-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX_12001",
+"type": "oracle"
+},
+{
+"host": "fa-eoic-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "CX",
+"type": "oracle"
+}
+]
+},
+{
+"name": "LVMH",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"LVMH",
+"LVMH Fragrance Brands",
+"LVMH Perfumes & Cosmetics"
+],
+"sources": [
+{
+"host": "eljs.fa.us2.oraclecloud.com",
+"site": "jobsearch",
+"type": "oracle"
+},
+{
+"host": "eljs.fa.us2.oraclecloud.com",
+"site": "CX",
+"type": "oracle"
+}
+]
+},
+{
+"name": "开云集团 Kering",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Kering",
+"Kering Eyewear",
+"开云集团"
+],
+"sources": []
+},
+{
+"name": "雅诗兰黛 Estée Lauder",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Estée Lauder",
+"Estée Lauder Companies 雅诗兰黛",
+"雅诗兰黛"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.elcompanies.com/en/careers/students/internships",
+"strict": 1
+}
+]
+},
+{
+"name": "爱德曼 Edelman",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Edelman",
+"Edelman Intelligence",
+"爱德曼"
+],
+"sources": [
+{
+"type": "workday",
+"host": "djeholdings.wd5.myworkdayjobs.com",
+"tenant": "djeholdings",
+"board": "edelman-careers-E200"
+}
+]
+},
+{
+"name": "IQVIA 艾昆纬",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"IQVIA",
+"IQVIA Holdings",
+"艾昆纬"
+],
+"sources": [
+{
+"type": "workday",
+"host": "iqvia.wd1.myworkdayjobs.com",
+"tenant": "iqvia",
+"board": "IQVIA"
+}
+]
+},
+{
+"name": "彪马 PUMA",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"PUMA",
+"PUMA Group",
+"PUMA International Trading Services Limited",
+"Puma",
+"彪马"
+],
+"sources": [
+{
+"type": "workday",
+"host": "puma.wd502.myworkdayjobs.com",
+"tenant": "puma",
+"board": "Jobs_at_Puma"
+}
+]
+},
+{
+"name": "安德玛 Under Armour",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Under Armour",
+"安德玛"
+],
+"sources": [
+{
+"base": "https://careers.underarmour.com",
+"type": "successfactors"
+}
+]
+},
+{
+"name": "Lidl Asia",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Lidl Asia"
+],
+"sources": []
+},
+{
+"name": "英仕曼 Man Group",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Man Group",
+"英仕曼"
+],
+"sources": [
+{
+"board": "mangroup",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Y-Intercept",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Y-Intercept",
+"Y-Intercept (Hong Kong) Limited",
+"y-intercept"
+],
+"sources": [
+{
+"board": "yintercepthongkonglimited",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Jump Trading",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Jump Trading",
+"jumptrading"
+],
+"sources": [
+{
+"type": "greenhouse",
+"board": "jumptrading"
+}
+]
+},
+{
+"name": "Squarepoint",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Squarepoint",
+"Squarepoint Capital"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.squarepoint-capital.com/early-careers",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "ExodusPoint",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"ExodusPoint"
+],
+"sources": [
+{
+"board": "exoduspoint",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Balyasny",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Balyasny",
+"Balyasny Asset Management"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.bamfunds.com/careers/internships",
+"strict": 1
+}
+]
+},
+{
+"name": "Jain Global",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Jain Global"
+],
+"sources": [
+{
+"board": "ExternalSite",
+"host": "jainglobal.wd5.myworkdayjobs.com",
+"tenant": "jainglobal",
+"type": "workday"
+}
+]
+},
+{
+"name": "Engineers Gate",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Engineers Gate"
+],
+"sources": [
+{
+"board": "engineersgate",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Arrowpoint",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Arrowpoint",
+"Arrowpoint Investment Partners"
+],
+"sources": []
+},
+{
+"name": "Verition",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Verition"
+],
+"sources": [
+{
+"type": "greenhouse",
+"board": "veritiongroupllcinternships"
+}
+]
+},
+{
+"name": "Flow Traders",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Flow Traders"
+],
+"sources": [
+{
+"board": "flowtraders",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "Tower Research Capital",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Tower Research Capital"
+],
+"sources": [
+{
+"type": "greenhouse",
+"board": "towerresearchcapital"
+}
+]
+},
+{
+"name": "Marshall Wace",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "香港",
+"feed": [
+"Marshall Wace",
+"Marshall Wace Internship Programmes"
+],
+"sources": [
+{
+"board": "mwinternshipprogram",
+"type": "greenhouse"
+}
+]
+},
+{
+"name": "中银香港 BOCHK",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"BOCHK",
+"Bank of China (Hong Kong) 中银香港",
+"中银香港"
+],
+"sources": []
+},
+{
+"name": "招商局资本",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"招商局资本"
+],
+"sources": []
+},
+{
+"name": "绿动资本",
+"cat": "1 金融",
+"fit": "高",
+"star": false,
+"loc": "内地",
+"feed": [
+"绿动资本"
+],
+"sources": []
+},
+{
+"name": "HKTVmall",
+"cat": "2 电商互联网",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"HKTVmall"
+],
+"sources": []
+},
+{
+"name": "中电 CLP",
+"cat": "3 新能源与能源",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"CLP",
+"CLP Power 中电",
+"中电"
+],
+"sources": [
+{
+"host": "iabhtj.fa.ocs.oraclecloud.com",
+"site": "CLP-Recruitment-System",
+"type": "oracle"
+},
+{
+"type": "page",
+"url": "https://www.clp.com.hk/en/careers/internship-trainee-programmes/internship"
+}
+]
+},
+{
+"name": "香港机场管理局",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Airport Authority Hong Kong 香港机场管理局",
+"香港机场管理局"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.hongkongairport.com/en/careers/programmes/internship.page"
+}
+]
+},
+{
+"name": "香港贸发局 HKTDC",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"HKTDC",
+"香港贸发局"
+],
+"sources": [
+{
+"type": "oracle",
+"host": "hktdc-iabptj.fa.ocs.oraclecloud.com",
+"site": "CX_1"
+}
+]
+},
+{
+"name": "数码港 Cyberport",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": false,
+"loc": "香港",
+"feed": [
+"Cyberport",
+"数码港"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.cyberport.hk/en/entrepreneurship/hyab_youth_start_up_internship_programme_2026/",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "CMC资本",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"CMC",
+"资本"
+],
+"sources": []
+},
+{
+"name": "第一创业证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"第一创业证券"
+],
+"sources": [
+{
+"type": "hotjob",
+"host": "wecruit.hotjob.cn",
+"su": "SU6212eaf20dcad466450cc295"
+}
+]
+},
+{
+"name": "方正证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"方正证券"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://foundersc.zhiye.com"
+}
+]
+},
+{
+"name": "华创证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"华创证券"
+],
+"sources": []
+},
+{
+"name": "中银证券",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中银证券"
+],
+"sources": [
+{
+"type": "beisen_html",
+"base": "https://bocichina.zhiye.com",
+"intern": "/Intern",
+"campus": "/Campus"
+}
+]
+},
+{
+"name": "富国基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"富国基金"
+],
+"sources": []
+},
+{
+"name": "光大保德信基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"光大保德信基金"
+],
+"sources": []
+},
+{
+"name": "东方红资产管理",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"东方红资产管理"
+],
+"sources": []
+},
+{
+"name": "凯丰投资",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"凯丰投资"
+],
+"sources": []
+},
+{
+"name": "红杉中国",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"红杉中国"
+],
+"sources": []
+},
+{
+"name": "真格基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"真格基金"
+],
+"sources": []
+},
+{
+"name": "蓝驰创投",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"蓝驰创投"
+],
+"sources": []
+},
+{
+"name": "洪泰基金",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"洪泰基金"
+],
+"sources": []
+},
+{
+"name": "黑蚁资本",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"黑蚁资本"
+],
+"sources": []
+},
+{
+"name": "东证期货",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"东证期货"
+],
+"sources": []
+},
+{
+"name": "中证鹏元",
+"cat": "1 金融",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"中证鹏元"
+],
+"sources": []
+},
+{
+"name": "香港电灯 HK Electric",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"HK Electric",
+"HK Electric 港灯",
+"香港电灯"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.hkelectric.com/en/our-people/job-opportunities/graduate-trainee",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "中华煤气 Towngas",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Towngas",
+"Towngas 香港中华煤气",
+"中华煤气"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.towngas.com/careers/job-opportunities/towngas-summer-internship-programme-hong-kong/",
+"strict": 1
+}
+]
+},
+{
+"name": "中广核 CGN",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"CGN",
+"中广核"
+],
+"sources": []
+},
+{
+"name": "阳光电源",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"阳光电源"
+],
+"sources": []
+},
+{
+"name": "隆基绿能",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"隆基绿能"
+],
+"sources": []
+},
+{
+"name": "天合光能",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"天合光能"
+],
+"sources": []
+},
+{
+"name": "上汽集团",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"上汽集团"
+],
+"sources": []
+},
+{
+"name": "广汽集团",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"广汽集团"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.gac.com.cn/cn/talent",
+"strict": 1
+}
+]
+},
+{
+"name": "屈臣氏集团 A.S. Watson",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"A.S. Watson",
+"A.S. Watson Group 屈臣氏集团",
+"屈臣氏集团"
+],
+"sources": [
+{
+"host": "fa-erar-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "watsonsmy",
+"type": "oracle"
+},
+{
+"host": "fa-erar-saasfaprod1.fa.ocs.oraclecloud.com",
+"site": "aswatson-hk",
+"type": "oracle"
+}
+]
+},
+{
+"name": "利丰 Li & Fung",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港",
+"feed": [
+"Li & Fung",
+"Li & Fung 利丰",
+"利丰"
+],
+"sources": [
+{
+"board": "FungGroup",
+"host": "lifung.wd3.myworkdayjobs.com",
+"tenant": "lifung",
+"type": "workday"
+},
+{
+"board": "LiFung",
+"host": "lifung.wd3.myworkdayjobs.com",
+"tenant": "lifung",
+"type": "workday"
+}
+]
+},
+{
+"name": "启林投资",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "内地",
+"feed": [
+"启林投资"
+],
+"sources": []
+}
+]

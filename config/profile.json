@@ -1,0 +1,28 @@
+{
+  "说明": "改这里就能调整判断标准，不用动代码",
+  "intern_grad": "2027-12",
+  "fulltime_grad": "2027-09",
+  "summer_year": 2027,
+  "fulltime_cohort": 2028,
+  "edge_months": 4,
+  "directions": {
+    "电商": "e-?commerce|online retail|marketplace|merchandis|cross.?border|category manage|电商|跨境|品类|选品|独立站|店铺运营|海外营销|海外市场|用户增长|直播运营",
+    "金融分析与投研": "invest(?!igat)|equity|equities|research|credit|corporate financ|financial analy|\\bfinance\\b|valuation|asset management|wealth|portfolio|\\bfund|bank|capital market|m&a|treasury|fixed income|infrastructure invest|投资|投研|研究|行研|投行|承做|固收|信贷|对公|财务分析|资管|基金|财富|资产管理|估值|并购|金融",
+    "风控": "\\brisk|风险|风控|反欺诈|贷后|model validation",
+    "期权与交易": "\\boptions?\\b|derivativ|trading|trader|\\bmarkets\\b|structur(ed|ing)|clearing|margin|volatility|futures|期权|衍生品|交易|做市|结构化|期货|清算|量化",
+    "数据与商业分析": "\\bdata\\b|analytic|analyst|business intelligence|strateg|insight|\\bproduct\\b|consult|数据|分析|商业|策略|战略|经营|产品|洞察|咨询|管培"
+  },
+  "low_words": "hardware|mechanical|electrical|civil|firmware|embedded|survey|architect|nurse|chef|kitchen|f&b|housekeep|front office|legal|lawyer|pharma|clinical|laborator|cabin|pilot|driver|store|retail assistant|sales associate|硬件|嵌入式|机械|电气|结构|工艺|化学|材料|医学|临床|药|护理|土木|施工|美术|原画|动画|音频|编导|剪辑|视频|教师|辅导|老师|客服|厨|餐|前厅|客房|司机|法务|律师|前端|后端|客户端|测试|运维|驱动|芯片|电路|算法研究员|人力|招聘|HRBP|行政|前台|门店|柜员|理赔|查勘|安全员|质检|焊|光学|射频|engineer|developer|algorithm|工程师|开发|算法|大模型|推理|算子|infra\\b|human resource|\\bhr\\b",
+  "mainland_summer_months": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "star_every_minutes": 30,
+  "other_every_hours": 4,
+  "digest_hour_utc": 13,
+  "digest_max_companies": 25,
+  "burst_min": 8
+}
