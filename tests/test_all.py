@@ -301,6 +301,18 @@ class Flow(unittest.TestCase):
             r = json.loads((s.d / "relay.json").read_text()); late = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(minutes=40)
             s.assertNotIn(key, [x[0] for x in M.plan(cos, st, late, P1, False, r)])            # 用过了，Mac 还在线：不打扰网站
             r[key]["at"] = now(9); s.assertIn(key, [x[0] for x in M.plan(cos, st, late, P1, False, r)]); s.assertNotIn(key, r)      # Mac 离线：直接抓
+    def test_nudge(s):
+        """GitHub 漏跑了才替它触发，正在跑或刚跑过就不管。"""
+        now = dt.datetime(2026, 12, 26, 3, 0)
+        def go(*last):
+            calls = []
+            def run(cmd, **k): calls.append(cmd[1]); return mock.Mock(stdout=json.dumps(list(last)))
+            with mock.patch.object(Y.subprocess, "run", run): Y.nudge(now)
+            return calls
+        r = lambda t, st="completed": dict(createdAt=f"2026-12-26T{t}:00Z", status=st)
+        s.assertEqual(go(r("02:10")), ["run", "workflow"]); s.assertEqual(go(), ["run", "workflow"])
+        s.assertEqual(go(r("02:40")), ["run"]); s.assertEqual(go(r("02:10", "in_progress")), ["run"])
+        with mock.patch.object(Y.subprocess, "run", side_effect=FileNotFoundError): s.assertEqual(Y.nudge(now), "")
     def test_relay_push(s):
         """只推一个文件到 mac 分支，不碰代码；JD只留判断要用的句子。"""
         g = lambda d, *a: subprocess.run(["git", "-C", str(d), *a], check=True, capture_output=True, text=True).stdout.strip()

@@ -59,6 +59,19 @@ def push(relay):
     git("push", "-q", "-f", "origin", f"{git('commit-tree', tree, '-m', 'Mac 抓到的岗位')}:refs/heads/mac")
 
 
+def nudge(now):
+    """GitHub 的定时任务有时会晚或漏掉。超过35分钟没跑过，就替它触发一轮。工作流被停用时会失败，正好不管。"""
+    gh = lambda *a: subprocess.run(["gh", *a], cwd=M.ROOT, capture_output=True, text=True, check=True, timeout=60).stdout
+    try:
+        last = json.loads(gh("run", "list", "--workflow", "watch.yml", "--limit", "1", "--json", "createdAt,status"))
+        if last and (last[0]["status"] != "completed" or now - dt.datetime.fromisoformat(last[0]["createdAt"].rstrip("Z")) < dt.timedelta(minutes=35)):
+            return ""
+        gh("workflow", "run", "watch.yml", "-f", "mode=正常跑一轮")
+        return "，GitHub 没按时跑，已替它触发一轮"
+    except (subprocess.SubprocessError, OSError, ValueError, KeyError):
+        return ""
+
+
 def main(argv=None):
     a = argparse.ArgumentParser()
     a.add_argument("--all", action="store_true")
@@ -94,7 +107,8 @@ def main(argv=None):
         push(relay)
     for n, x in (("state", st), ("relay", relay), ("cache", cache)):
         M.save(HOME / f"{n}.json", x)
-    print(f"{now:%m-%d %H:%M} 查{len(tasks)}个，成功{good}个" + (f"，没抓到：{'、'.join(bad[:8])}" if bad else "") + ("" if good and not a.dry else "，没有上传"))
+    more = "" if a.dry else nudge(dt.datetime.now(dt.timezone.utc).replace(tzinfo=None))
+    print(f"{now:%m-%d %H:%M} 查{len(tasks)}个，成功{good}个" + (f"，没抓到：{'、'.join(bad[:8])}" if bad else "") + ("" if good and not a.dry else "，没有上传") + more)
     return 0
 
 
