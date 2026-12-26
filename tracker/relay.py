@@ -6,7 +6,7 @@ python -m tracker.relay --dry      只抓不上传
 
 不读邮箱密码，也不发邮件。只上传岗位名、地点、链接，和JD里关于毕业时间、暑期、签证、截止日的句子。
 """
-import argparse, datetime as dt, json, os, re, subprocess
+import argparse, concurrent.futures as cf, datetime as dt, itertools, json, os, re, subprocess
 from . import judge as J, main as M, sources as S
 
 TYPES = {"workday"}
@@ -76,7 +76,10 @@ def main(argv=None):
     st, relay, cache = M.load(HOME / "state.json", {"sources": {}}), M.load(HOME / "relay.json", {}), M.load(HOME / "cache.json", {})
     tasks = [t for t in M.plan(companies, st, now, P, a.all) if t[1]["type"] in TYPES]
     good, bad = 0, []
-    for key, s, cos, raw, err in M.fetch_all(tasks):
+    tasks.sort(key=lambda t: not any(c["star"] for c in t[2]))
+    with cf.ThreadPoolExecutor(3) as ex:  # 分三队，自己的电脑不用排成一长队
+        got = list(itertools.chain.from_iterable(ex.map(M.run_group, [tasks[i::3] for i in range(3)])))
+    for key, s, cos, raw, err in got:
         v = st["sources"].setdefault(key, {})
         v["last_try"] = now.isoformat(timespec="seconds")
         if raw or isinstance(err, S.NoneNow):
