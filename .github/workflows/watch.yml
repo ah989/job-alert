@@ -34,6 +34,10 @@ jobs:
           [ "$code" = "0" ] || exit 1
           git fetch -q --depth=1 origin data
           mkdir -p data && git archive FETCH_HEAD data | tar -x
+      - name: 取回 Mac 抓好的结果
+        run: |
+          # 没装 Mac 小任务、或者没取到，都不影响后面，会改成直接抓
+          git fetch -q --depth=1 origin mac 2>/dev/null && git show FETCH_HEAD:relay.json > relay.json || rm -f relay.json
       - name: 运行
         env:
           MAIL_USER: ${{ secrets.MAIL_USER }}

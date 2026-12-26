@@ -1,4 +1,6 @@
 data/
+/mac/
+/relay.json
 __pycache__/
 .DS_Store
 .venv/

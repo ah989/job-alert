@@ -5,7 +5,7 @@ python -m tracker.main --all      不管时间间隔，所有来源都查一遍
 python -m tracker.main --check    只测试每个来源能不能抓到，不存档、不发邮件
 python -m tracker.main --testmail 发一封测试邮件
 """
-import argparse, collections, concurrent.futures as cf, datetime as dt, hashlib, json, os, re, sys, traceback
+import argparse, collections, concurrent.futures as cf, datetime as dt, hashlib, itertools, json, os, re, sys, traceback
 from pathlib import Path
 from urllib.parse import urlsplit
 from . import judge as J, mail, news as N, program as G, sources as S
@@ -13,6 +13,7 @@ from . import judge as J, mail, news as N, program as G, sources as S
 ROOT = Path(os.environ.get("JT_ROOT") or Path(__file__).resolve().parent.parent)
 JOBS, STATE, REJ = ROOT / "data/jobs.json", ROOT / "data/state.json", ROOT / "data/rejected.json"
 PROG = ROOT / "data/programs.json"
+RELAY = ROOT / "relay.json"  # Mac 抓好送来的结果，见 relay.py
 FIT = {"高": 0, "中": 1, "冲刺": 1, "低": 2}
 REPOST_DAYS = 45  # 同名岗位消失这么久又出现，当作新岗位
 
@@ -61,8 +62,8 @@ def run_group(tasks):
     return out
 
 
-def plan(companies, st, now, P, everything):
-    """决定这一轮查哪些来源。重点公司每轮都查，其余隔几小时查一次。"""
+def plan(companies, st, now, P, everything, relay={}):
+    """决定这一轮查哪些来源。重点公司每轮都查，其余隔几小时查一次。Mac 送来新结果的马上用；Mac 刚送过的不再去打扰网站。"""
     by = {}
     for c in companies:
         for s in c["sources"]:
@@ -77,6 +78,12 @@ def plan(companies, st, now, P, everything):
         due.append((n, {"type": n}, None, N.HOURS * 60))
     out = []
     for k, s, cos, gap in due:
+        at = relay.get(k, {}).get("at", "")
+        if at and (now - dt.datetime.fromisoformat(at)).total_seconds() < (gap + 120) * 60:
+            if everything or at > st["sources"].get(k, {}).get("relay", ""):
+                out.append((k, s, cos))
+            continue
+        relay.pop(k, None)  # 太旧，Mac 可能关机了，改回直接抓
         last = st["sources"].get(k, {}).get("last_try")
         if everything or not last or st["sources"][k].get("busy") or (now - dt.datetime.fromisoformat(last)).total_seconds() >= gap * 60 - 300:
             out.append((k, s, cos))
@@ -93,6 +100,12 @@ def fetch_all(tasks):
     with cf.ThreadPoolExecutor(16) as ex:
         for r in ex.map(run_group, g.values()):
             yield from r
+
+
+def from_relay(tasks, relay):
+    for k, s, cos in tasks:
+        r = relay[k]
+        yield k, s, cos, r["rows"], S.NoneNow(r["none"]) if r.get("none") else None
 
 
 def absorb(raw, co, key, first, jobs, rej, progs, now, P):
@@ -268,12 +281,17 @@ def main(argv=None):
         for n in c["feed"]:
             alias.setdefault(n.lower(), c)
     find = N.matcher(companies)
-    tasks = plan(companies, st, now, P, a.all or a.check)
-    print(f"这一轮查{len(tasks)}个来源")
+    relay = load(RELAY, {})
+    seen = max((v["at"] for v in relay.values()), default="")
+    tasks = plan(companies, st, now, P, a.all or a.check, relay)
+    mine, rest = [t for t in tasks if t[0] in relay], [t for t in tasks if t[0] not in relay]
+    print(f"这一轮查{len(tasks)}个来源" + (f"，其中{len(mine)}个用Mac送来的结果（{seen[5:16].replace('T', ' ')} UTC）" if mine else ""))
     new, good, healthy = [], 0, set()
-    for key, s, cos, raw, err in fetch_all(tasks):
+    for key, s, cos, raw, err in itertools.chain(from_relay(mine, relay), fetch_all(rest)):
         v = st["sources"].setdefault(key, {"fails": 0, "ready": False})
         v["last_try"] = now.isoformat(timespec="seconds")
+        if key in relay:
+            v["relay"] = relay[key]["at"]
         if not (isinstance(err, str) and " 429 " in err):
             v.pop("busy", None)
         v["companies"] = [c["name"] for c in cos or []]

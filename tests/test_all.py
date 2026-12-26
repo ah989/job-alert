@@ -1,9 +1,9 @@
-import datetime as dt, email, json, os, sys, tempfile, unittest
+import datetime as dt, email, json, os, subprocess, sys, tempfile, unittest
 from email import policy
 from pathlib import Path
 from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from tracker import discover as D, judge as J, main as M, news as N, sources as S
+from tracker import discover as D, judge as J, main as M, news as N, relay as Y, sources as S
 FX = Path(__file__).parent / "fixtures"
 fx = lambda n: json.loads((FX / f"{n}.json").read_text("utf-8"))
 P = json.loads((Path(__file__).resolve().parent.parent / "config/profile.json").read_text("utf-8"))
@@ -286,6 +286,30 @@ class Flow(unittest.TestCase):
         with mock.patch.object(M, "run_group", lambda ts: [(k, src, c, [], "HTTPError 429 429 Client Error") if k == key else (k, src, c, M.fetch(src), None) for k, src, c in ts]): s.go()
         s.assertEqual(st()["sources"][key]["fails"], 1)
         s.go(); s.assertNotIn("busy", st()["sources"][key]); s.assertEqual(st()["sources"][key]["fails"], 0)
+    def test_mac_relay(s):
+        """Mac 送来的结果：照常提醒，不再去抓网站；同一份不重复用；太旧就改回直接抓。"""
+        key, now = "greenhouse:abc", lambda h=0: (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(hours=h)).isoformat(timespec="seconds")
+        job = lambda i, t: S.job(i, t, f"https://a/{i}", "Hong Kong", jd="graduating between December 2027 and July 2028")
+        def give(at, *rows): (s.d / "relay.json").write_text(json.dumps({key: dict(at=at, rows=list(rows), none="")}))
+        base, hit = job(1, "Internal Audit Manager"), []
+        with mock.patch.object(M, "RELAY", s.d / "relay.json"), mock.patch.dict(S.ADAPTERS, page=lambda x: [dict(S.job("p", "x", "https://y", kind="page"), lines=list(s.lines))], greenhouse=lambda x: hit.append(1) or [dict(base)]), \
+             mock.patch.dict(S.FEEDS, {}, clear=True), mock.patch.dict(N.SITES, {}, clear=True):
+            give(now(0.5), base); M.main([]); self_n = len(s.box)
+            give(now(), base, job(2, "2027 Summer Internship Programme")); M.main([])
+            s.assertEqual(hit, []); s.assertEqual(len(s.box), self_n + 1); s.assertIn("暑期实习开了：甲银行", s.box[-1]["Subject"]); s.assertIn("你符合", s.body())
+            st = json.loads((s.d / "data/state.json").read_text()); P1, cos = json.loads((s.d / "config/profile.json").read_text()), json.loads((s.d / "config/companies.json").read_text())
+            r = json.loads((s.d / "relay.json").read_text()); late = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(minutes=40)
+            s.assertNotIn(key, [x[0] for x in M.plan(cos, st, late, P1, False, r)])            # 用过了，Mac 还在线：不打扰网站
+            r[key]["at"] = now(9); s.assertIn(key, [x[0] for x in M.plan(cos, st, late, P1, False, r)]); s.assertNotIn(key, r)      # Mac 离线：直接抓
+    def test_relay_push(s):
+        """只推一个文件到 mac 分支，不碰代码；JD只留判断要用的句子。"""
+        g = lambda d, *a: subprocess.run(["git", "-C", str(d), *a], check=True, capture_output=True, text=True).stdout.strip()
+        up, me = s.d / "up.git", s.d / "me"; subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(up)], check=True); subprocess.run(["git", "init", "-q", "-b", "main", str(me)], check=True)
+        g(me, "config", "user.name", "t"); g(me, "config", "user.email", "t@t"); g(me, "remote", "add", "origin", str(up)); (me / "a").write_text("1"); g(me, "add", "a"); g(me, "commit", "-qm", "x"); g(me, "push", "-q", "origin", "main")
+        with mock.patch.object(M, "ROOT", me): Y.push({"k": 1}); Y.push({"k": "二"})
+        s.assertEqual(g(up, "ls-tree", "--name-only", "mac"), "relay.json"); s.assertEqual(json.loads(g(up, "show", "mac:relay.json")), {"k": "二"}); s.assertEqual(g(up, "rev-list", "--count", "mac"), "1"); s.assertEqual(g(up, "ls-tree", "--name-only", "main"), "a")
+        long = "About us. " * 80 + "You are graduating between December 2027 and July 2028. " + "We value teamwork. " * 80
+        x = Y.excerpt(long); s.assertLess(len(x), 400); s.assertEqual(J.grad_check(x, J.ym(2027, 12), 4), J.grad_check(long, J.ym(2027, 12), 4))
     def test_first_scan_is_quiet(s):
         s.jobs.append(S.job(2, "2027 Summer Internship Programme", "https://a/2", "Hong Kong")); s.go(); s.assertEqual(len(s.box), 1)
         s.assertNotIn("开了：", s.box[0]["Subject"]); s.assertIn("甲银行", s.body()); s.assertEqual(s.prog("甲银行")["state"], "open")
