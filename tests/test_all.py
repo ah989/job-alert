@@ -311,7 +311,7 @@ class Flow(unittest.TestCase):
             return calls
         r = lambda t, st="completed": dict(createdAt=f"2026-12-26T{t}:00Z", status=st)
         s.assertEqual(go(r("02:10")), ["run", "workflow"]); s.assertEqual(go(), ["run", "workflow"])
-        s.assertEqual(go(r("02:40")), ["run"]); s.assertEqual(go(r("02:10", "in_progress")), ["run"])
+        s.assertEqual(go(r("02:31")), ["run", "workflow"]); s.assertEqual(go(r("02:41")), ["run"]); s.assertEqual(go(r("02:10", "in_progress")), ["run"])
         with mock.patch.object(Y.subprocess, "run", side_effect=FileNotFoundError): s.assertEqual(Y.nudge(now), "")
     def test_relay_push(s):
         """只推一个文件到 mac 分支，不碰代码；JD只留判断要用的句子。"""

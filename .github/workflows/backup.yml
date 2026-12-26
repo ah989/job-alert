@@ -1,0 +1,21 @@
+name: 备用定时
+# “盯岗位”自己的定时有时会晚或漏掉。这里每半小时看一眼，超过25分钟没跑过就启动一轮。
+on:
+  schedule:
+    - cron: "26,56 * * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          last=$(gh run list --workflow watch.yml --limit 1 --json createdAt,status --jq '.[0] | if .status != "completed" then now else (.createdAt | fromdate) end')
+          age=$(( $(date +%s) - ${last%.*} ))
+          echo "上一轮是$((age / 60))分钟前"
+          if [ "$age" -gt 1500 ]; then gh workflow run watch.yml -f mode=正常跑一轮; echo "已启动一轮"; fi

@@ -60,11 +60,11 @@ def push(relay):
 
 
 def nudge(now):
-    """GitHub 的定时任务有时会晚或漏掉。超过35分钟没跑过，就替它触发一轮。工作流被停用时会失败，正好不管。"""
+    """GitHub 的定时任务有时会晚或漏掉。超过25分钟没跑过，就替它触发一轮。工作流被停用时会失败，正好不管。"""
     gh = lambda *a: subprocess.run(["gh", *a], cwd=M.ROOT, capture_output=True, text=True, check=True, timeout=60).stdout
     try:
         last = json.loads(gh("run", "list", "--workflow", "watch.yml", "--limit", "1", "--json", "createdAt,status"))
-        if last and (last[0]["status"] != "completed" or now - dt.datetime.fromisoformat(last[0]["createdAt"].rstrip("Z")) < dt.timedelta(minutes=35)):
+        if last and (last[0]["status"] != "completed" or now - dt.datetime.fromisoformat(last[0]["createdAt"].rstrip("Z")) < dt.timedelta(minutes=25)):
             return ""
         gh("workflow", "run", "watch.yml", "-f", "mode=正常跑一轮")
         return "，GitHub 没按时跑，已替它触发一轮"
