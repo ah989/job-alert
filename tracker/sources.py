@@ -40,11 +40,17 @@ def http(method, url, **kw):
         r = s.request(method, url, **kw)
     except (requests.ConnectionError, requests.Timeout):
         r = None
-    if r is None or r.status_code in (429, 500, 502, 503, 504):
+    if r is None or r.status_code in (500, 502, 503, 504):
         time.sleep(3)  # 偶尔的网络抖动，隔几秒再试一次
         r = s.request(method, url, **kw)
+    for n in (1, 2):
+        if r.status_code != 429:
+            break
+        after = r.headers.get("Retry-After") or ""  # 对方说太频繁，按它要求的时间等，没写就等20秒、40秒
+        time.sleep(min(int(after), 60) if after.isdigit() else 20 * n)
+        r = s.request(method, url, **kw)
     r.raise_for_status()
-    time.sleep(0.2)
+    time.sleep(1 if "myworkdayjobs.com" in url else 0.2)  # Workday 对海外服务器限流很严，放慢
     return r
 
 

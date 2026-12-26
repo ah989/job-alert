@@ -259,6 +259,19 @@ class Flow(unittest.TestCase):
         with mock.patch.object(M, "run_group", lambda ts: got.append([x[0] for x in ts]) or []):
             list(M.fetch_all([("a", dict(type="page", url="https://x.com/1"), []), ("b", dict(type="page", url="https://x.com/2"), []), ("c", dict(type="page", url="https://y.com/"), []), ("d", dict(type="moka", host="app.mokahr.com"), []), ("e", dict(type="moka", host="hire-r1.mokahr.com"), [])]))
         s.assertEqual(sorted(got), [["a", "b"], ["c"], ["d", "e"]])
+    def test_rate_limit(s):
+        """对方返回429：按要求的时间等再试；同一网站连续3家都被限，就不再打扰它。重点公司排在前面。"""
+        class A:
+            def __init__(a, code): a.status_code, a.headers = code, {"Retry-After": "7"}
+            def raise_for_status(a):
+                if a.status_code >= 400: raise S.requests.HTTPError("429", response=a)
+        slept, codes = [], iter([429, 200]); sess = mock.Mock(); sess.request = lambda *a, **k: A(next(codes))
+        with mock.patch.object(S._tl, "s", sess, create=True), mock.patch.object(S.time, "sleep", slept.append): s.assertEqual(S.http("GET", "https://x").status_code, 200)
+        s.assertEqual(slept[0], 7)
+        calls = []
+        def f(src): calls.append(src["n"]); raise S.requests.HTTPError("429", response=A(429))
+        with mock.patch.object(M, "fetch", f): out = M.run_group([(n, dict(type="workday", n=n), [dict(star=n == 4)]) for n in range(6)])
+        s.assertEqual(calls, [4, 0, 1]); s.assertEqual(len(out), 6); s.assertIn("太频繁", out[-1][4])
     def test_first_scan_is_quiet(s):
         s.jobs.append(S.job(2, "2027 Summer Internship Programme", "https://a/2", "Hong Kong")); s.go(); s.assertEqual(len(s.box), 1)
         s.assertNotIn("开了：", s.box[0]["Subject"]); s.assertIn("甲银行", s.body()); s.assertEqual(s.prog("甲银行")["state"], "open")

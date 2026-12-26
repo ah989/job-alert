@@ -43,14 +43,20 @@ def fetch(s):
 
 def run_group(tasks):
     """同一个网站的来源排队抓，不同网站并行，避免给对方太大压力。"""
-    out = []
-    for key, s, cos in tasks:
+    out, limited = [], 0
+    for key, s, cos in sorted(tasks, key=lambda x: not any(c["star"] for c in x[2] or [])):  # 重点公司先抓
+        if limited >= 3:
+            out.append((key, s, cos, [], "同一网站连续3次说太频繁，这一轮先不抓了"))
+            continue
         try:
             out.append((key, s, cos, fetch(s), None))
+            limited = 0
         except S.NoneNow as e:
             out.append((key, s, cos, [], e))
+            limited = 0
         except Exception as e:
             code = getattr(getattr(e, "response", None), "status_code", "")
+            limited = limited + 1 if code == 429 else 0
             out.append((key, s, cos, [], f"{type(e).__name__} {code} {str(e)[:120]}".strip()))
     return out
 
@@ -82,7 +88,8 @@ def fetch_all(tasks):
     for t in tasks:
         s = t[1]
         site = s.get("url") or s.get("base")  # 网页和自带域名的来源按网站分组，不同网站可以同时抓
-        g[s.get("host") if s["type"] != "moka" and s.get("host") else urlsplit(site).netloc if site else s["type"]].append(t)
+        # Moka 和 Workday 各家公司背后是同一套服务器，限流一起算，所以各排一队
+        g[s.get("host") if s["type"] not in ("moka", "workday") and s.get("host") else urlsplit(site).netloc if site else s["type"]].append(t)
     with cf.ThreadPoolExecutor(16) as ex:
         for r in ex.map(run_group, g.values()):
             yield from r
