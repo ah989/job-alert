@@ -26,5 +26,7 @@ cat > "$PLIST" <<P
 </dict></plist>
 P
 launchctl bootout "gui/$UID/$ID" 2>/dev/null || true
-launchctl bootstrap "gui/$UID" "$PLIST"
+# 旧任务停下来要几秒，等它退出再装新的
+for i in {1..20}; do launchctl print "gui/$UID/$ID" >/dev/null 2>&1 || break; sleep 1; done
+launchctl bootstrap "gui/$UID" "$PLIST" 2>/dev/null || { sleep 3; launchctl bootstrap "gui/$UID" "$PLIST"; }
 echo "装好了。记录在 $APP/mac/log.txt"
