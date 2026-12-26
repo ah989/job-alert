@@ -43,14 +43,14 @@ def http(method, url, **kw):
     if r is None or r.status_code in (500, 502, 503, 504):
         time.sleep(3)  # 偶尔的网络抖动，隔几秒再试一次
         r = s.request(method, url, **kw)
-    for n in (1, 2):
-        if r.status_code != 429:
+    for _ in range(2):
+        after = r.headers.get("Retry-After") or "" if r.status_code == 429 else ""
+        if not after.isdigit():  # 没说要等多久的429不硬试，下一轮再来
             break
-        after = r.headers.get("Retry-After") or ""  # 对方说太频繁，按它要求的时间等，没写就等20秒、40秒
-        time.sleep(min(int(after), 60) if after.isdigit() else 20 * n)
+        time.sleep(min(int(after), 60))
         r = s.request(method, url, **kw)
     r.raise_for_status()
-    time.sleep(1 if "myworkdayjobs.com" in url else 0.2)  # Workday 对海外服务器限流很严，放慢
+    time.sleep(1 if "myworkdayjobs.com" in url else 0.2)  # GitHub 的服务器和很多人共用出口，Workday 限流很严，放慢
     return r
 
 
@@ -72,7 +72,14 @@ def workday(s):
     out = {}
     for q in WD_QUERIES:
         for off in (0, 20):
-            j = http("POST", f"{base}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}).json()
+            ask = lambda: http("POST", f"{base}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q}).json()
+            try:
+                j = ask()
+            except requests.HTTPError as e:
+                if not out or e.response.status_code != 429:
+                    raise
+                time.sleep(10)  # 查到一半被限流，歇一下把剩下的查完
+                j = ask()
             rows = j.get("jobPostings") or []
             for r in rows:
                 p = r.get("externalPath")

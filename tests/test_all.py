@@ -268,10 +268,24 @@ class Flow(unittest.TestCase):
         slept, codes = [], iter([429, 200]); sess = mock.Mock(); sess.request = lambda *a, **k: A(next(codes))
         with mock.patch.object(S._tl, "s", sess, create=True), mock.patch.object(S.time, "sleep", slept.append): s.assertEqual(S.http("GET", "https://x").status_code, 200)
         s.assertEqual(slept[0], 7)
+        n = []; sess.request = lambda *a, **k: n.append(1) or type("B", (A,), {})(429)
+        with mock.patch.object(S._tl, "s", sess, create=True), mock.patch.object(A, "__init__", lambda a, c: a.__dict__.update(status_code=c, headers={})), s.assertRaises(S.requests.HTTPError): S.http("GET", "https://x")
+        s.assertEqual(len(n), 1)                                                                # 没说等多久：不硬试
         calls = []
         def f(src): calls.append(src["n"]); raise S.requests.HTTPError("429", response=A(429))
         with mock.patch.object(M, "fetch", f): out = M.run_group([(n, dict(type="workday", n=n), [dict(star=n == 4)]) for n in range(6)])
         s.assertEqual(calls, [4, 0, 1]); s.assertEqual(len(out), 6); s.assertIn("太频繁", out[-1][4])
+    def test_busy_source_retries_next_round(s):
+        """限流：不算失败，下一轮就再试；一天都没成功才算失败；恢复后清掉标记。"""
+        P0, key, st = json.loads((s.d / "config/profile.json").read_text()), "greenhouse:abc", lambda: json.loads((s.d / "data/state.json").read_text())
+        cos = json.loads((s.d / "config/companies.json").read_text())
+        with mock.patch.object(M, "run_group", lambda ts: [(k, src, c, [], "HTTPError 429 429 Client Error") if k == key else (k, src, c, M.fetch(src), None) for k, src, c in ts]): s.go()
+        v = st()["sources"][key]; s.assertEqual(v["fails"], 0); s.assertTrue(v["busy"]); s.assertIn("被限流1个", s.body())
+        now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None); s.assertIn(key, [x[0] for x in M.plan(cos, st(), now, dict(P0, star_every_minutes=600), False)])
+        old = st(); old["sources"][key]["busy"] = (now - dt.timedelta(days=2)).isoformat(timespec="seconds"); (s.d / "data/state.json").write_text(json.dumps(old))
+        with mock.patch.object(M, "run_group", lambda ts: [(k, src, c, [], "HTTPError 429 429 Client Error") if k == key else (k, src, c, M.fetch(src), None) for k, src, c in ts]): s.go()
+        s.assertEqual(st()["sources"][key]["fails"], 1)
+        s.go(); s.assertNotIn("busy", st()["sources"][key]); s.assertEqual(st()["sources"][key]["fails"], 0)
     def test_first_scan_is_quiet(s):
         s.jobs.append(S.job(2, "2027 Summer Internship Programme", "https://a/2", "Hong Kong")); s.go(); s.assertEqual(len(s.box), 1)
         s.assertNotIn("开了：", s.box[0]["Subject"]); s.assertIn("甲银行", s.body()); s.assertEqual(s.prog("甲银行")["state"], "open")

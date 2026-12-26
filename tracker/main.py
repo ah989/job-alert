@@ -56,7 +56,7 @@ def run_group(tasks):
             limited = 0
         except Exception as e:
             code = getattr(getattr(e, "response", None), "status_code", "")
-            limited = limited + 1 if code == 429 else 0
+            limited = limited + 1 if code == 429 and e.response.headers.get("Retry-After") else 0
             out.append((key, s, cos, [], f"{type(e).__name__} {code} {str(e)[:120]}".strip()))
     return out
 
@@ -78,7 +78,7 @@ def plan(companies, st, now, P, everything):
     out = []
     for k, s, cos, gap in due:
         last = st["sources"].get(k, {}).get("last_try")
-        if everything or not last or (now - dt.datetime.fromisoformat(last)).total_seconds() >= gap * 60 - 300:
+        if everything or not last or st["sources"][k].get("busy") or (now - dt.datetime.fromisoformat(last)).total_seconds() >= gap * 60 - 300:
             out.append((k, s, cos))
     return out
 
@@ -225,7 +225,8 @@ def digest(jobs, rej, progs, pages, notices, st, now, P):
     more = len(m) - P["digest_max_companies"]
     m = dict(list(m.items())[:P["digest_max_companies"]])
     bad = sorted((k, v) for k, v in st["sources"].items() if v.get("fails", 0) >= 3)
-    health = [f"来源正常{sum(1 for v in st['sources'].values() if not v.get('fails'))}个，连续失败{len(bad)}个。"] + [f"{'、'.join(v.get('companies', [])[:3]) or k}：{v['error']}" for k, v in bad[:25]]
+    busy = sum(1 for v in st["sources"].values() if v.get("busy") and not v.get("fails"))
+    health = [f"来源正常{sum(1 for v in st['sources'].values() if not v.get('fails') and not v.get('busy'))}个，连续失败{len(bad)}个" + (f"，被限流{busy}个（下一轮会再试）" if busy else "") + "。"] + [f"{'、'.join(v.get('companies', [])[:3]) or k}：{v['error']}" for k, v in bad[:25]]
     why = collections.Counter(re.split("[：，]", x["why"])[0][:14] for x in rej.values() if x["first_seen"] == today.isoformat())
     if why:
         health.append(f"今天排除了{sum(why.values())}个岗位：" + "，".join(f"{k}{n}个" for k, n in why.most_common(6)) + "。明细在 data/rejected.json。")
@@ -273,12 +274,19 @@ def main(argv=None):
     for key, s, cos, raw, err in fetch_all(tasks):
         v = st["sources"].setdefault(key, {"fails": 0, "ready": False})
         v["last_try"] = now.isoformat(timespec="seconds")
+        if not (isinstance(err, str) and " 429 " in err):
+            v.pop("busy", None)
         v["companies"] = [c["name"] for c in cos or []]
         none = isinstance(err, S.NoneNow)  # 确认过接口正常，只是现在没有学生岗位
         if none:
             good += 1
             healthy.add(key)
             v.update(fails=0, error="", count=0, last_ok=now.isoformat(timespec="seconds"))
+        elif isinstance(err, str) and " 429 " in err:
+            # 被限流不是接口坏了：下一轮就再试，超过一天都没成功才算失败
+            v.setdefault("busy", now.isoformat(timespec="seconds"))
+            late = now - dt.datetime.fromisoformat(v["busy"]) > dt.timedelta(days=1)
+            v["fails"], v["error"] = v.get("fails", 0) + 1 if late else 0, "对方限流，一直没轮到" if late else ""
         elif err or not raw:
             # 没确认过的空列表算异常：多半是接口变了
             v["fails"], v["error"] = v.get("fails", 0) + 1, err or "返回0个岗位"
@@ -287,7 +295,7 @@ def main(argv=None):
             healthy.add(key)
             v.update(fails=0, error="", count=len(raw), last_ok=now.isoformat(timespec="seconds"))
         if a.check:
-            print(f"{'成功' if raw else '暂无' if none else '失败'}\t{key[:70]}\t{len(raw)}\t{'、'.join(v['companies'][:2])}\t{err or ''}")
+            print(f"{'成功' if raw else '暂无' if none else '限流' if v.get('busy') else '失败'}\t{key[:70]}\t{len(raw)}\t{'、'.join(v['companies'][:2])}\t{err or ''}")
             continue
         if raw and key in N.SITES:
             st.setdefault("notices", []).extend(N.absorb(key, raw, st, find, progs, now))
