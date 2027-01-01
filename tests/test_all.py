@@ -345,6 +345,9 @@ class Flow(unittest.TestCase):
         s.go(); f = s.d / "data/state.json"; x = json.loads(f.read_text()); x["mac_seen"] = "2026-12-26T08:01:00"
         x["sources"]["workday:x"] = dict(fails=5, error="对方限流，一直没轮到", companies=["戊银行"], last_try="2099-01-01T00:00:00", ready=True); f.write_text(json.dumps(x))
         s.go("--digest"); b = s.body(); s.assertIn("Mac 补抓从12-26 08:01", b); s.assertIn("超过一天没查到（对方限流）1家：戊银行", b); s.assertNotIn("一直没轮到", b)
+    def test_relay_picks_sources(s):
+        C = json.loads((Path(__file__).resolve().parent.parent / "config/companies.json").read_text("utf-8")); x = [(c["name"], q) for c in C for q in c["sources"] if Y.mine(q)]
+        s.assertIn("亚投行 AIIB", [n for n, _ in x]); s.assertEqual({q["type"] for _, q in x}, {"workday", "sf_jobs"}); s.assertNotIn("渣打中国", [n for n, _ in x])
     def test_relay_push(s):
         """只推结果和启动用的工作流到 mac 分支，不碰代码；JD只留判断要用的句子。"""
         g = lambda d, *a: subprocess.run(["git", "-C", str(d), *a], check=True, capture_output=True, text=True).stdout.strip()

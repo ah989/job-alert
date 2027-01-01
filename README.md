@@ -71,7 +71,7 @@
 
 ## 用Mac补抓（可选）
 
-Workday经常限制GitHub的服务器，但自己的电脑抓是正常的。在Mac上运行一次 `zsh mac_helper/install.sh`，以后Mac开机联网时，每30分钟抓一次用Workday的公司，结果放到仓库的 `mac` 分支，GitHub下一轮合并进来，照常发邮件。
+Workday经常限制GitHub的服务器，但自己的电脑抓是正常的。在Mac上运行一次 `zsh mac_helper/install.sh`，以后Mac开机联网时，每30分钟抓一次用Workday的公司（加上亚投行等GitHub连不上的），结果放到仓库的 `mac` 分支，GitHub下一轮合并进来，照常发邮件。
 - 不读邮箱密码，也不发邮件。Mac关机时，GitHub会改回自己抓。
 - GitHub自己的定时经常隔好几个小时才跑一次。Mac每次送来结果，都会顺便启动一轮，所以Mac开着时大约每半小时查一次。
 - 上传用一把只能写这一个仓库的专用钥匙（部署密钥），不会过期。第一次安装时，脚本会告诉你把公钥加到哪里。

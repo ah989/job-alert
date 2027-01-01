@@ -10,10 +10,15 @@ import argparse, concurrent.futures as cf, datetime as dt, itertools, json, os, 
 from . import judge as J, main as M, sources as S
 
 TYPES = {"workday"}
+HOSTS = ("jobs.aiib.org",)  # GitHub 连不上、自己的电脑能连的网站
 HOME = M.ROOT / "mac"  # 本机记录，不上传
 CACHE_DAYS = 3
 GRAD = re.compile(r"graduat|class of|completion of (?:your|their)|expected to complete|毕业|畢業|届|deadline|clos(?:e|es|ing)|apply by|截止|截至", re.I)
 KEEP = (GRAD, J.VISA, J.SUMMER, J.CONVERT, J.OFF_JD, J.PROG_JD)
+
+
+def mine(s):
+    return s["type"] in TYPES or any(h in (s.get("base") or s.get("url") or "") for h in HOSTS)
 
 
 def excerpt(jd):
@@ -89,7 +94,7 @@ def main(argv=None):
             return 0
     P, companies = M.load(M.ROOT / "config/profile.json", {}), M.load(M.ROOT / "config/companies.json", [])
     st, relay, cache = M.load(HOME / "state.json", {"sources": {}}), M.load(HOME / "relay.json", {}), M.load(HOME / "cache.json", {})
-    tasks = [t for t in M.plan(companies, st, now, P, a.all) if t[1]["type"] in TYPES]
+    tasks = [t for t in M.plan(companies, st, now, P, a.all) if mine(t[1])]
     good, bad = 0, []
     tasks.sort(key=lambda t: not any(c["star"] for c in t[2]))
     with cf.ThreadPoolExecutor(3) as ex:  # 分三队，自己的电脑不用排成一长队
