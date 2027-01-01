@@ -129,6 +129,14 @@ class Adapters(unittest.TestCase):
         with fake(a, a, a, a): r = s.ok(S.avature({"base": "https://b/careers"})); s.assertEqual((r[0]["id"], r[0]["loc"]), ("46600", "Hong Kong"))
         g = R(t='<ul class=""><li class="list-li"><span title="研究岗" class="con">研究岗</span></li><li class="list-li"><span title="研究所" class="con"></span></li><li class="list-li"><span title="硕士" class="con"></span></li><li><span title="1" class="con"></span></li><li><span title="上海" class="con"></span></li><a data-job_id=\'70\'></a><li class="job-description-li">x</li></ul>')
         with fake(R(t="没有符合条件的职位"), g): r = s.ok(S.gtht({})); s.assertEqual((r[0]["id"], r[0]["loc"], r[0]["kind"]), ("70", "上海", "campus"))
+    def test_sf_categories(s):
+        """亚投行：暑期实习单独一栏，岗位名不写暑期；日期是美式。"""
+        c = dict(base="https://j", locale="en_US", cats={"1": "summer", "2": "campus"})
+        row = lambda i, n: R({"jobSearchResult": [{"response": {"id": i, "unifiedStandardTitle": n, "urlTitle": "x", "jobLocationShort": ["Beijing, China "], "unifiedStandardStart": "12/28/26", "unifiedStandardEnd": "2/14/27"}}]})
+        with fake(row("1", "Corporate Internship - Treasury Analysis"), row("2", "[Graduate Program] Investment Analyst")), mock.patch.object(S.time, "gmtime", lambda *a: mock.Mock(tm_year=2027, tm_mon=1)): r = s.ok(S.sf_jobs(c), 2)
+        s.assertEqual([(x["kind"], x["posted"], x["deadline"]) for x in r], [("intern", "2026-12-28", "2027-02-14"), ("campus", "2026-12-28", "2027-02-14")]); s.assertTrue(r[0]["url"].endswith("/1-en_US"))
+        v = J.judge(r[0], CNCO, P, 1); s.assertEqual((v["program"], v["level"]), (("summer", "2027"), "now"))
+        with fake(R({"totalJobs": 0}), R({"totalJobs": 0}), R({"totalJobs": 12})), s.assertRaises(S.NoneNow): S.sf_jobs(c)
     def test_tupu_and_eploy(s):
         t = R(t='<div>共1个职位</div><div class="position-item event-vertical" pid="6b33"><h4 class="title"><span class="icons"></span> <span class="txt">市场实习生</span></h4><ul><li class="ele " ><span class="txt">工作地点：广东省-深圳</span></li></ul><div class="time">发布于: 2026-12-28</div></div>')
         none = R(t="<div>共0个职位</div>")

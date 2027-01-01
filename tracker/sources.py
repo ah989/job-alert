@@ -605,16 +605,33 @@ def natixis(s):
 
 
 def sf_jobs(s):
-    """SuccessFactors 新版招聘站，岗位由接口返回。places 写要查的国家或地区。"""
-    out, dmy = {}, lambda x: "-".join(reversed((x or "").split("/")))
-    for place in s["places"]:
-        for kw in ("intern", "graduate", "trainee", "2027"):
-            for p in range(10):
-                rows = http("POST", f"{s['base']}/services/recruiting/v1/jobs", json={"locale": "en_GB", "pageNumber": p, "sortBy": "", "keywords": kw, "location": place, "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0, "alertId": "", "rcmCandidateId": ""}).json().get("jobSearchResult") or []
-                for r in (x["response"] for x in rows):
-                    out[r["id"]] = job(r["id"], r.get("unifiedStandardTitle"), f"{s['base']}/job/{html.unescape(r.get('urlTitle') or 'job')}/{r['id']}-en_GB", " / ".join((r.get("jobLocationShort") or []) + (r.get("jobLocationCountry") or [])), dmy(r.get("unifiedStandardStart")), "", "", dmy(r.get("unifiedStandardEnd")))
-                if len(rows) < 10:
-                    break
+    """SuccessFactors 新版招聘站，岗位由接口返回。
+    places：要查的国家或地区；cats：{栏目编号: summer 或 campus}，给把暑期实习、校招单独放一栏的公司用。
+    """
+    lang, out, now = s.get("locale", "en_GB"), {}, time.gmtime()
+    year = now.tm_year + (now.tm_mon >= 9)  # 9月起招的是下一年的暑期
+
+    def day_(x):  # 英式 31/01/2027，美式 1/31/27
+        n = [int(v) for v in re.findall(r"\d+", x or "")]
+        if len(n) != 3:
+            return ""
+        d, m = (n[1], n[0]) if lang == "en_US" else (n[0], n[1])
+        return f"{n[2] + 2000 if n[2] < 100 else n[2]}-{m:02d}-{d:02d}"
+
+    def ask(page, kw="", place="", cat=0):
+        return http("POST", f"{s['base']}/services/recruiting/v1/jobs", json={"locale": lang, "pageNumber": page, "sortBy": "", "keywords": kw, "location": place, "facetFilters": {}, "brand": "", "skills": [], "categoryId": int(cat), "alertId": "", "rcmCandidateId": ""}).json()
+
+    todo = [(dict(kw=kw, place=p), "", "") for p in s.get("places", []) for kw in ("intern", "graduate", "trainee", "2027")]
+    todo += [(dict(cat=c), "intern" if k == "summer" else k, f"{year}年暑期实习项目" if k == "summer" else "") for c, k in s.get("cats", {}).items()]
+    for q, kind, note in todo:
+        for p in range(10):
+            rows = ask(p, **q).get("jobSearchResult") or []
+            for r in (x["response"] for x in rows):
+                out[r["id"]] = job(r["id"], r.get("unifiedStandardTitle"), f"{s['base']}/job/{html.unescape(r.get('urlTitle') or 'job')}/{r['id']}-{lang}", " / ".join((r.get("jobLocationShort") or []) + (r.get("jobLocationCountry") or [])), day_(r.get("unifiedStandardStart")), kind, note, day_(r.get("unifiedStandardEnd")))
+            if len(rows) < 10:
+                break
+    if not out and ask(0).get("totalJobs"):
+        raise NoneNow("招聘站正常，没有实习或校招岗位")
     return list(out.values())
 
 

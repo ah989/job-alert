@@ -10179,5 +10179,30 @@
 "board": "MKSCareersAsia"
 }
 ]
+},
+{
+"name": "亚投行 AIIB",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"AIIB",
+"Asian Infrastructure Investment Bank",
+"Asian Infrastructure Investment Bank (AIIB)",
+"亚投行",
+"亚洲基础设施投资银行"
+],
+"sources": [
+{
+"type": "sf_jobs",
+"base": "https://jobs.aiib.org",
+"locale": "en_US",
+"cats": {
+"9829601": "summer",
+"9829501": "campus"
+}
+}
+]
 }
 ]
