@@ -301,25 +301,34 @@ class Flow(unittest.TestCase):
             r = json.loads((s.d / "relay.json").read_text()); late = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(minutes=40)
             s.assertNotIn(key, [x[0] for x in M.plan(cos, st, late, P1, False, r)])            # 用过了，Mac 还在线：不打扰网站
             r[key]["at"] = now(9); s.assertIn(key, [x[0] for x in M.plan(cos, st, late, P1, False, r)]); s.assertNotIn(key, r)      # Mac 离线：直接抓
-    def test_nudge(s):
-        """GitHub 漏跑了才替它触发，正在跑或刚跑过就不管。"""
-        now = dt.datetime(2026, 12, 26, 3, 0)
-        def go(*last):
-            calls = []
-            def run(cmd, **k): calls.append(cmd[1]); return mock.Mock(stdout=json.dumps(list(last)))
-            with mock.patch.object(Y.subprocess, "run", run): Y.nudge(now)
-            return calls
-        r = lambda t, st="completed": dict(createdAt=f"2026-12-26T{t}:00Z", status=st)
-        s.assertEqual(go(r("02:10")), ["run", "workflow"]); s.assertEqual(go(), ["run", "workflow"])
-        s.assertEqual(go(r("02:31")), ["run", "workflow"]); s.assertEqual(go(r("02:41")), ["run"]); s.assertEqual(go(r("02:10", "in_progress")), ["run"])
-        with mock.patch.object(Y.subprocess, "run", side_effect=FileNotFoundError): s.assertEqual(Y.nudge(now), "")
+    def test_relay_upload_fails(s):
+        """传不上去：结果先存在本机，不重抓；6小时后弹一次通知，一天内不重复；恢复后清掉。"""
+        shown, hit = [], []
+        cos = json.loads((s.d / "config/companies.json").read_text()); cos[0]["sources"] = [dict(type="workday", host="a.wd1.myworkdayjobs.com", tenant="a", board="b")]; (s.d / "config/companies.json").write_text(json.dumps(cos))
+        bad = subprocess.CalledProcessError(128, "git", stderr="fatal: could not read Username")
+        st = lambda: json.loads((s.d / "mac/state.json").read_text())
+        def go(err=None):
+            with mock.patch.object(M, "ROOT", s.d), mock.patch.object(Y, "HOME", s.d / "mac"), mock.patch.object(Y, "git", lambda *a, **k: ""), mock.patch.object(Y, "push", side_effect=err) as up, \
+                 mock.patch.object(Y.subprocess, "run", lambda c, **k: shown.append(c[0])), mock.patch.dict(S.ADAPTERS, workday=lambda x: hit.append(1) or [S.job(1, "Audit Manager", "https://a", "Hong Kong")]): Y.main([])
+            return up
+        go(bad); s.assertEqual(shown, []); s.assertTrue(st()["push_fail"]); s.assertEqual(len(json.loads((s.d / "mac/relay.json").read_text())), 1)
+        go(bad); s.assertEqual(len(hit), 1)                                                     # 没到时间不重抓
+        x = st(); x["push_fail"] = "2026-12-01T00:00:00"; (s.d / "mac/state.json").write_text(json.dumps(x))
+        go(bad); go(bad); s.assertEqual(shown, ["osascript"])
+        s.assertTrue(go().called); s.assertNotIn("push_fail", st()); s.assertEqual(len(hit), 1)
+    def test_digest_says_mac_is_silent(s):
+        """Mac 一天没送来结果，汇总里要写出来；限流的公司合成一行。"""
+        s.go(); f = s.d / "data/state.json"; x = json.loads(f.read_text()); x["mac_seen"] = "2026-12-26T08:01:00"
+        x["sources"]["workday:x"] = dict(fails=5, error="对方限流，一直没轮到", companies=["戊银行"], last_try="2099-01-01T00:00:00", ready=True); f.write_text(json.dumps(x))
+        s.go("--digest"); b = s.body(); s.assertIn("Mac 补抓从12-26 08:01", b); s.assertIn("超过一天没查到（对方限流）1家：戊银行", b); s.assertNotIn("一直没轮到", b)
     def test_relay_push(s):
-        """只推一个文件到 mac 分支，不碰代码；JD只留判断要用的句子。"""
+        """只推结果和启动用的工作流到 mac 分支，不碰代码；JD只留判断要用的句子。"""
         g = lambda d, *a: subprocess.run(["git", "-C", str(d), *a], check=True, capture_output=True, text=True).stdout.strip()
         up, me = s.d / "up.git", s.d / "me"; subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(up)], check=True); subprocess.run(["git", "init", "-q", "-b", "main", str(me)], check=True)
         g(me, "config", "user.name", "t"); g(me, "config", "user.email", "t@t"); g(me, "remote", "add", "origin", str(up)); (me / "a").write_text("1"); g(me, "add", "a"); g(me, "commit", "-qm", "x"); g(me, "push", "-q", "origin", "main")
+        src = Path(__file__).resolve().parent.parent / "mac_helper/mac.yml"; (me / "mac_helper").mkdir(); (me / "mac_helper/mac.yml").write_text(src.read_text("utf-8"), "utf-8")
         with mock.patch.object(M, "ROOT", me): Y.push({"k": 1}); Y.push({"k": "二"})
-        s.assertEqual(g(up, "ls-tree", "--name-only", "mac"), "relay.json"); s.assertEqual(json.loads(g(up, "show", "mac:relay.json")), {"k": "二"}); s.assertEqual(g(up, "rev-list", "--count", "mac"), "1"); s.assertEqual(g(up, "ls-tree", "--name-only", "main"), "a")
+        s.assertEqual(g(up, "-c", "core.quotepath=off", "ls-tree", "-r", "--name-only", "mac").split(), [".github/workflows/mac.yml", "relay.json"]); s.assertEqual(g(up, "show", "mac:.github/workflows/mac.yml"), src.read_text("utf-8").strip()); s.assertEqual(json.loads(g(up, "show", "mac:relay.json")), {"k": "二"}); s.assertEqual(g(up, "rev-list", "--count", "mac"), "1"); s.assertEqual(g(up, "ls-tree", "--name-only", "main"), "a")
         long = "About us. " * 80 + "You are graduating between December 2027 and July 2028. " + "We value teamwork. " * 80
         x = Y.excerpt(long); s.assertLess(len(x), 400); s.assertEqual(J.grad_check(x, J.ym(2027, 12), 4), J.grad_check(long, J.ym(2027, 12), 4))
     def test_first_scan_is_quiet(s):

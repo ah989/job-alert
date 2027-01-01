@@ -53,23 +53,22 @@ def git(*a, data=None):
 
 
 def push(relay):
-    """mac 分支永远只有一个提交、一个文件，不留历史，也不碰代码。"""
-    blob = git("hash-object", "-w", "--stdin", data=json.dumps(relay, ensure_ascii=False, separators=(",", ":")))
-    tree = git("mktree", data=f"100644 blob {blob}\trelay.json\n")
-    git("push", "-q", "-f", "origin", f"{git('commit-tree', tree, '-m', 'Mac 抓到的岗位')}:refs/heads/mac")
+    """mac 分支永远只有一个提交：结果，加一个“收到就启动一轮”的工作流。不留历史，也不碰代码。"""
+    blob = lambda s: git("hash-object", "-w", "--stdin", data=s)
+    tree = lambda *rows: git("mktree", data="".join(f"{m} {t} {h}\t{n}\n" for m, t, h, n in rows))
+    wf = tree(("100644", "blob", blob((M.ROOT / "mac_helper/mac.yml").read_text("utf-8")), "mac.yml"))
+    top = tree(("040000", "tree", tree(("040000", "tree", wf, "workflows")), ".github"), ("100644", "blob", blob(json.dumps(relay, ensure_ascii=False, separators=(",", ":"))), "relay.json"))
+    git("push", "-q", "-f", "origin", f"{git('commit-tree', top, '-m', 'Mac 抓到的岗位')}:refs/heads/mac")
 
 
-def nudge(now):
-    """GitHub 的定时任务有时会晚或漏掉。超过25分钟没跑过，就替它触发一轮。工作流被停用时会失败，正好不管。"""
-    gh = lambda *a: subprocess.run(["gh", *a], cwd=M.ROOT, capture_output=True, text=True, check=True, timeout=60).stdout
-    try:
-        last = json.loads(gh("run", "list", "--workflow", "watch.yml", "--limit", "1", "--json", "createdAt,status"))
-        if last and (last[0]["status"] != "completed" or now - dt.datetime.fromisoformat(last[0]["createdAt"].rstrip("Z")) < dt.timedelta(minutes=25)):
-            return ""
-        gh("workflow", "run", "watch.yml", "-f", "mode=正常跑一轮")
-        return "，GitHub 没按时跑，已替它触发一轮"
-    except (subprocess.SubprocessError, OSError, ValueError, KeyError):
-        return ""
+def warn(st, now, why):
+    """连着6小时传不上去，就在屏幕右上角提醒一次，之后每天最多一次。"""
+    since = dt.datetime.fromisoformat(st.setdefault("push_fail", now.isoformat(timespec="seconds")))
+    told = st.get("told", "")
+    if now - since >= dt.timedelta(hours=6) and (not told or now - dt.datetime.fromisoformat(told) >= dt.timedelta(days=1)):
+        st["told"] = now.isoformat(timespec="seconds")
+        subprocess.run(["osascript", "-e", 'display notification "Mac 补抓的结果传不到 GitHub，外资公司可能漏查。" with title "岗位提醒"'], capture_output=True)
+    return f"，没传上去（从{since:%m-%d %H:%M}起）：{why}"
 
 
 def main(argv=None):
@@ -78,6 +77,9 @@ def main(argv=None):
     a.add_argument("--dry", action="store_true")
     a = a.parse_args(argv)
     now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+    log = HOME / "log.txt"
+    if log.exists() and log.stat().st_size > 500_000:
+        os.truncate(log, 0)
     if not a.dry:
         try:  # 公司清单跟着仓库走，代码不自动更新
             git("fetch", "-q", "origin", "main")
@@ -103,12 +105,18 @@ def main(argv=None):
     names = {M.src_key(s) for c in companies for s in c["sources"]}
     relay = {k: v for k, v in relay.items() if k in names}
     cache = {k: v for k, v in cache.items() if (now.date() - dt.date.fromisoformat(v["at"])).days <= 30}
-    if good and not a.dry:
-        push(relay)
-    for n, x in (("state", st), ("relay", relay), ("cache", cache)):
-        M.save(HOME / f"{n}.json", x)
-    more = "" if a.dry else nudge(dt.datetime.now(dt.timezone.utc).replace(tzinfo=None))
-    print(f"{now:%m-%d %H:%M} 查{len(tasks)}个，成功{good}个" + (f"，没抓到：{'、'.join(bad[:8])}" if bad else "") + ("" if good and not a.dry else "，没有上传") + more)
+    keep = lambda: [M.save(HOME / f"{n}.json", x) for n, x in (("state", st), ("relay", relay), ("cache", cache))]
+    keep()  # 先存本机，传不上去也不用重抓
+    more = "，没有上传"
+    if not a.dry and relay:
+        try:
+            push(relay)
+            more = ""
+            st.pop("push_fail", None), st.pop("told", None)
+        except (subprocess.SubprocessError, OSError) as e:
+            more = warn(st, now, (str(getattr(e, "stderr", "") or e).strip().splitlines() or [""])[-1][:140])
+        keep()
+    print(f"{now:%m-%d %H:%M} 查{len(tasks)}个，成功{good}个" + (f"，没抓到：{'、'.join(bad[:8])}" if bad else "") + more)
     return 0
 
 

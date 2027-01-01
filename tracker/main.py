@@ -238,8 +238,14 @@ def digest(jobs, rej, progs, pages, notices, st, now, P):
     more = len(m) - P["digest_max_companies"]
     m = dict(list(m.items())[:P["digest_max_companies"]])
     bad = sorted((k, v) for k, v in st["sources"].items() if v.get("fails", 0) >= 3)
+    slow = list(dict.fromkeys(n for k, v in bad if v["error"].startswith("对方限流") for n in v.get("companies", [])))
+    bad = [x for x in bad if not x[1]["error"].startswith("对方限流")]
     busy = sum(1 for v in st["sources"].values() if v.get("busy") and not v.get("fails"))
     health = [f"来源正常{sum(1 for v in st['sources'].values() if not v.get('fails') and not v.get('busy'))}个，连续失败{len(bad)}个" + (f"，被限流{busy}个（下一轮会再试）" if busy else "") + "。"] + [f"{'、'.join(v.get('companies', [])[:3]) or k}：{v['error']}" for k, v in bad[:25]]
+    if slow:
+        health.insert(1, f"超过一天没查到（对方限流）{len(slow)}家：{'、'.join(slow[:40])}。")
+    if st.get("mac_seen") and now - dt.datetime.fromisoformat(st["mac_seen"]) > dt.timedelta(days=1):
+        health.insert(0, f"Mac 补抓从{st['mac_seen'][5:16].replace('T', ' ')}（UTC）起没送来结果。Mac 如果一直开着，就是出了问题，请查一下。")
     why = collections.Counter(re.split("[：，]", x["why"])[0][:14] for x in rej.values() if x["first_seen"] == today.isoformat())
     if why:
         health.append(f"今天排除了{sum(why.values())}个岗位：" + "，".join(f"{k}{n}个" for k, n in why.most_common(6)) + "。明细在 data/rejected.json。")
@@ -283,6 +289,8 @@ def main(argv=None):
     find = N.matcher(companies)
     relay = load(RELAY, {})
     seen = max((v["at"] for v in relay.values()), default="")
+    if seen:
+        st["mac_seen"] = seen
     tasks = plan(companies, st, now, P, a.all or a.check, relay)
     mine, rest = [t for t in tasks if t[0] in relay], [t for t in tasks if t[0] not in relay]
     print(f"这一轮查{len(tasks)}个来源" + (f"，其中{len(mine)}个用Mac送来的结果（{seen[5:16].replace('T', ' ')} UTC）" if mine else ""))
