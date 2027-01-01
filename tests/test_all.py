@@ -63,6 +63,14 @@ class Level(unittest.TestCase):
         s.assertIsNone(pg("2027届暑期实习生", loc="上海", kind="intern", co=CNCO))      # 上一轮的
         s.assertIsNone(pg("2028 Summer Analyst")); s.assertIsNone(pg("Winter Intern 2027")); s.assertIsNone(pg("2027 Summer Analyst", loc="London"))
         s.assertEqual(pg("2028 Graduate Programme"), ("fulltime", "2028")); s.assertEqual(pg("管培生", "面向2028届", loc="深圳", kind="campus", co=CNCO), ("fulltime", "2028"))
+    def test_intern_2027_without_the_word_summer(s):
+        pg = lambda t, jd="", loc="上海", kind="intern", co=CNCO: J.judge(S.job("1", t, "u", loc, "", kind, jd), co, P, 1)["program"]
+        s.assertEqual(pg("2027校招_M+实习，27/28届"), ("summer", "2027")); s.assertEqual(pg("Data Intern - 2027"), ("summer", "2027")); s.assertEqual(pg("Shell Assessed Internship Programme 2027 - China"), ("summer", "2027"))
+        for t in ("2027 Spring Engineer Intern", "2027届实习生", "数据实习生", "2027寒假实习生", "2027 Internship (6 months)", "Actuarial Intern (Jul - Dec 2027)", "Actuarial Intern (2027 2H Internship)", "冲压顶岗实习生-2027"): s.assertIsNone(pg(t), t)
+        s.assertIsNone(pg("Data Intern - 2027", "graduating between September 2025 and July 2026"))
+    def test_offcycle_only_where_asked(s):
+        t = "2027 | APEJ | Beijing | Investment Banking | Off-Cycle Internship"; v = lambda co: J.judge(S.job("1", t, "u", "Beijing, China"), co, P, 1)
+        s.assertEqual(v(CNCO)["level"], "store"); x = v(dict(CNCO, offcycle=1)); s.assertEqual((x["level"], x["season"], x["program"]), ("now", "Off-Cycle", None))
     def test_directions(s):
         d = lambda t: J.judge(S.job("1", t, "u", "Hong Kong"), HKCO, P, 1)["dirs"]
         s.assertIn("电商", d("E-commerce Intern")); s.assertIn("风控", d("Market Risk Intern")); s.assertIn("期权与交易", d("Options Trading Intern")); s.assertIn("期权与交易", d("衍生品业务实习生"))
@@ -121,6 +129,14 @@ class Adapters(unittest.TestCase):
         with fake(a, a, a, a): r = s.ok(S.avature({"base": "https://b/careers"})); s.assertEqual((r[0]["id"], r[0]["loc"]), ("46600", "Hong Kong"))
         g = R(t='<ul class=""><li class="list-li"><span title="研究岗" class="con">研究岗</span></li><li class="list-li"><span title="研究所" class="con"></span></li><li class="list-li"><span title="硕士" class="con"></span></li><li><span title="1" class="con"></span></li><li><span title="上海" class="con"></span></li><a data-job_id=\'70\'></a><li class="job-description-li">x</li></ul>')
         with fake(R(t="没有符合条件的职位"), g): r = s.ok(S.gtht({})); s.assertEqual((r[0]["id"], r[0]["loc"], r[0]["kind"]), ("70", "上海", "campus"))
+    def test_tupu_and_eploy(s):
+        t = R(t='<div>共1个职位</div><div class="position-item event-vertical" pid="6b33"><h4 class="title"><span class="icons"></span> <span class="txt">市场实习生</span></h4><ul><li class="ele " ><span class="txt">工作地点：广东省-深圳</span></li></ul><div class="time">发布于: 2026-12-28</div></div>')
+        none = R(t="<div>共0个职位</div>")
+        with fake(t, none): r = s.ok(S.tupu({"base": "https://x/siemens"})); s.assertEqual([r[0][k] for k in ("id", "loc", "posted", "kind")], ["6b33", "广东省-深圳", "2026-12-28", "intern"]); s.assertIn("positionId=6b33", r[0]["detail"])
+        with fake(none, none), s.assertRaises(S.NoneNow): S.tupu({"base": "https://x/siemens"})
+        row = lambda i, n, l, e: f'<div data-id="div_content_VacV_LocationID" class="content"><span>{l}</span></div><div data-id="div_content_VacV_AdvertisingEndDate" class="content"><span>{e}</span></div><div class="vsr-job__desc">JD</div><a aria-label="View information for {n}" href="{i}/a.html">More</a>'
+        with fake(R(t=row(1, "Summer Intern", "Hong Kong", "04/01/2027") + row(2, "Manager", "London", "Not Specified"))): r = s.ok(S.eploy({"base": "https://c"}), 2)
+        s.assertEqual([(x["loc"], x["deadline"]) for x in r], [("Hong Kong", "2027-01-04"), ("London", "")])
     def test_moka_location(s):
         m = lambda l: R({"code": 0, "data": {"jobs": [{"id": "1", "title": "Intern", "locations": [l]}]}})   # 海外站返回原文，不加密
         with fake(m({"country": "中国", "provinceName": "香港", "cityName": "香港"})): r = S.moka({"host": "hire-r1.mokahr.com", "path": "social-recruitment", "org": "x", "site": 1})

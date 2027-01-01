@@ -3254,13 +3254,13 @@
 "est": 1
 },
 "英伟达 NVIDIA": {
-"state": "wait",
+"state": "open",
 "expect": "2027-02-22",
 "last": "按同行的开放时间估计",
 "window": "2-4月",
 "deadline": "",
-"note": "",
-"url": "https://www.nvidia.cn/about-nvidia/careers/university-recruiting/",
+"note": "中国区2027实习在招，基本是技术岗",
+"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
 "est": 1
 },
 "SAP": {
@@ -4515,13 +4515,13 @@
 "est": 1
 },
 "Google": {
-"state": "ask",
+"state": "check",
 "expect": "2027-01-20",
 "last": "香港公司1-3月常有补招，估计值",
 "window": "",
 "deadline": "",
-"note": "",
-"url": "https://workopia.io/jobs/d0402c5699123e81bfec870a71ad1513",
+"note": "香港和内地现在只有 MBA Intern 2027",
+"url": "https://www.google.com/about/careers/applications/jobs/results/139072640168927942-mba-intern-2027",
 "est": 1
 },
 "SAS": {
@@ -5881,5 +5881,113 @@
 "deadline": "",
 "note": "11月初起不再列出",
 "url": ""
+},
+"OC&C 欧晰析咨询": {
+"state": "wait",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "现在只有伦敦和美国的暑期项目，上海只招全职",
+"url": "https://careers.occstrategy.com/vacancies/vacancy-search-results.aspx"
+},
+"ZS 致盛咨询": {
+"state": "check",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "上海有过 Strategy Insights & Planning 2027暑期岗，原链接已失效，去官网核对",
+"url": "https://www.zs.com/careers/find-your-path/internships"
+},
+"壳牌 Shell": {
+"state": "check",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "官网还写着暑期实习火热招聘，但中国岗位的申请链接已失效，去核对",
+"url": "https://www.shell.com.cn/careers/students-and-graduates/assessed-internships.html"
+},
+"Optiver 澳帝桦": {
+"state": "open",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "上海，机器学习、软件、FPGA，都是技术岗；2027年9月以后毕业可投",
+"url": "https://www.optiver.com/join-us/students/internships/"
+},
+"DLA Piper 欧华律师事务所": {
+"state": "open",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "2027-01-31",
+"note": "北京或上海，法律方向；香港的11月20日已截止",
+"url": "https://careers.dlapiper.com/jobs/2026/8451-dla-piper-china-summer-internship-2027"
+},
+"瑞生律师事务所 Latham & Watkins": {
+"state": "check",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "北京办公室两个月，只招法学院学生",
+"url": "https://www.lwcareers.com/en/beginning-your-legal-career/china"
+},
+"WME": {
+"state": "check",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "2027-02-01",
+"note": "北京只有 Intern, Tennis 一个实习，没写是不是暑期",
+"url": "https://wmeimg.wd1.myworkdayjobs.com/WME/job/Beijing/Intern--Tennis_JR29104-3"
+},
+"礼来 Lilly": {
+"state": "check",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "上海有2027暑期项目，但只招MBA",
+"url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/China-Shang-Hai-/XMLNAME-2027-MBA-Summer-Internship-of-Lilly-China-Leadership-Development-Program_R-114342-1"
+},
+"罗氏 Roche": {
+"state": "wait",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "现在是日常实习，没写2027暑期",
+"url": "https://careers.roche.com/"
+},
+"米其林 Michelin": {
+"state": "open",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "M+实习，面向27/28届，上海",
+"url": "https://michelin.zhiye.com/intern"
+},
+"沃特世 Waters": {
+"state": "wait",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "岗位在 iCIMS 系统上，目前连不上，靠汇总清单补",
+"url": "https://www.waters.com/nextgen/us/en/about-waters/careers/student-opportunities.html"
+},
+"MKS 万机仪器": {
+"state": "wait",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "",
+"note": "现在是日常实习，没写2027暑期",
+"url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersAsia"
 }
 }

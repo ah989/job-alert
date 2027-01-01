@@ -103,6 +103,14 @@ OPEN_PAGE = re.compile(r"2027\s*年.{0,14}(实习|暑期)|2028\s*届.{0,14}(实�
 CLOSED_PAGE = re.compile(r"(is|are|has|have|now) (been |now )?closed|stay tuned|已截止|已结束|will open|coming soon", re.I)
 
 
+HALF = re.compile(r"\b[12]\s*h\b|\bh[12]\b|\bjul\w*\s*(?:-|–|to)\s*dec|顶岗|春节|寒假", re.I)
+
+
+def named_year(t, year):
+    """岗位名写了“Intern 2027”但没写暑期，又不是春招、寒假、半年这类。"""
+    return bool(INTERN.search(t) and re.search(rf"(?<!\d){year}(?!\d|\s*届)", t) and not SUMMER.search(t) and not OFFSEASON.search(t) and not HALF.search(t))
+
+
 def is_student(j):
     t = j["title"]
     if j["kind"] == "page":
@@ -156,6 +164,11 @@ def judge(j, co, P, month):
         # 第一层用：这条岗位能不能证明“暑期项目开了”。和方向无关，只看是不是今年暑期、毕业时间有没有明显不符
         if r["grad_ok"] != "no" and r["season"] == "暑期" and (SUMMER.search(t) or PROG_JD.search(jd)):
             r["program"] = ("summer", str(P["summer_year"]))
+        # 有些公司不写“暑期”两个字，只写“Intern 2027”“2027校招 M+实习”，也算这一年的项目
+        elif r["grad_ok"] != "no" and r["season"] in ("没写明", "可转正", "非暑期") and named_year(t, P["summer_year"]) and not OFF_JD.search(jd):
+            r["program"], r["season"] = ("summer", str(P["summer_year"])), f"{P['summer_year']}年"
+        if r["season"] == "非暑期" and co.get("offcycle") and re.search(r"off.?cycle", t, re.I):
+            r["season"] = "Off-Cycle"  # 你点名要看 Off-Cycle 的公司
         if r["season"] == "非暑期":
             return done("store", "不是暑期实习")
         if r["season"] == "没写明" and (r["place"] == "内地" or r["grad_ok"] == "no"):

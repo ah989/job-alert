@@ -639,6 +639,38 @@ def google(s):
     return list(out.values())
 
 
+def tupu(s):
+    """图谱招聘站（西门子、埃森哲等）：岗位写在网页里，第一页是最新的15个，够用。"""
+    out, ok = {}, False
+    for typ, kind in (("INTERNSHIPRECRUITMENT", "intern"), ("CAMPUSRECRUITMENT", "campus")):
+        t = http("GET", f"{s['base']}/position/index?recruitmentType={typ}").text
+        ok |= bool(re.search(r"共\s*\d+\s*个职位", t))
+        for b in re.split(r'(?=<div class="position-item event-vertical")', t)[1:]:
+            i, n = re.search(r'pid="(\w+)"', b), re.search(r'<h4 class="title">.*?<span class="txt">(.*?)</span>', b, re.S)
+            if not i or not n:
+                continue
+            tags = [text(x) for x in re.findall(r'<li class="ele[^"]*"\s*><span class="txt">(.*?)</span>', b, re.S)]
+            loc = next((x.split("：", 1)[1] for x in tags if x.startswith("工作地点：")), tags[0] if tags else "")
+            d = re.search(r"发布于:\s*([\d-]+)", b)
+            u = f"{s['base']}/position/detail?positionId={i[1]}&recruitmentType={typ}"
+            j = out[i[1]] = job(i[1], n[1], u, loc, d[1] if d else "", "intern" if "实习" in n[1] else kind)
+            j["detail"] = u
+    if not out and ok:
+        raise NoneNow("实习和校招页面能打开，目前没有职位")
+    return list(out.values())
+
+
+def eploy(s):
+    """Eploy 招聘站（OC&C）：所有职位在一页里。"""
+    t, out, at = http("GET", f"{s['base']}/vacancies/vacancy-search-results.aspx").text, [], 0
+    for m in re.finditer(r'aria-label="View information for ([^"]+)" href="(\d+)/([^"]+)"', t):
+        b, at = t[at:m.start()], m.end()
+        f = lambda k: text((re.findall(rf'data-id="div_content_VacV_{k}"[^>]*>(.*?)</div>', b, re.S) or [""])[-1])
+        d = re.search(r"(\d{1,2})/(\d{1,2})/(20\d\d)", f("AdvertisingEndDate"))
+        out.append(job(m[2], m[1], f"{s['base']}/vacancies/{m[2]}/{m[3]}", f("LocationID"), "", "", (re.findall(r'class="vsr-job__desc">(.*?)</div>', b, re.S) or [""])[-1], f"{d[3]}-{int(d[2]):02d}-{int(d[1]):02d}" if d else ""))
+    return out
+
+
 def careers_page(s):
     t = http("GET", f"{s['base']}/").text
     return [job(i, n, f"{s['base']}/jobs/{i}") for i, n in dict(re.findall(r'href="/jobs/([0-9a-f-]{36})"[^>]*>(.*?)</a>', t, re.S)).items()]
@@ -754,4 +786,4 @@ def feed_econ():
 
 
 FEEDS = {"feed_jlqz": (feed_jlqz, 6), "feed_workopia": (feed_workopia, 6), "feed_hkcw": (feed_hkcw, 24), "feed_econ": (feed_econ, 12)}
-ADAPTERS = {f.__name__: f for f in (workday, greenhouse, lever, smartrecruiters, workable, oracle, successfactors, beisen, beisen_html, moka, feishu, hotjob, hotjob_wt, pingan, citics, cmbchina, cmbc, gtht, alibaba, meituan, xiaohongshu, pdd, netease_games, sinosure, kuaishou, iguopin, icbc, natixis, sf_jobs, avature, google, careers_page, tencent, page)}
+ADAPTERS = {f.__name__: f for f in (workday, greenhouse, lever, smartrecruiters, workable, oracle, successfactors, beisen, beisen_html, moka, feishu, hotjob, hotjob_wt, pingan, citics, cmbchina, cmbc, gtht, alibaba, meituan, xiaohongshu, pdd, netease_games, sinosure, kuaishou, iguopin, icbc, natixis, sf_jobs, avature, google, tupu, eploy, careers_page, tencent, page)}

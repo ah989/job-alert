@@ -385,7 +385,8 @@
 "star": false,
 "loc": "香港",
 "feed": [
-"Qube Research & Technologies"
+"Qube Research & Technologies",
+"QRT"
 ],
 "sources": [
 {
@@ -633,7 +634,9 @@
 "loc": "香港",
 "feed": [
 "CITIC CLSA",
-"中信里昂"
+"中信里昂",
+"中信证券国际",
+"CITIC Securities International"
 ],
 "sources": [
 {
@@ -1240,7 +1243,10 @@
 "loc": "内地",
 "feed": [
 "高盛",
-"高盛高华"
+"高盛高华",
+"高盛中国",
+"高盛高华证券",
+"高华证券"
 ],
 "sources": [
 {
@@ -1253,7 +1259,8 @@
 "site": "cx_3001",
 "type": "oracle"
 }
-]
+],
+"offcycle": 1
 },
 {
 "name": "博时基金",
@@ -2628,9 +2635,8 @@
 ],
 "sources": [
 {
-"type": "page",
-"url": "https://careersite.tupu360.com/accentureats/position/index?recruitmentType=INTERNSHIPRECRUITMENT",
-"strict": 1
+"type": "tupu",
+"base": "https://careersite.tupu360.com/accentureats"
 }
 ]
 },
@@ -4689,10 +4695,8 @@
 ],
 "sources": [
 {
-"type": "page",
-"url": "https://jobs.siemens.com.cn/siemens/position/index?recruitmentType=INTERNSHIPRECRUITMENT",
-"strict": 1,
-"render": 1
+"type": "tupu",
+"base": "https://jobs.siemens.com.cn/siemens"
 }
 ]
 },
@@ -9926,5 +9930,254 @@
 "启林投资"
 ],
 "sources": []
+},
+{
+"name": "OC&C 欧晰析咨询",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "香港+内地",
+"feed": [
+"OC&C",
+"OC&C Strategy Consultants",
+"欧晰析",
+"欧晰析咨询"
+],
+"sources": [
+{
+"type": "eploy",
+"base": "https://careers.occstrategy.com"
+}
+]
+},
+{
+"name": "ZS 致盛咨询",
+"cat": "4 其他适合你的",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"ZS",
+"ZS Associates",
+"ZS Associates Inc",
+"致盛咨询",
+"致盛"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.zs.com/careers/find-your-path/internships",
+"strict": 1
+}
+]
+},
+{
+"name": "壳牌 Shell",
+"cat": "3 新能源与能源",
+"fit": "中",
+"star": true,
+"loc": "内地",
+"feed": [
+"Shell",
+"壳牌",
+"壳牌中国",
+"壳牌（中国）有限公司"
+],
+"sources": [
+{
+"type": "workday",
+"host": "shell.wd3.myworkdayjobs.com",
+"tenant": "shell",
+"board": "ShellCareers"
+},
+{
+"type": "page",
+"url": "https://www.shell.com.cn/careers/students-and-graduates/assessed-internships.html",
+"render": 1
+}
+]
+},
+{
+"name": "Optiver 澳帝桦",
+"cat": "1 金融",
+"fit": "冲刺",
+"star": false,
+"loc": "内地",
+"feed": [
+"Optiver",
+"澳帝桦"
+],
+"sources": [
+{
+"type": "greenhouse",
+"board": "optiverus"
+}
+]
+},
+{
+"name": "DLA Piper 欧华律师事务所",
+"cat": "4 其他适合你的",
+"fit": "低",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"DLA Piper",
+"欧华律师事务所"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://careers.dlapiper.com/early-careers/asia-pacific/hk/summer-internship.html",
+"strict": 1
+}
+]
+},
+{
+"name": "瑞生律师事务所 Latham & Watkins",
+"cat": "4 其他适合你的",
+"fit": "低",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"Latham & Watkins",
+"Latham",
+"瑞生国际律师事务所",
+"瑞生律师事务所"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.lwcareers.com/en/beginning-your-legal-career/china",
+"strict": 1
+}
+]
+},
+{
+"name": "WME",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"WME",
+"William Morris Endeavor",
+"WME Group"
+],
+"sources": [
+{
+"type": "workday",
+"host": "wmeimg.wd1.myworkdayjobs.com",
+"tenant": "wmeimg",
+"board": "WME"
+}
+]
+},
+{
+"name": "礼来 Lilly",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Lilly",
+"Eli Lilly",
+"Eli Lilly and Company",
+"礼来",
+"礼来制药"
+],
+"sources": [
+{
+"type": "workday",
+"host": "lilly.wd115.myworkdayjobs.com",
+"tenant": "lilly",
+"board": "CMP"
+},
+{
+"type": "workday",
+"host": "lilly.wd115.myworkdayjobs.com",
+"tenant": "lilly",
+"board": "LLY"
+}
+]
+},
+{
+"name": "罗氏 Roche",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Roche",
+"罗氏",
+"罗氏制药",
+"罗氏诊断"
+],
+"sources": [
+{
+"type": "workday",
+"host": "roche.wd3.myworkdayjobs.com",
+"tenant": "roche",
+"board": "roche-ext"
+}
+]
+},
+{
+"name": "米其林 Michelin",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Michelin",
+"米其林",
+"米其林中国"
+],
+"sources": [
+{
+"type": "beisen",
+"base": "https://michelin.zhiye.com"
+}
+]
+},
+{
+"name": "沃特世 Waters",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "内地",
+"feed": [
+"Waters",
+"Waters Corporation",
+"沃特世"
+],
+"sources": [
+{
+"type": "page",
+"url": "https://www.waters.com/nextgen/us/en/about-waters/careers/student-opportunities.html",
+"strict": 1,
+"render": 1
+}
+]
+},
+{
+"name": "MKS 万机仪器",
+"cat": "4 其他适合你的",
+"fit": "中",
+"star": false,
+"loc": "香港+内地",
+"feed": [
+"MKS",
+"MKS Instruments",
+"MKS Inc.",
+"万机仪器"
+],
+"sources": [
+{
+"type": "workday",
+"host": "mksinst.wd1.myworkdayjobs.com",
+"tenant": "mksinst",
+"board": "MKSCareersAsia"
+}
+]
 }
 ]

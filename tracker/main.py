@@ -280,6 +280,11 @@ def main(argv=None):
     st, jobs, rej, progs = load(STATE, {"sources": {}, "last_digest": "", "pages": []}), load(JOBS, {}), load(REJ, {}), load(PROG, {})
     if st.get("v") != 2:  # 第一版的旧数据没有项目信息，重新开始
         st, jobs, rej, progs = {"v": 2, "sources": {}, "last_digest": "", "pages": []}, {}, {}, {}
+    if st.get("rules", 1) < 2:  # 2027年1月起，“Intern 2027”也算暑期项目：以前因此没提醒的，重新判断一次
+        off = {c["name"] for c in companies if c.get("offcycle")}
+        for k in [k for k, x in rej.items() if "地点不在" not in x["why"] and (J.named_year(x["title"], P["summer_year"]) or x["company"] in off and re.search(rf"{P['summer_year']}.*off.?cycle", x["title"], re.I))]:
+            del rej[k]
+        st["rules"] = 2
     G.sync(progs, load(ROOT / "config/programs.json", {}), companies)
     pages = st.setdefault("pages", [])
     alias = {}
