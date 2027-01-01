@@ -132,6 +132,8 @@ def judge(j, co, P, month):
     r["type"] = "intern" if (INTERN.search(t) or j["kind"] == "intern") else "fulltime"
     hk, cn = bool(HK.search(f"{j['loc']} {t}")), bool(CN.search(f"{j['loc']} {t}"))
     r["place"] = "香港" if hk else "内地" if cn else "" if j["loc"].strip() else co["loc"]
+    if not r["place"] and co.get("anywhere"):
+        r["place"] = "海外"  # 多边银行总部在国外，你点名要看
     # 第二层用：岗位名属于你选的哪几个方向
     # “Summer Analyst”是通用叫法，不算数据分析方向，先去掉再看
     core = re.sub(r"\b(summer|graduate|full.?time|campus) (analyst|associate)s?\b|\banalyst (development )?program(me)?\b|summer internship", " ", t, flags=re.I)

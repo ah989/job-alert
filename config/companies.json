@@ -10203,6 +10203,76 @@
 "9829501": "campus"
 }
 }
-]
+],
+"anywhere": 1
+},
+{
+"name": "世界银行集团（含 IFC）",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "海外",
+"feed": [
+"World Bank",
+"World Bank Group",
+"The World Bank",
+"IFC",
+"International Finance Corporation",
+"International Finance Corporation (IFC)",
+"MIGA",
+"世界银行",
+"国际金融公司"
+],
+"sources": [
+{
+"type": "csod",
+"corp": "worldbankgroup",
+"site": 1
+}
+],
+"anywhere": 1
+},
+{
+"name": "亚开行 ADB",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "海外",
+"feed": [
+"ADB",
+"Asian Development Bank",
+"ADB - Asian Development Bank",
+"亚洲开发银行",
+"亚开行"
+],
+"sources": [
+{
+"type": "impactpool",
+"list": "jobs-at-adb-asian-development-bank"
+}
+],
+"anywhere": 1
+},
+{
+"name": "新开发银行 NDB",
+"cat": "1 金融",
+"fit": "高",
+"star": true,
+"loc": "内地",
+"feed": [
+"NDB",
+"New Development Bank",
+"NDB - New Development Bank",
+"新开发银行",
+"金砖银行"
+],
+"sources": [
+{
+"type": "sf_legacy",
+"host": "career15.sapsf.cn",
+"company": "newdevelop"
+}
+],
+"anywhere": 1
 }
 ]

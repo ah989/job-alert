@@ -5998,5 +5998,32 @@
 "deadline": "",
 "note": "Global Internship Program，北京；在读硕士、博士，或当年毕业；每个工作日90美元加往返机票",
 "url": "https://jobs.aiib.org/go/Global-Internship-Program/9829601/"
+},
+"世界银行集团（含 IFC）": {
+"state": "wait",
+"expect": "2027-01-15",
+"last": "官网写暑期那一轮1月到2月接受申请",
+"window": "1-2月",
+"deadline": "",
+"note": "WBG Pioneers，世行和IFC共用；大四、在读硕士博士；每人最多投3个岗位",
+"url": "https://www.worldbank.org/ext/en/careers/talent-programs/wbg-pioneers"
+},
+"亚开行 ADB": {
+"state": "wait",
+"expect": "2027-02-17",
+"last": "上一轮 2026年2月17日到3月16日",
+"window": "2-3月",
+"deadline": "",
+"note": "马尼拉，8到12周；在读硕士博士，要有成员国国籍；官网有人机验证，靠公开清单盯",
+"url": "https://www.adb.org/work-with-us/careers/internship-program"
+},
+"新开发银行 NDB": {
+"state": "open",
+"expect": "",
+"last": "",
+"window": "",
+"deadline": "2027-06-30",
+"note": "上海，1到3个月；在读硕士或毕业12个月内，30岁以下，要有成员国国籍",
+"url": "https://career15.sapsf.cn/career?company=newdevelop&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id=1921&selected_lang=en_US"
 }
 }

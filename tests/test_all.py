@@ -137,6 +137,21 @@ class Adapters(unittest.TestCase):
         s.assertEqual([(x["kind"], x["posted"], x["deadline"]) for x in r], [("intern", "2026-12-28", "2027-02-14"), ("campus", "2026-12-28", "2027-02-14")]); s.assertTrue(r[0]["url"].endswith("/1-en_US"))
         v = J.judge(r[0], CNCO, P, 1); s.assertEqual((v["program"], v["level"]), (("summer", "2027"), "now"))
         with fake(R({"totalJobs": 0}), R({"totalJobs": 0}), R({"totalJobs": 12})), s.assertRaises(S.NoneNow): S.sf_jobs(c)
+    def test_development_banks(s):
+        """世行、亚开行、新开发银行：岗位名不写暑期，地点多在海外。"""
+        jan = lambda m=1: mock.patch.object(S.time, "gmtime", lambda *a: mock.Mock(tm_year=2027, tm_mon=m)); co = dict(HKCO, loc="海外", anywhere=1)
+        pg = R(t='csod.context={"token":"abc","cloud":"https://us.api.csod.com/"}')
+        rq = lambda i, n, c: dict(requisitionId=i, displayJobTitle=n, postingEffectiveDate="1/15/2027", postingExpirationDate="2/17/2027", locations=[dict(city=c, country="US")], externalDescription="x")
+        with jan(), fake(pg, R({"data": {"requisitions": [rq(1, "WBG Pioneer - Treasury Operations", "Washington, DC"), rq(2, "Principal Country Officer", "Lagos")]}})): r = s.ok(S.csod(dict(corp="w", site=1)), 2)
+        s.assertEqual([r[0][k] for k in ("kind", "posted", "deadline")], ["intern", "2027-01-15", "2027-02-17"]); s.assertFalse(J.is_student(r[1]))
+        v = J.judge(r[0], co, P, 1); s.assertEqual((v["place"], v["program"]), ("海外", ("summer", "2027"))); s.assertEqual(J.judge(r[0], HKCO, P, 1)["level"], "store")
+        with fake(R(t="<p>改版了</p>")), s.assertRaises(RuntimeError): S.csod(dict(corp="w", site=1))
+        li = '<a class="jobTitle" href="/career?career%5fns=job%5flisting&amp;career_job_req_id=1921&amp;x=1" autofocus="">Intern</a>'
+        with jan(), mock.patch.object(S, "render", lambda u: (li, u, [])), fake(R(t="Closing on: June 30, 2027 at 11:59pm Duty Station: Shanghai, China Target Market: Global")): r = s.ok(S.sf_legacy(dict(host="h", company="n")))
+        s.assertEqual([r[0][k] for k in ("id", "loc", "deadline", "kind")], ["1921", "Shanghai, China", "2027-06-30", "intern"]); s.assertEqual(J.judge(r[0], co, P, 1)["program"], ("summer", "2027"))
+        b = R(t="<div class='job'><a href=\"/jobs/9\"><h3 class='x'>Intern, Private Sector Operations</h3><div type='bodyEmphasis'>ADB</div><div type='bodyEmphasis'>Manila</div><div type='bodyEmphasis'>Internship</div></a></div>")
+        with jan(2), fake(b): r = s.ok(S.impactpool(dict(list="x"))); s.assertEqual((r[0]["loc"], r[0]["kind"]), ("Manila", "intern")); s.assertEqual(J.judge(r[0], co, P, 2)["program"], ("summer", "2027"))
+        with jan(8), fake(b): s.assertIsNone(J.judge(S.impactpool(dict(list="x"))[0], co, P, 8)["program"])      # 秋季那一轮不算暑期
     def test_tupu_and_eploy(s):
         t = R(t='<div>共1个职位</div><div class="position-item event-vertical" pid="6b33"><h4 class="title"><span class="icons"></span> <span class="txt">市场实习生</span></h4><ul><li class="ele " ><span class="txt">工作地点：广东省-深圳</span></li></ul><div class="time">发布于: 2026-12-28</div></div>')
         none = R(t="<div>共0个职位</div>")

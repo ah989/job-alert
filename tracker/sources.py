@@ -604,12 +604,76 @@ def natixis(s):
     return out
 
 
+def next_summer():
+    """现在在招的是哪一年的暑期：9月起算下一年。"""
+    now = time.gmtime()
+    return now.tm_year + (now.tm_mon >= 9)
+
+
+def summer_note():
+    """多边银行的实习12月到次年5月接受申请、夏天入职，但岗位名不写暑期。这段时间发的都算当年暑期。"""
+    return f"{next_summer()}年暑期实习项目" if time.gmtime().tm_mon in (12, 1, 2, 3, 4, 5) else ""
+
+
+def csod(s):
+    """Cornerstone 招聘站（世界银行集团）：令牌写在公开页面里，所有访客都一样，不用登录。"""
+    page_ = http("GET", f"https://{s['corp']}.csod.com/ux/ats/careersite/{s['site']}/home?c={s['corp']}").text
+    tok, api = re.search(r'"token"\s*:\s*"([^"]+)"', page_), re.search(r'"cloud"\s*:\s*"(https://[^"]+)"', page_)
+    if not tok or not api:
+        raise RuntimeError("页面里没有找到搜索用的令牌")
+    day_ = lambda x: "{2}-{0:0>2}-{1:0>2}".format(*x.split("/")) if re.fullmatch(r"\d+/\d+/\d{4}", x or "") else ""
+    out, n = [], 1
+    while n <= 10:
+        d = http("POST", api[1].rstrip("/") + "/rec-job-search/external/jobs", headers={"Authorization": "Bearer " + tok[1]},
+                 json={"careerSiteId": s["site"], "careerSitePageId": s["site"], "pageNumber": n, "pageSize": 100, "cultureId": 1, "searchText": "", "cultureName": "en-US", "states": [], "countryCodes": [], "cities": [], "placeID": "", "radius": None, "postingsWithinDays": None, "customFieldCheckboxKeys": [], "customFieldDropdowns": [], "customFieldRadios": []}).json().get("data") or {}
+        rows = d.get("requisitions") or []
+        for r in rows:
+            t = r.get("displayJobTitle") or ""
+            intern = bool(re.search(r"\bintern(ship)?s?\b|pioneer", t, re.I))
+            loc = " / ".join(", ".join(x for x in (l.get("city"), l.get("country")) if x) for l in r.get("locations") or [])
+            out.append(job(r["requisitionId"], t, f"https://{s['corp']}.csod.com/ux/ats/careersite/{s['site']}/home/requisition/{r['requisitionId']}?c={s['corp']}", loc, day_(r.get("postingEffectiveDate")), "intern" if intern else "", f"{summer_note() if intern else ''} {r.get('externalDescription') or ''}", day_(r.get("postingExpirationDate"))))
+        if len(rows) < 100:
+            break
+        n += 1
+    return out
+
+
+def sf_legacy(s):
+    """SuccessFactors 旧版招聘站（新开发银行）：列表要用浏览器打开，详情可以直接读。"""
+    web = f"https://{s['host']}/career?company={s['company']}"
+    t = render(f"{web}&career_ns=job_listing_summary&navBarLevel=JOB_SEARCH")[0]
+    found = {i: text(n) for h, n in re.findall(r'<a[^>]+class="jobTitle"[^>]+href="([^"]+)"[^>]*>(.*?)</a>', t, re.S) for i in re.findall(r"career_job_req_id=(\d+)", h)}
+    out = []
+    for i, n in list(found.items())[:40]:
+        u = f"{web}&career_ns=job_listing&navBarLevel=JOB_SEARCH&rcm_site_locale=en_US&career_job_req_id={i}&selected_lang=en_US"
+        x = text(re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", http("GET", u, timeout=60).text))
+        x = x[max(0, x.find("Closing on:")):][:6000]
+        m, loc = re.search(r"Closing on:\s*([A-Z][a-z]{2})[a-z]*\s+(\d{1,2}),\s*(20\d\d)", x), re.search(r"Duty Station:\s*(.{2,60}?)\s*(?:Target Market|The New|$)", x)
+        mon = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+        intern = bool(re.search(r"\bintern(ship)?s?\b", n, re.I))
+        out.append(job(i, n, u, loc[1] if loc else "", "", "intern" if intern else "", f"{summer_note() if intern else ''} {x}", f"{m[3]}-{mon.index(m[1]) + 1:02d}-{int(m[2]):02d}" if m and m[1] in mon else ""))
+    if not out and "Career Opportunities" in t:
+        raise NoneNow("招聘站能打开，目前没有职位")
+    return out
+
+
+def impactpool(s):
+    """Impactpool：公开的国际组织岗位清单，用来补官网不让程序访问的机构（亚开行）。"""
+    t, out = http("GET", f"https://www.impactpool.org/jobs/c/{s['list']}").text, []
+    for b in re.split(r"(?=<div class='job'>)", t)[1:]:
+        i, n = re.search(r'href="/jobs/(\d+)"', b), re.search(r"<h3[^>]*>(.*?)</h3>", b, re.S)
+        if i and n:
+            tags = [text(x) for x in re.findall(r"type='bodyEmphasis'>(.*?)</div>", b, re.S)]
+            intern = bool(re.search(r"\bintern(ship)?s?\b", f"{text(n[1])} {' '.join(tags[2:])}", re.I))
+            out.append(job(i[1], n[1], f"https://www.impactpool.org/jobs/{i[1]}", tags[1] if len(tags) > 1 else "", "", "intern" if intern else "", f"{summer_note() if intern else ''} {' '.join(tags[2:])}"))
+    return out
+
+
 def sf_jobs(s):
     """SuccessFactors 新版招聘站，岗位由接口返回。
     places：要查的国家或地区；cats：{栏目编号: summer 或 campus}，给把暑期实习、校招单独放一栏的公司用。
     """
-    lang, out, now = s.get("locale", "en_GB"), {}, time.gmtime()
-    year = now.tm_year + (now.tm_mon >= 9)  # 9月起招的是下一年的暑期
+    lang, out = s.get("locale", "en_GB"), {}
 
     def day_(x):  # 英式 31/01/2027，美式 1/31/27
         n = [int(v) for v in re.findall(r"\d+", x or "")]
@@ -622,7 +686,7 @@ def sf_jobs(s):
         return http("POST", f"{s['base']}/services/recruiting/v1/jobs", json={"locale": lang, "pageNumber": page, "sortBy": "", "keywords": kw, "location": place, "facetFilters": {}, "brand": "", "skills": [], "categoryId": int(cat), "alertId": "", "rcmCandidateId": ""}).json()
 
     todo = [(dict(kw=kw, place=p), "", "") for p in s.get("places", []) for kw in ("intern", "graduate", "trainee", "2027")]
-    todo += [(dict(cat=c), "intern" if k == "summer" else k, f"{year}年暑期实习项目" if k == "summer" else "") for c, k in s.get("cats", {}).items()]
+    todo += [(dict(cat=c), "intern" if k == "summer" else k, f"{next_summer()}年暑期实习项目" if k == "summer" else "") for c, k in s.get("cats", {}).items()]
     for q, kind, note in todo:
         for p in range(10):
             rows = ask(p, **q).get("jobSearchResult") or []
@@ -803,4 +867,4 @@ def feed_econ():
 
 
 FEEDS = {"feed_jlqz": (feed_jlqz, 6), "feed_workopia": (feed_workopia, 6), "feed_hkcw": (feed_hkcw, 24), "feed_econ": (feed_econ, 12)}
-ADAPTERS = {f.__name__: f for f in (workday, greenhouse, lever, smartrecruiters, workable, oracle, successfactors, beisen, beisen_html, moka, feishu, hotjob, hotjob_wt, pingan, citics, cmbchina, cmbc, gtht, alibaba, meituan, xiaohongshu, pdd, netease_games, sinosure, kuaishou, iguopin, icbc, natixis, sf_jobs, avature, google, tupu, eploy, careers_page, tencent, page)}
+ADAPTERS = {f.__name__: f for f in (workday, greenhouse, lever, smartrecruiters, workable, oracle, successfactors, beisen, beisen_html, moka, feishu, hotjob, hotjob_wt, pingan, citics, cmbchina, cmbc, gtht, alibaba, meituan, xiaohongshu, pdd, netease_games, sinosure, kuaishou, iguopin, icbc, natixis, sf_jobs, csod, sf_legacy, impactpool, avature, google, tupu, eploy, careers_page, tencent, page)}
