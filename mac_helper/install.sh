@@ -11,7 +11,7 @@ if [[ ! -f "$KEY" ]]; then ssh-keygen -q -t ed25519 -N "" -C "job-alert Mac" -f 
 chmod 600 "$KEY"
 # GitHub 的服务器指纹从它的官方接口取，防止连错地方
 curl -fsS https://api.github.com/meta | /usr/bin/python3 -c 'import json,sys; [print("[ssh.github.com]:443", k) for k in json.load(sys.stdin)["ssh_keys"]]' > "$APP/mac/known_hosts.new" && mv "$APP/mac/known_hosts.new" "$APP/mac/known_hosts"
-SSH="ssh -i '$KEY' -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 -o StrictHostKeyChecking=yes -o UserKnownHostsFile='$APP/mac/known_hosts'"
+SSH="ssh -i '$KEY' -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 -o StrictHostKeyChecking=yes -o 'UserKnownHostsFile=\"$APP/mac/known_hosts\"'"  # 路径里有空格，要多包一层引号
 if ! GIT_SSH_COMMAND="$SSH" git ls-remote -q "ssh://git@ssh.github.com:443/$REPO.git" HEAD >/dev/null 2>&1; then
   echo "还差一步：把下面这行公钥加到仓库里，勾选 Allow write access，再重新运行这个脚本。"
   echo "网址：https://github.com/$REPO/settings/keys/new"
