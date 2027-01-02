@@ -1,0 +1,7096 @@
+{
+ "v": 2,
+ "sources": {
+  "workday:hti_careers/htisec.wd3.myworkdayjobs.com/htisec": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "海通国际"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 0,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 51
+  },
+  "workday:IVZ/invesco.wd1.myworkdayjobs.com/invesco": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "景顺 Invesco"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 2,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 56
+  },
+  "workday:DBWebsite/db.wd3.myworkdayjobs.com/db": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "德意志银行 Deutsche Bank"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 25,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.07,
+   "checks": 52
+  },
+  "workday:DBS_Careers/dbs.wd3.myworkdayjobs.com/dbs": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "星展银行 DBS"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 89,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 51
+  },
+  "workday:External/mizuhogroup.wd102.myworkdayjobs.com/mizuhogroup": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "瑞穗 Mizuho"
+   ],
+   "error": "",
+   "count": 8,
+   "last_ok": "2027-01-02T16:46:05",
+   "relay": "2027-01-02T16:29:47",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "workday:mizuhoamericas/mizuho.wd1.myworkdayjobs.com/mizuho": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "瑞穗 Mizuho"
+   ],
+   "error": "",
+   "count": 3,
+   "last_ok": "2027-01-02T16:46:05",
+   "relay": "2027-01-02T16:29:47",
+   "avg": 0.0,
+   "checks": 54
+  },
+  "workday:External_Career_Site_Barclays/barclays.wd3.myworkdayjobs.com/barclays": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "巴克莱 Barclays"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 19,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 52
+  },
+  "workday:MUFG-Careers/mufgub.wd3.myworkdayjobs.com/mufgub": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "三菱日联 MUFG"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 36,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 51
+  },
+  "workday:001/fil.wd3.myworkdayjobs.com/fil": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "富达国际 Fidelity"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 16,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 52
+  },
+  "workday:pimco-careers/pimco.wd1.myworkdayjobs.com/pimco": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "品浩 PIMCO"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 6,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 51
+  },
+  "workday:FWDcareersite/fwd.wd3.myworkdayjobs.com/fwd": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "富卫保险 FWD"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 56,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 51
+  },
+  "workday:Campus_Career_Site/jd.wd103.myworkdayjobs.com/jd": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "京东"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 44,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 56
+  },
+  "workday:Tencent_Careers/tencent.wd1.myworkdayjobs.com/tencent": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "腾讯 Tencent"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 50,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 51
+  },
+  "workday:Blackstone_Careers/blackstone.wd1.myworkdayjobs.com/blackstone": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "黑石 Blackstone"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 2,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 51
+  },
+  "workday:morningstar/morningstar.wd5.myworkdayjobs.com/morningstar": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "晨星 Morningstar"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 4,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 53
+  },
+  "workday:TransUnion/transunion.wd5.myworkdayjobs.com/transunion": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "环联 TransUnion"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "relay": "2027-01-02T16:29:47",
+   "avg": 0.0,
+   "checks": 53
+  },
+  "workday:SPGI_Careers/spgi.wd5.myworkdayjobs.com/spgi": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "标普全球 S&P Global"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 16,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 50
+  },
+  "workday:TRowePriceInternational/troweprice.wd5.myworkdayjobs.com/troweprice": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "普信 T. Rowe Price"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 4,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:Global/statestreet.wd1.myworkdayjobs.com/statestreet": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "道富 State Street"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 23,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:hitachi/hitachi.wd1.myworkdayjobs.com/hitachi": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "日立能源 Hitachi Energy"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 46,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:valeo_jobs/valeo.wd3.myworkdayjobs.com/valeo": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "法雷奥 Valeo"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 40,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:Unilever_Experienced_Professionals/unilever.wd3.myworkdayjobs.com/unilever": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "联合利华 Unilever"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 1,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:External/mars.wd3.myworkdayjobs.com/mars": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "玛氏 Mars"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 8,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:JJ/jj.wd5.myworkdayjobs.com/jj": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "强生 J&J"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 49,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.34,
+   "checks": 9
+  },
+  "workday:disneycareer/disney.wd5.myworkdayjobs.com/disney": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "华特迪士尼"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 0,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:disneycareerdc/disney.wd5.myworkdayjobs.com/disney": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "华特迪士尼"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 39,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:jobs-and-careers/philips.wd3.myworkdayjobs.com/philips": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "飞利浦 Philips"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 40,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:coca-cola-careers/coke.wd1.myworkdayjobs.com/coke": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "可口可乐 Coca-Cola"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 4,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:nke/nike.wd1.myworkdayjobs.com/nike": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "耐克 Nike"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 14,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 11
+  },
+  "workday:Maersk_Careers/maersk.wd3.myworkdayjobs.com/maersk": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "马士基 Maersk"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 14,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:NVIDIAExternalCareerSite/nvidia.wd5.myworkdayjobs.com/nvidia": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "英伟达 NVIDIA"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 23,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:BBVA/bbva.wd3.myworkdayjobs.com/bbva": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "西班牙对外银行 BBVA"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 8,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:FTIConsultingCareers/fticonsulting.wd108.myworkdayjobs.com/fticonsulting": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "FTI Consulting"
+   ],
+   "error": "",
+   "count": 7,
+   "last_ok": "2027-01-02T15:28:36",
+   "relay": "2027-01-02T13:38:18",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "workday:lgtcurrentvacancies/lgt.wd3.myworkdayjobs.com/lgt": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "瑞士皇家集团 LGT"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 0,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:External/wellington.wd5.myworkdayjobs.com/wellington": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "威灵顿 Wellington"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 11,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:eFC/wellington.wd5.myworkdayjobs.com/wellington": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "威灵顿 Wellington"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 11,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:Campus/wellington.wd5.myworkdayjobs.com/wellington": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "威灵顿 Wellington"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 0,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 11
+  },
+  "workday:Apollo_Careers/athene.wd5.myworkdayjobs.com/athene": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "阿波罗 Apollo"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 0,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:External_Private/baincapital.wd1.myworkdayjobs.com/baincapital": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "贝恩资本 Bain Capital"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 2,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:External/aia.wd3.myworkdayjobs.com/aia": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "友邦保险 AIA"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 96,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.22,
+   "checks": 9
+  },
+  "workday:CNCBIExternalCareerSite/cncbinternational.wd3.myworkdayjobs.com/cncbinternational": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "中信银行（国际）"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 47,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:MFCJH_Jobs/manulife.wd3.myworkdayjobs.com/manulife": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "宏利 Manulife"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 97,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:MFCJH_AdminJobs/manulife.wd3.myworkdayjobs.com/manulife": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "宏利 Manulife"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 22,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:prudential/prudential.wd3.myworkdayjobs.com/prudential": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "保诚香港 Prudential"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 50,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 12
+  },
+  "workday:Experienced/sunlife.wd3.myworkdayjobs.com/sunlife": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "永明金融 Sun Life"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 36,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.12,
+   "checks": 9
+  },
+  "workday:Experienced-Jobs/sunlife.wd3.myworkdayjobs.com/sunlife": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "永明金融 Sun Life"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 37,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:MMC/mmc.wd1.myworkdayjobs.com/mmc": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "达信 Marsh"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 42,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:ICSGBLCOR/ing.wd3.myworkdayjobs.com/ing": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "ING"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 5,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:Campus/hl.wd1.myworkdayjobs.com/hl": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "华利安 Houlihan Lokey"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 0,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 11
+  },
+  "workday:NBCareers/nb.wd1.myworkdayjobs.com/nb": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "路博迈 Neuberger Berman"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 2,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:Logitech/logitech.wd5.myworkdayjobs.com/logitech": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "罗技 Logitech"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 15,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:ERM_ExperiencedProfessionals/erm.wd3.myworkdayjobs.com/erm": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "ERM 环境资源管理"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 9,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:AlliedWorld_Careers/awac.wd108.myworkdayjobs.com/awac": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "世联保险 Allied World"
+   ],
+   "error": "",
+   "count": 36,
+   "last_ok": "2027-01-02T15:28:36",
+   "relay": "2027-01-02T13:38:18",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "workday:TLB/transamerica.wd5.myworkdayjobs.com/transamerica": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "全美人寿 Transamerica"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 1,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.11,
+   "checks": 10
+  },
+  "workday:global/warnerbros.wd5.myworkdayjobs.com/warnerbros": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "华纳兄弟探索"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 12,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:Career_JE/johnsonelectric.wd3.myworkdayjobs.com/johnsonelectric": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "德昌电机 Johnson Electric"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 33,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:broadbean_external/richemont.wd3.myworkdayjobs.com/richemont": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "历峰集团 Richemont"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 5,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:richemont/richemont.wd3.myworkdayjobs.com/richemont": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "历峰集团 Richemont"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 42,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.22,
+   "checks": 9
+  },
+  "workday:edelman-careers-E200/djeholdings.wd5.myworkdayjobs.com/djeholdings": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "爱德曼 Edelman"
+   ],
+   "error": "",
+   "count": 2,
+   "last_ok": "2027-01-02T15:28:36",
+   "relay": "2027-01-02T13:38:18",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:IQVIA/iqvia.wd1.myworkdayjobs.com/iqvia": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "IQVIA 艾昆纬"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 43,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:Jobs_at_Puma/puma.wd502.myworkdayjobs.com/puma": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "彪马 PUMA"
+   ],
+   "error": "",
+   "count": 13,
+   "last_ok": "2027-01-02T15:28:36",
+   "relay": "2027-01-02T13:38:18",
+   "avg": 0.0,
+   "checks": 26
+  },
+  "workday:ExternalSite/jainglobal.wd5.myworkdayjobs.com/jainglobal": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "Jain Global"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 10,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 10
+  },
+  "workday:FungGroup/lifung.wd3.myworkdayjobs.com/lifung": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "利丰 Li & Fung"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 19,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "workday:LiFung/lifung.wd3.myworkdayjobs.com/lifung": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "利丰 Li & Fung"
+   ],
+   "error": "",
+   "relay": "2027-01-02T13:38:18",
+   "count": 15,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.0,
+   "checks": 9
+  },
+  "greenhouse:alphasights": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "AlphaSights"
+   ],
+   "error": "",
+   "count": 65,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 85
+  },
+  "greenhouse:thirdbridge": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "Third Bridge 高临"
+   ],
+   "error": "",
+   "count": 131,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 85
+  },
+  "greenhouse:janestreet": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Jane Street"
+   ],
+   "error": "",
+   "count": 213,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:schonfeld": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Schonfeld"
+   ],
+   "error": "",
+   "count": 61,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "greenhouse:quberesearchandtechnologies": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Qube Research & Technologies"
+   ],
+   "error": "",
+   "count": 205,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.12,
+   "checks": 31
+  },
+  "greenhouse:dvtrading": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "DV Trading"
+   ],
+   "error": "",
+   "count": 52,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.05,
+   "checks": 31
+  },
+  "greenhouse:imc": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "IMC Trading"
+   ],
+   "error": "",
+   "count": 141,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:point72": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Point72"
+   ],
+   "error": "",
+   "count": 200,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:alphafmcrolesearlycareers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Alpha FMC"
+   ],
+   "error": "",
+   "count": 7,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:moloco": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Moloco"
+   ],
+   "error": "",
+   "count": 45,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:binance": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "币安 Binance"
+   ],
+   "error": "",
+   "count": 241,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:bybit": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Bybit"
+   ],
+   "error": "",
+   "count": 170,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:prophet": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Prophet 铂慧"
+   ],
+   "error": "",
+   "count": 25,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:wppmedia": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "WPP Media"
+   ],
+   "error": "",
+   "count": 895,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:casetify": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "CASETiFY"
+   ],
+   "error": "",
+   "count": 53,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:mangroup": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "英仕曼 Man Group"
+   ],
+   "error": "",
+   "count": 54,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:yintercepthongkonglimited": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Y-Intercept"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:jumptrading": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Jump Trading"
+   ],
+   "error": "",
+   "count": 58,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:exoduspoint": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "ExodusPoint"
+   ],
+   "error": "",
+   "count": 3,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:engineersgate": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Engineers Gate"
+   ],
+   "error": "",
+   "count": 8,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:veritiongroupllcinternships": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Verition"
+   ],
+   "error": "",
+   "count": 9,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:flowtraders": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Flow Traders"
+   ],
+   "error": "",
+   "count": 41,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:towerresearchcapital": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Tower Research Capital"
+   ],
+   "error": "",
+   "count": 86,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "greenhouse:mwinternshipprogram": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Marshall Wace"
+   ],
+   "error": "",
+   "count": 7,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "page:https://careers.swire.com/en/careers/swire-summer-internship-programme": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "太古集团 Swire"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "Swire Management Programme",
+    "Swire Summer Internship Programme",
+    "Apply Online",
+    "Swire Finance Programme",
+    "Swire HR Leadership Programme",
+    "We welcome applications from students globally, regardless of nationality. The company will sponsor necessary visas and cover travel and accommodation expenses for interns assigned to work outside their hometown. More details will be provided at a later stage.",
+    "Please note that it is the candidate’s responsibility to ensure all necessary documents are provided promptly for visa applications. Failure to do so may prevent participation in the internship.",
+    "To ensure you have support throughout this experience, you will be paired with a Swire Management Programme buddy. Your Line Manager will also actively support your development and the success of your project.",
+    "To wrap up your internship, alongside a group of your fellow interns, you’ll have the opportunity to pitch a business idea to senior management. You can showcase what you learned from the internship experience and demonstrate your entrepreneurial spirit. We want to hear your ideas!",
+    "Swire Summer Internship Programme 2027 Application Period:",
+    "28 December 2026 - 31 January 2027, 23:59 HKT (UTC+8)",
+    "Internship Period:",
+    "2 July 2027 - 20 August 2027",
+    "Please note that candidates must be able to commit to the entire internship period in order to be considered for the programme.",
+    "For any enquiries, please email swireprogrammes@jsshk.com",
+    "We welcome applications from undergraduates or postgraduates of any discipline worldwide.",
+    "Eligible candidates should generally be in their penultimate year of study at the time of the internship, with graduation expected by July in the following year. Final-year students graduating between September and December in the year of the internship are also eligible.",
+    "You have strong business and commercial acumen, as well as the ambition, to join the Swire Management Programme.",
+    "Internship and overseas experiences are a plus.",
+    "How to apply",
+    "Online application between late December and January.",
+    "Apply Now",
+    "Copyright © 2027 John Swire & Sons (H.K.) Ltd."
+   ]
+  },
+  "page:https://www.hkstp.org/en/talent/early-career-and-internship/hkstp-internship-programme": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "香港科技园公司 HKSTP"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "Summer Internship Programme",
+    "Programmes",
+    "Ideation Programme",
+    "Incubation Programme",
+    "Co-Acceleration Programme",
+    "Elite Programme",
+    "Startups Co-Development Programme",
+    "Startups Upskill Programme",
+    "Mentorship Programme",
+    "Specialised programmes enabling targeted-tech commercialisation",
+    "HKSTP Incubation Programme",
+    "Incu-Bio Programme",
+    "Hundreds of life and health tech companies transforming lives via our tech and business programmes",
+    "Community of HKSTP ideation, incubation, incu-bio & acceleration graduates",
+    "Browse Park spots, amenities, opening hours, and directions",
+    "Community of HKSTP ideation, incubation, incu-bio & acceleration graduates. Meet our HKSTP ideation, incubation, incu-bio & acceleration graduate startups",
+    "Open and sector-focused hubs built for collaboration",
+    "Find application info and rental rates",
+    "Early Career & Internship",
+    "Explore the latest open positions at HKSTP and our Park companies",
+    "Work with us – see open roles within HKSTP",
+    "Explore I&T training for local students and graduates",
+    "HKSTP Internship Programme",
+    "Diverse internship placements across HKSTP teams",
+    "HYAB Youth Start-up Internship Programme (YSIP)",
+    "See outreach and internship options for overseas talent",
+    "Global Internship Programme",
+    "Transform lives via hundreds of our life and health tech companies and business programmes",
+    "Bridge cutting-edge research with real-world tech applications",
+    "Link our ecosystem to international opportunities and networks",
+    "HKSTP Summer Internship Programme",
+    "Programme Introduction",
+    "At HKSTP, we believe talent is the future of Innovation and Technology (I&T)! University students from all disciplines are welcome to apply for HKSTP’s Summer Internship Programme.",
+    "The internship programme is designed for young talent with creative minds who are interested in propelling their career paths in Hong Kong’s largest I&T ecosystem.",
+    "Our interns will be offered positions across different divisions or teams at HKSTP to immerse themselves in the thriving I&T industry. You will work on various projects that contribute to the I&T ecosystem for approximately 8 weeks. Beyond work, you will have opportunities to interact with peers and industry leaders in our I&T community via a wide range of social activities.",
+    "Highlights of the 2026 Internship Programme",
+    "Programme Details",
+    "Who Can Apply?",
+    "Undergraduate & postgraduate students from all disciplines",
+    "*The internship will run for approximately 8 weeks from July to August. Students are expected to commit on a full-time basis throughout the programme to make the most of this valuable learning experience.",
+    "Where Could Your Internship Journey Take You?",
+    "APPLY NOW",
+    "Deadline: 14 February 2027, 12:00PM HKT",
+    "Programme at a Glance",
+    "internship@hkstp.org",
+    "Apply Now",
+    "Early Career and Internship",
+    "© 2026 Hong Kong Science & Technology Parks Corporation, all rights reserved.",
+    "The data and figures about HKSTP on this website are updated as of 31 Jan 2026 unless specified."
+   ]
+  },
+  "successfactors:https://careers.hkpc.org": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "香港生产力促进局 HKPC"
+   ],
+   "error": "",
+   "count": 23,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "page:https://www.cmbi.com.hk/zh-CN/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "招银国际 CMBI"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "校园招聘 - 招银国际金融有限公司",
+    "项目实习生",
+    "招银国际2027届校园招聘正式启动",
+    "Graduate Analyst Program",
+    "招银国际Graduate Analyst Program (GAP)旨在培养具备扎实专业技能与敏锐市场洞察力的高潜青年才俊。项目提供系统性的专业培训与导师带教机制，助力毕业生在入职后直接定岗，深耕垂直业务领域，快速成长为金融行业的骨干力量。",
+    "Summer Internship Program",
+    "招银国际Summer Internship Program (SIP)为期10周，旨在让你探索和了解金融行业和招银国际，学习专业知识和职场技能，更可优先锁定2028届管培生工作机会。",
+    "Management Trainee Program & Graduate Analyst Program",
+    "2026年1月至2027年9月的硕士或以上学历的应届毕业生",
+    "2028届硕士或以上学历应届毕业生",
+    "员工是我们最重要的资产，我们接纳员工表达不同的观点。欢迎满足以下条件及具备不同专业背景的青年才俊踊跃申请。",
+    "有大型金融机构实习/工作经验者优先",
+    "--> 校园宣讲会（2026年10月中旬起）",
+    "欢迎参与校园招聘宣讲会了解更多业务和工作详情, 与行业专家面对面交流和分享经验。",
+    "网申（2026年11月1 - 30日）",
+    "能力测试（2026年12月）",
+    "面试（2026年12月 - 2027年1月）",
+    "录取通知（2027年1月起）",
+    "我们重视每个申请。我们将仔细审核你的申请，评估相关技能和经验与岗位的匹配程度，请耐心等待回复。若本次申请未获通过，请继续浏览CMBI招聘信息，留意更多加入我们团队的机会。",
+    "查询方式，电邮至：graduate@cmbi.com.hk",
+    "标题请注明，“查询-2027 MTP”或“查询-2027 SIP” 或 “查询-2027 GAP”",
+    "在提交申请时，请提供你最高学历的GPA。",
+    "如果你正在读硕士课程，还没有完整的硕士课程GPA，想申请MTP或者GAP，请你提供本科的毕业GPA；如果你正在读本科，即将继续攻读硕士，但还没有获得完整的本科课程GPA，请你提供本科最新的GPA。",
+    "3 我申请的职位需要有特定的专业吗？",
+    "我们对申请人的学位或专业没有特殊要求。我们欢迎各行各业具备不同技能和能力的人才前来应聘 。但是，如果候选人有相关专业经历，例如金融专业、STEM、掌握AI技能更具优势。",
+    "5 我有几年的工作经验，曾申请过MTP项目，但没有成功。我可以再申请吗？",
+    "可以的。我们欢迎符合条件的毕业生再次申请。面向顶尖大学2026年1月至2027年9月毕业的硕士或以上学历应届毕业生。",
+    "原则上可以，但不建议重复投递。以招银国际网申系统收到的时间为准，我们按照最后收到的一个申请安排你后续参与的项目和岗位方向。",
+    "7 我如何知道我的申请已被考虑了？",
+    "我们会查看所有的申请，并选出合适的候选人，以加入下一阶段的甄选程序。如果你入围，我们将通过电子邮件或电话通知你。",
+    "8 提交网上申请表后，将会在何时联系我？",
+    "招银国际版权所有 Copyright © 2019-2027 CMB International Capital Corporation Limited. All rights reserved."
+   ]
+  },
+  "avature:https://bloomberg.avature.net/careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "彭博 Bloomberg"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "oracle:hdid.fa.us2.oraclecloud.com/CX_1": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "富瑞 Jefferies"
+   ],
+   "error": "",
+   "count": 52,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 85
+  },
+  "sf_jobs:https://jobs.standardchartered.com/['Hong Kong']": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "渣打银行 Standard Chartered"
+   ],
+   "error": "",
+   "count": 69,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "sf_jobs:https://jobs.standardchartered.com/['China']": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "渣打中国"
+   ],
+   "error": "",
+   "count": 117,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "natixis:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "法国外贸银行 Natixis"
+   ],
+   "error": "",
+   "count": 125,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "oracle:eedu.fa.em3.oraclecloud.com/CX_1003": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "韦莱韬悦 WTW"
+   ],
+   "error": "",
+   "count": 69,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 85
+  },
+  "careers_page:https://wizpresso.careers-page.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "Wizpresso 濃說"
+   ],
+   "error": "",
+   "count": 6,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "avature:https://jobs.lenovo.com/en_US/careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "联想 Lenovo"
+   ],
+   "error": "",
+   "count": 11,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "page:1/1/https://www.citadelsecurities.com/careers/internships/": {
+   "fails": 10,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Citadel / Citadel Securities"
+   ],
+   "error": "RuntimeError  页面没有可读内容（可能需要浏览器）",
+   "count": 1,
+   "last_ok": "2026-12-31T17:28:50",
+   "lines": []
+  },
+  "oracle:eofe.fa.us2.oraclecloud.com/CX_3001": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "纽约梅隆银行 BNY"
+   ],
+   "error": "",
+   "count": 89,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://www.morganstanleychina.com/people/students-and-graduates": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "摩根士丹利证券（中国）"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": []
+  },
+  "page:https://campus.51job.com/hsbc/sip.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "汇丰中国"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "汇丰银行2027校园招聘 -->",
+    "申请攻略及常见问题",
+    "--> 暑期实习生",
+    "2027汇丰中国暑期实习生项目",
+    "申请截止日期：2026年10月16日",
+    "--> 请点击下方岗位名称直达申请页面。 *为了获得最佳体验并避免操作中断，我们强烈建议您使用电脑端浏览器完成网申及在线测试。",
+    "如果该计划已截止申请 欢迎加入我们的人才社区，",
+    "汇丰中国暑期实习生申请要求",
+    "毕业时间在2027年9月至2028年7月之间，且可在2027年7-8月进行8周全职实习",
+    "工商金融业务部将会在中国大陆的其他城市招聘全球管理培训生",
+    "--> 如果该计划已截止申请 欢迎加入我们的人才社区，"
+   ]
+  },
+  "page:1/https://campus.51job.com/hsbc": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "汇丰中国"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "汇丰银行2027校园招聘 -->"
+   ]
+  },
+  "page:1/https://campus.51job.com/cofco": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中粮集团"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "中粮集团2027届校园招聘 -->"
+   ]
+  },
+  "page:https://www.clsa.com/internship-programme-2/": {
+   "fails": 76,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "中信里昂 CITIC CLSA"
+   ],
+   "error": "HTTPError 403 403 Client Error: Forbidden for url: https://www.clsa.com/internship-programme-2/",
+   "count": 1,
+   "last_ok": "2026-12-26T11:07:05",
+   "lines": [
+    "Internship Programme – CITIC CLSA --> --> You are using an outdated browser. Please upgrade your browser",
+    "CLOSE",
+    "Internship Programme",
+    "Intern with CITIC CLSA",
+    "--> Intern with CITIC CLSA",
+    "CITIC CLSA’s two-month internship programme in international finance spans across 13 countries. This programme provides a dynamic introduction to front office",
+    "Join the CITIC CLSA internship programme, a dynamic opportunity running from June to August each year. Immerse yourself in a two-month experience that demands your full commitment. Don’t miss out on this chance to gain valuable skills and insights.",
+    "Interns fully immerse in daily department activities with professional support and supervision throughout the program",
+    "2023 Interns, Operations",
+    "2023 Interns, Sales",
+    "2023 Interns, Sales Trading",
+    "Internship",
+    "--> © Copyright 2026 CITIC CLSA. All Rights Reserved"
+   ]
+  },
+  "pingan:平安银行": {
+   "fails": 57,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "平安银行"
+   ],
+   "error": "返回0个岗位",
+   "count": 1,
+   "last_ok": "2026-12-29T03:47:12",
+   "avg": 0.0,
+   "checks": 29
+  },
+  "pingan:": {
+   "fails": 10,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国平安集团（含平安科技）"
+   ],
+   "error": "返回0个岗位",
+   "count": 410,
+   "last_ok": "2026-12-31T17:28:50",
+   "avg": 0.34,
+   "checks": 21
+  },
+  "pingan:平安证券": {
+   "fails": 10,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "平安证券"
+   ],
+   "error": "返回0个岗位",
+   "count": 58,
+   "last_ok": "2026-12-31T17:28:50",
+   "avg": 0.0,
+   "checks": 21
+  },
+  "netease_games:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "网易互娱"
+   ],
+   "error": "",
+   "count": 66,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.05,
+   "checks": 86
+  },
+  "page:https://careers.cathaypacific.com/en/careers/our-teams/early-careers-students-and-graduates": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "国泰航空 Cathay Pacific"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "Early Careers - Students & Graduates",
+    "For US-based job applicants – If you require assistance or accommodation in completing any aspect of the application process, please contact the Cathay Americas Talent Acquisition team at: jobs@cathaypacific.com",
+    "All Open Positions",
+    "Early Careers – Students & Graduates",
+    "Apply for Flight Attendant",
+    "Apply for Cadet Pilot Programme",
+    "Apply for Customer Services Officer",
+    "Application Hints & Tips",
+    "opens in a new window",
+    "Graduate Trainee Internship",
+    "Move Beyond with Cathay Early Careers Graduate Programmes",
+    "At Cathay, we are committed to move people forward in life. Our early careers programmes are more than just your first job, they are the gateway to your promising future.",
+    "Rooted in our three company values – Thoughtful, Progressive and Can-Do – we empower individuals to take initiative, embrace innovation, and make a meaningful difference. Our early careers programmes are designed to give you hands-on exposure, mentorship and the opportunity to contribute to real projects shaping the future of aviation:",
+    "Programme Highlights:",
+    "Four Distinct Programmes:",
+    "Cargo Graduate Trainee Programme",
+    "Digital & IT Graduate Trainee Programme",
+    "Engineering Graduate Trainee Programme",
+    "Group Legal and Compliance – Trainee Solicitor Programme",
+    "Move Beyond with Cathay Internship Programmes",
+    "At Cathay, we believe in nurturing future leaders who will shape the skies of tomorrow. Our internship programmes are designed for aviation-passionate and driven individuals who aspire to lead in the fields of technology, engineering and aviation.",
+    "Our Internship Programme offers you an exciting and unique opportunity to develop your professional skills in Digital & IT and Engineering field while gaining valuable work experience in the aviation sector to prepare you for a fulfilling career with Cathay.",
+    "Two Distinct Programmes:",
+    "Digital & IT internship allows you to leverage cutting-edge technologies within a fast-paced aviation landscape",
+    "Engineering internship offers you chance to gain the skills and experience to become a professional aviation engineer",
+    "Interns with outstanding performance may be offered a fast track in the selection process when you apply for our Graduate Programmes.",
+    "Digital & IT Internship Programme",
+    "Our Digital & IT Internship Programme offers students an exciting and unique opportunity to develop their professional skills with valuable work experience. As a Cathay Intern, you're more than a student – you're a member of our dynamic Digital & IT team.",
+    "Engineering Internship Programme",
+    "Our Engineering Internship Programme offers you an unparalleled chance to get your hands on the heart of Cathay’s technical operations and help get your Engineering career off to a flying start.",
+    "Applications for all 2026 Summer Internship Programmes are now closed. Please stay tuned for the next intake, opening in later in the year."
+   ]
+  },
+  "successfactors:https://careers.hkjc.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "香港赛马会 HKJC"
+   ],
+   "error": "",
+   "count": 40,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "page:https://careers.hkjc.com/SIP/content/How-to-Apply/?locale=en_GB": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "香港赛马会 HKJC"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "How to Apply By continuing to use and navigate this website, you are agreeing to the use of cookies.",
+    "Accept Close",
+    "HOW TO APPLY",
+    "APPLY NOW",
+    "How To Apply",
+    "SAP RMK Recruitment Component Join Our Summer Internship Programme",
+    "Available to work full-time during the internship period (July - August).",
+    "Highly motivated self-starter with an open-mindset and a \"can-do\" spirit.",
+    "Now - 8 March 2026",
+    "Application Deadline",
+    "March 2026",
+    "April – May 2026",
+    "June 2026",
+    "Now - 8 March 2026 Application Deadline",
+    "March 2026 Online Assessments",
+    "April – May 2026 Interview",
+    "June 2026 Offer Confirmation",
+    "* Note: This email address is for enquiries only. Please do not send your application to this email address.",
+    "Opens in a new tab."
+   ]
+  },
+  "beisen:https://hr-campus.vivo.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "vivo"
+   ],
+   "error": "",
+   "count": 36,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.05,
+   "checks": 86
+  },
+  "beisen:https://nawaa.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "南华期货"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://goldwind.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "金风科技"
+   ],
+   "error": "",
+   "count": 97,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.54,
+   "checks": 31
+  },
+  "workable:esquel-group": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "溢达集团 Esquel"
+   ],
+   "error": "",
+   "count": 8,
+   "last_ok": "2027-01-02T15:28:36",
+   "avg": 0.05,
+   "checks": 31
+  },
+  "workable:hextrust": {
+   "fails": 7,
+   "ready": true,
+   "last_try": "2027-01-02T15:28:36",
+   "companies": [
+    "Hex Trust"
+   ],
+   "error": "返回0个岗位",
+   "count": 19,
+   "last_ok": "2026-12-30T00:25:47",
+   "avg": 0.0,
+   "checks": 15
+  },
+  "page:https://www.mtr.com.hk/en/corporate/careers/internship.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "港铁公司 MTR"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "MTR > Summer Internship Programme",
+    "Summer Internship Programme",
+    "and visit 2026 Summer Internship Recruitment website to explore more about the Programme Details and Recruitment Process.",
+    "Application",
+    "HK Summer Internship Programme",
+    "The application for 2026 intakes has been closed. Please stay tuned for the updates in Q1 2027.",
+    "HYAB Scheme on Corporate Summer Internship on the Mainland and Overseas",
+    "The HYAB Scheme on Corporate Summer Internship on the Mainland and Overseas 2026 is a joint initiative between the HKSAR Government, MTR Corporation, and other major companies in Hong Kong. The application for 2026 Scheme has been closed. Please stay tuned for future updates."
+   ]
+  },
+  "page:1/https://polymercapital.com/join-us/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Polymer Capital"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.mlp.com/careers/students/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "千禧 Millennium"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "2027 Internship Program applications are now open",
+    "Applications are now open for Millennium’s 2027 Internship Program. Take on meaningful work, learn from experienced professionals and discover where your strengths can have the greatest impact"
+   ]
+  },
+  "moka:app-tc.mokahr.com/webankhr/campus-recruitment/18005": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "微众银行"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 87
+  },
+  "moka:app.mokahr.com/envisiongroup/campus-recruitment/43123": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "远景动力 AESC",
+    "远景科技集团（含远景能源）"
+   ],
+   "error": "",
+   "count": 38,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 85
+  },
+  "moka:app.mokahr.com/faurecia/campus-recruitment/146093": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "佛瑞亚 FORVIA"
+   ],
+   "error": "",
+   "count": 83,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 85
+  },
+  "moka:app.mokahr.com/amersports/social-recruitment/149369": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "Amer Sports 亚玛芬"
+   ],
+   "error": "",
+   "count": 209,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 85
+  },
+  "moka:app.mokahr.com/dominos/social-recruitment/7133": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "达势股份（达美乐中国）"
+   ],
+   "error": "",
+   "count": 29,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 85
+  },
+  "moka:app.mokahr.com/joinquant/campus-recruitment/92347": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "聚宽投资"
+   ],
+   "error": "",
+   "count": 30,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/thfund/social-recruitment/46218": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "天弘基金"
+   ],
+   "error": "",
+   "count": 28,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/fosunwealth/campus-recruitment/170612": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "复星财富"
+   ],
+   "error": "",
+   "count": 37,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/trip/social-recruitment/70415": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "携程 Trip.com"
+   ],
+   "error": "",
+   "count": 561,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.16,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/didiglobal/social-recruitment/6222": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "滴滴"
+   ],
+   "error": "",
+   "count": 230,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.7,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/shein/campus-recruitment/2932": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "希音 SHEIN"
+   ],
+   "error": "",
+   "count": 32,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/shein/social-recruitment/2933": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "希音 SHEIN"
+   ],
+   "error": "",
+   "count": 354,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/tal/campus-recruitment/164593": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "好未来"
+   ],
+   "error": "",
+   "count": 170,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/bosch/campus-recruitment/75909": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "博世 Bosch"
+   ],
+   "error": "",
+   "count": 65,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/bosch/campus-recruitment/150946": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "博世 Bosch"
+   ],
+   "error": "",
+   "count": 486,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 5.9,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/bosch/campus-recruitment/142589": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "博世 Bosch"
+   ],
+   "error": "",
+   "count": 19,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/bosch/campus-recruitment/73873": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "博世 Bosch"
+   ],
+   "error": "",
+   "count": 7,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/tesla/campus-recruitment/41460": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "特斯拉 Tesla"
+   ],
+   "error": "",
+   "count": 453,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.41,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/tesla/social-recruitment/46129": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "特斯拉 Tesla"
+   ],
+   "error": "",
+   "count": 993,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/vwa/campus-recruitment/142785": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "大众汽车中国"
+   ],
+   "error": "",
+   "count": 128,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/vwa/campus-recruitment/118095": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "大众汽车中国"
+   ],
+   "error": "",
+   "count": 68,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/catlhr/social-recruitment/98098": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "宁德时代"
+   ],
+   "error": "",
+   "count": 1000,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/catlhr/campus-recruitment/148948": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "宁德时代"
+   ],
+   "error": "",
+   "count": 355,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/catlhr/social-recruitment/96144": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "宁德时代"
+   ],
+   "error": "",
+   "count": 1000,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/pwc/social-recruitment/140014": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "普华永道 PwC"
+   ],
+   "error": "",
+   "count": 439,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/pwc/campus-recruitment/148260": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "普华永道 PwC"
+   ],
+   "error": "",
+   "count": 111,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/ey/campus-recruitment/147388": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "安永 EY"
+   ],
+   "error": "",
+   "count": 53,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/ey/social-recruitment/47410": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "安永 EY"
+   ],
+   "error": "",
+   "count": 393,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/kpmg/campus-recruitment/74356": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "毕马威 KPMG"
+   ],
+   "error": "",
+   "count": 167,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.15,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/kpmg/social-recruitment/74216": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "毕马威 KPMG"
+   ],
+   "error": "",
+   "count": 314,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/sunmi/social-recruitment/118589": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "商米科技"
+   ],
+   "error": "",
+   "count": 41,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/jsfund/campus-recruitment/44330": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "嘉实基金"
+   ],
+   "error": "",
+   "count": 2,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/dfzq/campus_apply/5546": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "东方证券"
+   ],
+   "error": "",
+   "count": 28,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/swsmu/social-recruitment/74259": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "申万菱信基金"
+   ],
+   "error": "",
+   "count": 14,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/cjhxfund/social-recruitment/41867": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "创金合信基金"
+   ],
+   "error": "",
+   "count": 29,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/zhihu/campus-recruitment/68321": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "知乎"
+   ],
+   "error": "",
+   "count": 28,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/immomo/social-recruitment/2049": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "挚文集团"
+   ],
+   "error": "",
+   "count": 62,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/moonshot/campus-recruitment/148507": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "月之暗面 Moonshot"
+   ],
+   "error": "",
+   "count": 119,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/zphz/campus-recruitment/148984": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "智谱"
+   ],
+   "error": "",
+   "count": 30,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/zphz/social-recruitment/148983": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "智谱"
+   ],
+   "error": "",
+   "count": 128,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/step/campus-recruitment/94905": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "阶跃星辰"
+   ],
+   "error": "",
+   "count": 141,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.05,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/step/social-recruitment/94904": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "阶跃星辰"
+   ],
+   "error": "",
+   "count": 402,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/zuoyebang/social-recruitment/41328": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "作业帮"
+   ],
+   "error": "",
+   "count": 196,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/zuoyebang/campus-recruitment/148035": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "作业帮"
+   ],
+   "error": "",
+   "count": 23,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/jinkosolar/social-recruitment/75956": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "晶科能源"
+   ],
+   "error": "",
+   "count": 837,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/geely/campus-recruitment/78436": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "吉利"
+   ],
+   "error": "",
+   "count": 546,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/eaton/social-recruitment/166618": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "伊顿 Eaton"
+   ],
+   "error": "",
+   "count": 11,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/eaton/social-recruitment/147226": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "伊顿 Eaton"
+   ],
+   "error": "",
+   "count": 131,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/dfmc/campus-recruitment/182169": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "东风汽车"
+   ],
+   "error": "",
+   "count": 28,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/dfmc/campus-recruitment/164438": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "东风汽车"
+   ],
+   "error": "",
+   "count": 330,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/volvocars/social-recruitment/56033": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "沃尔沃汽车"
+   ],
+   "error": "",
+   "count": 41,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/nestlezgc/campus-recruitment/91899": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "雀巢 Nestlé"
+   ],
+   "error": "",
+   "count": 55,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.05,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/wps/campus-recruitment/41436": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "金山办公 WPS"
+   ],
+   "error": "",
+   "count": 57,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/pg/social-recruitment/91934": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "宝洁 P&G（内地）"
+   ],
+   "error": "",
+   "count": 28,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/danone/campus-recruitment/170511": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "达能 Danone"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/astrazeneca/campus-recruitment/148833": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "阿斯利康 AstraZeneca"
+   ],
+   "error": "",
+   "count": 188,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/aftershokzhr/campus-recruitment/36940": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "韶音"
+   ],
+   "error": "",
+   "count": 110,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/kuka/campus-recruitment/172508": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "顾家家居"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/lkcoffee/campus-recruitment/45257": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "瑞幸咖啡"
+   ],
+   "error": "",
+   "count": 72,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/hhgroup/campus-recruitment/164490": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "健合集团"
+   ],
+   "error": "",
+   "count": 16,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/tcbj/social-recruitment/172576": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "汤臣倍健"
+   ],
+   "error": "",
+   "count": 37,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/bellejt/campus-recruitment/164044": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "百丽集团"
+   ],
+   "error": "",
+   "count": 22,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/nvidia/campus-recruitment/47111": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "英伟达 NVIDIA"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "moka:app.mokahr.com/kendallsquarecap/social-recruitment/144869": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "凯读投资"
+   ],
+   "error": "",
+   "count": 22,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/blackwingasset1/social-recruitment/147370": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "黑翼资产"
+   ],
+   "error": "",
+   "count": 13,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/high-flyer/social-recruitment/140576": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "深度求索 DeepSeek"
+   ],
+   "error": "",
+   "count": 36,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/scania/social-recruitment/151606": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "斯堪尼亚 Scania"
+   ],
+   "error": "",
+   "count": 86,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/joyson/campus-recruitment/94311": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "均胜电子"
+   ],
+   "error": "",
+   "count": 89,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.5,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/minieye/campus-recruitment/118571": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "佑驾创新"
+   ],
+   "error": "",
+   "count": 37,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:hire-r1.mokahr.com/kpay/social-recruitment/100004037": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "KPay"
+   ],
+   "error": "",
+   "count": 30,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "moka:app.mokahr.com/futu5/campus-recruitment/141186": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "富途 Futu"
+   ],
+   "error": "",
+   "count": 44,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:app.mokahr.com/huolalahr/campus-recruitment/98660": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "货拉拉 Lalamove"
+   ],
+   "error": "",
+   "count": 49,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "moka:hire-r1.mokahr.com/redotpay/social-recruitment/100008889": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "RedotPay"
+   ],
+   "error": "",
+   "count": 53,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "moka:hire-r1.mokahr.com/hashkey/social-recruitment/100000086": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "HashKey 集团"
+   ],
+   "error": "",
+   "count": 91,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "citics:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "中信证券"
+   ],
+   "error": "",
+   "count": 39,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "hotjob:wecruit.hotjob.cn/SU6013d14e5d83dc11e4a8ae4d": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "华泰证券 / 华泰国际"
+   ],
+   "error": "",
+   "count": 73,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "hotjob:wecruit.hotjob.cn/SU625527c30dcad4021443cdda": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "广发证券 / 广发控股香港"
+   ],
+   "error": "",
+   "count": 113,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "hotjob:wecruit.hotjob.cn/SU67a9b71a1eb80559cd5aceac": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "银联国际"
+   ],
+   "error": "",
+   "count": 20,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.25,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU64365a780dcad43c5ae82bab": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "德勤 Deloitte"
+   ],
+   "error": "",
+   "count": 203,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU68fb2499b7da1347a9dd852c": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "兴业证券"
+   ],
+   "error": "",
+   "count": 27,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.88,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU625d4a0b2f9d24287db127c8": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "国投证券",
+    "国投期货"
+   ],
+   "error": "",
+   "count": 62,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU6114cab40dcad4106ffc953b": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "天风证券"
+   ],
+   "error": "",
+   "count": 31,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU60613f74bef57c36adc66d0b": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "财通证券"
+   ],
+   "error": "",
+   "count": 85,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU654f2e0b3538bc6c4d600eab": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "开源证券"
+   ],
+   "error": "",
+   "count": 9,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU6138665dbef57c3b63841399": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "南方基金"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "hotjob:wecruit.hotjob.cn/SU638d61cd0dcad444a273670c": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "珠海华润银行"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU5f2a6d7e9b0d7882cc51349e": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "越秀资本"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU629dbc0c0dcad452299bc0f7": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "招商证券"
+   ],
+   "error": "",
+   "count": 72,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.05,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU63045367bef57c3179e6fb63": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "五矿证券"
+   ],
+   "error": "",
+   "count": 23,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU67ac68866202cc7916aea66e": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "易方达基金"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "hotjob:wecruit.hotjob.cn/SU62f37858bef57c29ead8adab": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国五矿"
+   ],
+   "error": "",
+   "count": 24,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU61d3efeabef57c13bcba2eea": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "西南证券"
+   ],
+   "error": "",
+   "count": 42,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU614049aebef57c3b638d207c": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "西部证券"
+   ],
+   "error": "",
+   "count": 5,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:wecruit.hotjob.cn/SU6212eaf20dcad466450cc295": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "第一创业证券"
+   ],
+   "error": "",
+   "count": 30,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "gtht:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "国泰海通证券"
+   ],
+   "error": "",
+   "count": 65,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 85
+  },
+  "beisen:https://csc108.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "中信建投证券",
+    "中信建投国际"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 87
+  },
+  "hotjob:icbcubs.hotjob.cn/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "工银瑞信基金"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 87
+  },
+  "icbc:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "工商银行"
+   ],
+   "error": "",
+   "count": 50,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 84
+  },
+  "sinosure:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "中国信保 Sinosure"
+   ],
+   "error": "",
+   "count": 23,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "page:1/1/https://www.csindex.com.cn/#/about/joinUs": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "中证指数公司"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": []
+  },
+  "page:https://www.boc.cn/aboutboc/bi4/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "中国银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "中国银行网站_关于中行_招聘公告 简体中文",
+    "服务第五届进博会",
+    "服务第三届消博会",
+    "> 招聘公告",
+    "中国银行社会招聘公告",
+    "[ 2026-12-21 ]",
+    "中国银行股份有限公司2026年度拟接收境内院校应届毕业生情况公示(第二批)",
+    "[ 2026-12-18 ]",
+    "中国银行博士后科研工作站2027年度博士后研究人员招收公告",
+    "[ 2026-09-10 ]",
+    "中国银行股份有限公司2027年全球校园招聘公告",
+    "[ 2026-09-03 ]",
+    "中国银行消防安全专项社会招聘公告",
+    "[ 2026-07-21 ]",
+    "中国银行2026年高层次海外人才招聘公告",
+    "[ 2026-05-11 ]",
+    "中国银行股份有限公司2026年度拟接收境内院校应届毕业生情况公示(第一批)",
+    "[ 2026-04-15 ]",
+    "中国银行股份有限公司2026年春季招聘公告",
+    "[ 2026-03-11 ]",
+    "中国银行股份有限公司2026年实习生招聘公告",
+    "中国银行股份有限公司2026年全球校园招聘公告",
+    "中国银行博士后科研工作站2026年度博士后研究人员招收公告",
+    "中国银行股份有限公司2025年度拟接收境内院校应届毕业生情况公示(第三批)",
+    "中国银行2025年社会招聘公告",
+    "中国银行股份有限公司2025年度拟接收境内院校应届毕业生情况公示(第二批)",
+    "中国银行2025年高层次海外人才招聘公告",
+    "中国银行股份有限公司2025年春季招聘公告",
+    "中国银行股份有限公司2025年实习生招聘公告",
+    "中国银行股份有限公司2025年度拟接收境内院校应届毕业生情况公示(第一批)",
+    "中国银行上海总部社会招聘公告",
+    "中国银行股份有限公司2025年全球校园招聘公告"
+   ]
+  },
+  "cmbchina:DF94FD6D-26D3-4A19-9E69-577C4BA1DE82": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "招商银行"
+   ],
+   "error": "",
+   "count": 18,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "beisen:https://cicc.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中金公司 CICC"
+   ],
+   "error": "",
+   "count": 164,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.11,
+   "checks": 31
+  },
+  "page:1/https://talent.antgroup.com": {
+   "fails": 32,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "蚂蚁集团"
+   ],
+   "error": "RuntimeError  页面没有可读内容（可能需要浏览器）"
+  },
+  "beisen:https://nomuraoi-sec.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "野村东方国际证券"
+   ],
+   "error": "",
+   "count": 8,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:hdpc.fa.us2.oraclecloud.com/cx_2001": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "高盛（中国）"
+   ],
+   "error": "",
+   "count": 118,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:hdpc.fa.us2.oraclecloud.com/cx_3001": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "高盛（中国）"
+   ],
+   "error": "",
+   "count": 100,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "hotjob:bosera.hotjob.cn/SU65f940241c240e0a2275bda8": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "博时基金"
+   ],
+   "error": "",
+   "count": 4,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "feishu:duxiaoman.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "度小满"
+   ],
+   "error": "",
+   "count": 21,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "beisen:https://shouqianba.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "收钱吧"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:jobs.bytedance.com/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "字节跳动 ByteDance"
+   ],
+   "error": "",
+   "count": 4609,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.24,
+   "checks": 84
+  },
+  "tencent:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "腾讯 Tencent"
+   ],
+   "error": "",
+   "count": 120,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "alibaba:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "阿里巴巴"
+   ],
+   "error": "",
+   "count": 1037,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 81
+  },
+  "meituan:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "美团"
+   ],
+   "error": "",
+   "count": 546,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "page:1/https://talent.baidu.com/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "百度"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "pdd:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "拼多多"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "kuaishou:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "快手"
+   ],
+   "error": "",
+   "count": 683,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "xiaohongshu:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "小红书"
+   ],
+   "error": "",
+   "count": 417,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 80
+  },
+  "page:1/1/https://campus.bilibili.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "哔哩哔哩"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "哔哩哔哩2027届秋季校园招聘正式启动！"
+   ]
+  },
+  "page:1/https://www.amazon.jobs/content/zh/career-programs/university": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "亚马逊 Amazon"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://careers.aliyun.com/en/off-campus/position-list": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "阿里云"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "feishu:poizon.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "得物"
+   ],
+   "error": "",
+   "count": 482,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:anker-in.jobs.feishu.cn/campushirecn": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "安克创新 Anker"
+   ],
+   "error": "",
+   "count": 479,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "feishu:anker-in.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "安克创新 Anker"
+   ],
+   "error": "",
+   "count": 607,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "feishu:songmicshome.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "致欧科技 SONGMICS"
+   ],
+   "error": "",
+   "count": 91,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "beisen:https://yangtenginnovation-compus.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "扬腾创新"
+   ],
+   "error": "",
+   "count": 25,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://hellobike.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "哈啰"
+   ],
+   "error": "",
+   "count": 91,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://talent.autohome.com.cn/campus-recruit-list.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "汽车之家"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "数据分析（2027届校招）",
+    "前端开发工程师（2027届校招）",
+    "搜索推荐算法工程师（2027届校招）"
+   ]
+  },
+  "page:1/https://www.shlab.org.cn/joinus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "上海人工智能实验室"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "feishu:lilithgames.jobs.feishu.cn/intern": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "莉莉丝"
+   ],
+   "error": "",
+   "count": 43,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.27,
+   "checks": 31
+  },
+  "feishu:lilithgames.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "莉莉丝"
+   ],
+   "error": "",
+   "count": 19,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:nio.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "蔚来"
+   ],
+   "error": "",
+   "count": 563,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "feishu:nio.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "蔚来"
+   ],
+   "error": "",
+   "count": 1190,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "feishu:nio.jobs.feishu.cn/intern": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "蔚来"
+   ],
+   "error": "",
+   "count": 329,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 85
+  },
+  "feishu:li.jobs.feishu.cn/referral": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "理想汽车"
+   ],
+   "error": "",
+   "count": 819,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:li.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "理想汽车"
+   ],
+   "error": "",
+   "count": 805,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:xiaopeng.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "小鹏汽车"
+   ],
+   "error": "",
+   "count": 406,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "feishu:xiaopeng.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "小鹏汽车"
+   ],
+   "error": "",
+   "count": 876,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "page:1/https://job.byd.com": {
+   "fails": 32,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "比亚迪"
+   ],
+   "error": "RuntimeError  页面没有可读内容（可能需要浏览器）"
+  },
+  "feishu:ecoflow.jobs.feishu.cn/602892": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "正浩创新 EcoFlow"
+   ],
+   "error": "",
+   "count": 8,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "page:1/https://jobs.apple.com/zh-cn/search?team=Internships-STDNT-INTRN": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "苹果 Apple"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "2027 Apple Internship - Information Systems and Technology (Security)",
+    "2027 Apple Internship - Information Systems and Technology (Security) 200697663-3278"
+   ]
+  },
+  "feishu:mi.jobs.feishu.cn/internship": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "小米"
+   ],
+   "error": "",
+   "count": 545,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "page:1/https://careers.oppo.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "OPPO"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.honor.com/cn/career/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "荣耀"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "校招 | 荣耀2027届校园招聘全球启动 2026.08.18"
+   ]
+  },
+  "hotjob_wt:https://sc.hotjob.cn/wt/TCL": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "TCL"
+   ],
+   "error": "",
+   "count": 20,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "hotjob_wt:https://sc.hotjob.cn/wt/easec": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "东亚前海证券"
+   ],
+   "error": "",
+   "count": 13,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://www.ibm.com/careers/career-opportunities": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "IBM"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "oracle:iawmqy.fa.ocs.oraclecloud.com/careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "戴尔 Dell"
+   ],
+   "error": "",
+   "count": 57,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://careers.bcg.com/global/en/internship-opportunities": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "波士顿咨询 BCG"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://woanhome.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "卧安机器人 SwitchBot"
+   ],
+   "error": "",
+   "count": 4,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "beisen:https://switchbot1.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "卧安机器人 SwitchBot"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "beisen:https://roborock.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "石头科技 Roborock"
+   ],
+   "error": "",
+   "count": 37,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.05,
+   "checks": 86
+  },
+  "feishu:arashivision.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "影石 Insta360"
+   ],
+   "error": "",
+   "count": 140,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.1,
+   "checks": 86
+  },
+  "feishu:bambulab.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "拓竹 Bambu Lab"
+   ],
+   "error": "",
+   "count": 80,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 31
+  },
+  "feishu:bambulab.jobs.feishu.cn/experienced": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "拓竹 Bambu Lab"
+   ],
+   "error": "",
+   "count": 317,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:xtool.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "创客工场 xTool"
+   ],
+   "error": "",
+   "count": 123,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:chagee.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "霸王茶姬"
+   ],
+   "error": "",
+   "count": 13,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "page:1/1/https://www.mckinsey.com/careers/students": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "麦肯锡 McKinsey"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://careersite.tupu360.com/accentureats/position/index?recruitmentType=INTERNSHIPRECRUITMENT": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-01T03:20:33",
+   "companies": [
+    "埃森哲 Accenture"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-01T03:20:33",
+   "lines": []
+  },
+  "page:1/1/https://careers.midea.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "美的集团"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "美的集团 2027 届校园招聘"
+   ]
+  },
+  "page:1/https://maker.haier.net/client/campus/dynamic.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "海尔集团"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen_html:https://xib.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "厦门国际银行"
+   ],
+   "error": "",
+   "count": 3,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://chinastock.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国银河证券"
+   ],
+   "error": "",
+   "count": 37,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://gjzq.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "国金证券"
+   ],
+   "error": "",
+   "count": 69,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 31
+  },
+  "beisen:https://cjzq.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "长江证券"
+   ],
+   "error": "",
+   "count": 21,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://cgws1.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "长城证券"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "beisen:https://nesc.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "东北证券"
+   ],
+   "error": "",
+   "count": 77,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://www.zdzq.com.cn/index.php?c=content&a=list&catid=301": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中德证券"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen_html:https://chinaamc.zhiye.com//yjszw//sxszw": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "华夏基金",
+    "华夏基金（香港）"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:gffunds.jobs.feishu.cn/833056": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "广发基金"
+   ],
+   "error": "",
+   "count": 5,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 30
+  },
+  "beisen:https://wjasset.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "万家基金"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "beisen:https://greatwallfund.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "长城基金"
+   ],
+   "error": "",
+   "count": 17,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://job.ccb.com/cn/job/mycenter/index.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "建设银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://job.bankcomm.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "交通银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.psbc.com/cn/gyyc/rczp/xyzp/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "邮储银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://job.cib.com.cn": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "兴业银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "兴业银行2027校园招聘公告",
+    "兴业银行总行2027校园招聘公告",
+    "兴业银行济南分行2027校园招聘公告",
+    "兴业银行2027校园招聘统一笔试（第三批次）考试须知",
+    "兴业银行2027校园招聘统一笔试（第二批次）考试须知",
+    "兴业银行2027校园招聘统一笔试（第一批次）考试须知",
+    "兴银理财2027校园招聘公告",
+    "兴业银行乌鲁木齐分行2027校园招聘公告"
+   ]
+  },
+  "cmbc:": {
+   "fails": 11,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "民生银行"
+   ],
+   "error": "返回0个岗位",
+   "count": 54,
+   "last_ok": "2026-12-31T09:16:56",
+   "avg": 0.0,
+   "checks": 20
+  },
+  "page:1/https://job.citicbank.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中信银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://job.spdb.com.cn/notices": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "浦发银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "Call浦青年 锚定未来！ 浦发银行2027年度校园招聘启事 2026-09-03"
+   ]
+  },
+  "page:1/https://zhaopin.nbcb.com.cn": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "宁波银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://job.njcb.com.cn": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "南京银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://myjob.hzbank.com.cn/hzzp-apply/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "杭州银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "2027届秋季校园招聘"
+   ]
+  },
+  "beisen:https://jobtaikang.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "泰康保险集团（含泰康资产）"
+   ],
+   "error": "",
+   "count": 1022,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.22,
+   "checks": 31
+  },
+  "beisen:https://sunzhaopin.sinosig.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "阳光保险集团",
+    "阳光资产管理（香港）"
+   ],
+   "error": "",
+   "count": 306,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.22,
+   "checks": 31
+  },
+  "beisen:https://chinalife.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国人寿"
+   ],
+   "error": "",
+   "count": 158,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.24,
+   "checks": 31
+  },
+  "beisen:https://cntaiping.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国太平"
+   ],
+   "error": "",
+   "count": 113,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "beisen:https://cntp.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国太平"
+   ],
+   "error": "",
+   "count": 113,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://guosen.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "国信证券"
+   ],
+   "error": "",
+   "count": 86,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "beisen:https://dwzq.zhiye.com": {
+   "fails": 12,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "东吴证券"
+   ],
+   "error": "返回0个岗位",
+   "count": 0,
+   "last_ok": "2026-12-31T01:54:32",
+   "avg": 0.0,
+   "checks": 20
+  },
+  "beisen:https://glsc.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "国联民生证券"
+   ],
+   "error": "",
+   "count": 11,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob:gszq.hotjob.cn/SU6879a7b3e57172288b60df9d": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "国盛证券"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://cfsc.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "华鑫证券"
+   ],
+   "error": "",
+   "count": 22,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen_html:https://crsec.zhiye.com//Campus//Intern": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "国新证券"
+   ],
+   "error": "",
+   "count": 3,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://cmfchina.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "招商基金"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen_html:https://htffund.zhiye.com//Campus//Intern": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "汇添富基金"
+   ],
+   "error": "",
+   "count": 6,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen_html:https://zofund.zhiye.com//campus//intern": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中欧基金"
+   ],
+   "error": "",
+   "count": 32,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen_html:https://invescogreatwall.zhiye.com//Campus//Intern": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "景顺长城基金"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "page:1/https://www.citicprufunds.com.cn/pc/joinwe": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中信保诚基金"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://pinestoneasset.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "磐松资产"
+   ],
+   "error": "",
+   "count": 46,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://portal.careers.hsbc.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "汇丰环球客户服务"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://cjpension1.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "长江养老"
+   ],
+   "error": "",
+   "count": 5,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen_html:https://citicprulife.zhiye.com//xiaozhao?class=2//shixisheng?class=3": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中信保诚人寿"
+   ],
+   "error": "",
+   "count": 5,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:sensetime.jobs.feishu.cn/edu": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "商汤科技"
+   ],
+   "error": "",
+   "count": 149,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.18,
+   "checks": 31
+  },
+  "beisen:https://zongteng.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "纵腾集团"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "feishu:jtexpress.jobs.feishu.cn/478610": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "极兔速递 J&T"
+   ],
+   "error": "",
+   "count": 124,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "beisen:https://babycare.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "白贝壳 babycare"
+   ],
+   "error": "",
+   "count": 54,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "beisen:https://meione-talent.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "美腕"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://ke.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "贝壳找房"
+   ],
+   "error": "",
+   "count": 81,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "feishu:dcar.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "懂车帝"
+   ],
+   "error": "",
+   "count": 108,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:dcar.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "懂车帝"
+   ],
+   "error": "",
+   "count": 394,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:soulapp.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Soul"
+   ],
+   "error": "",
+   "count": 69,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://hr.keep.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "KEEP"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://wondersharecampus.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "万兴科技"
+   ],
+   "error": "",
+   "count": 64,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://eclicktech.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "易点天下"
+   ],
+   "error": "",
+   "count": 43,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://intsig.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "合合信息"
+   ],
+   "error": "",
+   "count": 22,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://jssoft.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "金山云"
+   ],
+   "error": "",
+   "count": 250,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "beisen:https://digitalchina.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "神州数码"
+   ],
+   "error": "",
+   "count": 117,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:vrfi1sk8a0.jobs.feishu.cn/379481": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "MiniMax"
+   ],
+   "error": "",
+   "count": 119,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://37wan.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "三七互娱"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "page:1/https://www.ctg.com.cn/sxjt/rlzy71/rlzydt/index.html": {
+   "fails": 32,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "长江三峡集团"
+   ],
+   "error": "ConnectionError  ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "hotjob:faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国一汽"
+   ],
+   "error": "",
+   "count": 593,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 3.27,
+   "checks": 31
+  },
+  "beisen:https://hitachienergy.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "日立能源 Hitachi Energy"
+   ],
+   "error": "",
+   "count": 111,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.05,
+   "checks": 31
+  },
+  "page:1/1/https://jobs.siemens.com.cn/siemens/position/index?recruitmentType=INTERNSHIPRECRUITMENT": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-01T03:20:33",
+   "companies": [
+    "西门子 Siemens"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-01T03:20:33",
+   "lines": []
+  },
+  "beisen:https://cnnc.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中核产业基金"
+   ],
+   "error": "",
+   "count": 1142,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.14,
+   "checks": 31
+  },
+  "beisen:https://leapmotor.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "零跑汽车"
+   ],
+   "error": "",
+   "count": 194,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "beisen:https://sokon.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "赛力斯"
+   ],
+   "error": "",
+   "count": 88,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:xcn5vbnquq58.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "阿维塔"
+   ],
+   "error": "",
+   "count": 5,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://baicgroup.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "北汽集团"
+   ],
+   "error": "",
+   "count": 489,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:momenta.jobs.feishu.cn/intern": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Momenta"
+   ],
+   "error": "",
+   "count": 94,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:momenta.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Momenta"
+   ],
+   "error": "",
+   "count": 35,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://xiaoyuan.zhaopin.com/job/CC145093010J40895285905?srccode=448002": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国联通"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://career.huawei.com/cn/campus-recruitment": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "华为"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "2027届实习生招聘面向哪些人群？"
+   ]
+  },
+  "beisen:https://cmhk.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "招商局集团",
+    "招商轮船"
+   ],
+   "error": "",
+   "count": 147,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 31
+  },
+  "page:1/https://careers.unilever.com/china": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "联合利华 Unilever"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://careers.loreal.com/en/internship-apprenticeship": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "欧莱雅 L'Oréal"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "VN - Internship Program 2027"
+   ]
+  },
+  "page:1/1/https://careers.microsoft.com/v2/global/en/programs/students.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "微软 Microsoft"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://dahua.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "大华股份"
+   ],
+   "error": "",
+   "count": 165,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "page:1/https://join.fanruan.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "帆软"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://job.chinatelecom.com.cn": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国电信（含天翼云）"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://campus.sf-express.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "顺丰"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://transsion.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "传音控股"
+   ],
+   "error": "",
+   "count": 222,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://campushr.hikvision.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "海康威视"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://grantthornton.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "致同会计师事务所"
+   ],
+   "error": "",
+   "count": 12,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "feishu:k11pnjpvz1.jobs.feishu.cn/index": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "元气森林"
+   ],
+   "error": "",
+   "count": 224,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:k11pnjpvz1.jobs.feishu.cn/352020": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "元气森林"
+   ],
+   "error": "",
+   "count": 23,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "feishu:k11pnjpvz1.jobs.feishu.cn/126537": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "元气森林"
+   ],
+   "error": "",
+   "count": 29,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://jobs.proya.com/campus/position/list": {
+   "fails": 12,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "珀莱雅"
+   ],
+   "error": "RuntimeError  页面没有可读内容（可能需要浏览器）",
+   "count": 1,
+   "last_ok": "2026-12-31T01:54:32",
+   "lines": []
+  },
+  "beisen:https://hm.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "H&M"
+   ],
+   "error": "",
+   "count": 38,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.24,
+   "checks": 31
+  },
+  "successfactors:https://corningjobs.corning.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "康宁 Corning"
+   ],
+   "error": "",
+   "count": 52,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "beisen:https://popmart.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "泡泡玛特"
+   ],
+   "error": "",
+   "count": 14,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 31
+  },
+  "page:1/1/https://job.10086.cn": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国移动"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "iguopin:10685294861878308/https://coscoshipping.iguopin.com/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中远海运"
+   ],
+   "error": "",
+   "count": 311,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.62,
+   "checks": 31
+  },
+  "page:1/https://careers.dhl.com/amer/en/students-graduates": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "DHL"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "hotjob_wt:https://yili.hotjob.cn/wt/yili": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "伊利集团"
+   ],
+   "error": "",
+   "count": 10,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://mengniu.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "蒙牛"
+   ],
+   "error": "",
+   "count": 4,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.06,
+   "checks": 31
+  },
+  "page:1/https://hr.wzbank.cn/department/detailInfomore.action?pageNumber=1&zpqd=504": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "温州银行"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://njzq.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "南京证券"
+   ],
+   "error": "",
+   "count": 2,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://bhzq.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "渤海证券"
+   ],
+   "error": "",
+   "count": 6,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "hotjob_wt:https://www.hotjob.cn/wt/lczq": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "联储证券"
+   ],
+   "error": "",
+   "count": 18,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://wlzq.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "万联证券"
+   ],
+   "error": "",
+   "count": 28,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://hffund.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "华富基金"
+   ],
+   "error": "",
+   "count": 11,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://zjtlcb1.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "泰隆银行"
+   ],
+   "error": "",
+   "count": 27,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://picc.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国人保"
+   ],
+   "error": "",
+   "count": 2005,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.07,
+   "checks": 31
+  },
+  "beisen_html:https://nci.zhiye.com//xyzp?class=2//sxszp?class=3": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "新华保险"
+   ],
+   "error": "",
+   "count": 148,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://djbx.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "大家保险"
+   ],
+   "error": "",
+   "count": 10,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://cfc108.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中信建投期货"
+   ],
+   "error": "",
+   "count": 14,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://calbjs.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中创新航"
+   ],
+   "error": "",
+   "count": 67,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://zhaopin.csg.cn": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "南方电网"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://we.zyt.com/5/jobs": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "卓驭科技"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "beisen:https://sunwodacampus.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "欣旺达"
+   ],
+   "error": "",
+   "count": 540,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://recruit.inovance.com/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "汇川技术"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "hotjob_wt:https://megmeet.hotjob.cn/wt/Megmeet": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "麦格米特"
+   ],
+   "error": "",
+   "count": 11,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://jxepdipowerchina.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国电建"
+   ],
+   "error": "",
+   "count": 100,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://bhidi.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中国电建"
+   ],
+   "error": "",
+   "count": 58,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.09,
+   "checks": 31
+  },
+  "page:1/https://www.magna.com/careers/students": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "麦格纳 Magna"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "feishu:yesv-desaysv.jobs.feishu.cn/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "德赛西威"
+   ],
+   "error": "",
+   "count": 79,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:yesv-desaysv.jobs.feishu.cn/884400": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "德赛西威"
+   ],
+   "error": "",
+   "count": 4,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:kwh0jtf778.jobs.feishu.cn/229043": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "禾赛科技"
+   ],
+   "error": "",
+   "count": 148,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://www.tfisec.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "天风国际证券"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://www.ubs.com/global/en/careers/early-careers.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "瑞银 UBS"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.bnpparibas.com.hk/en/careers/early-careers/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "法国巴黎银行 BNP Paribas"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.alixpartners.com/careers/students-and-recent-graduates/internships/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "AlixPartners 艾睿铂"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "Internship timelines: June 7, 2027 – August 13, 2027"
+   ]
+  },
+  "page:1/https://www.synpulse.com/en/career": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Synpulse"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://www.gaotengasset.com/job?id=33": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "高腾国际 GaoTeng"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.privetechnologies.com/careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Privé Technologies"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "successfactors:https://jobs.janushenderson.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "骏利亨德森 Janus Henderson"
+   ],
+   "error": "",
+   "count": 26,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:https://www.hkic.org.hk/en/careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "香港投资公司 HKIC"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "Please stay tuned - more job openings and details to come.",
+    "Closing Date : 01-01-2027",
+    "Apply Now",
+    "© 2027 Hong Kong Investment Corporation LTD. All rights reserved."
+   ]
+  },
+  "page:1/https://www.oxfordeconomics.com/early-careers-programmes/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "牛津经济研究院 Oxford Economics"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "Graduate Programme 2027",
+    "Applications for our 2027 Graduate Programme are now open."
+   ]
+  },
+  "lever:ekimetrics": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "Ekimetrics"
+   ],
+   "error": "",
+   "count": 31,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "lever:dnb": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "邓白氏 Dun & Bradstreet"
+   ],
+   "error": "",
+   "count": 78,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.1,
+   "checks": 31
+  },
+  "lever:lalamove": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "货拉拉 Lalamove"
+   ],
+   "error": "",
+   "count": 149,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "lever:certik": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "CertiK"
+   ],
+   "error": "",
+   "count": 27,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "lever:binance": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "币安 Binance"
+   ],
+   "error": "",
+   "count": 4,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "lever:hypebeast": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Hypebeast"
+   ],
+   "error": "",
+   "count": 17,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feishu:tigertech.jobs.feishu.cn/043962": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "老虎证券 Tiger Brokers"
+   ],
+   "error": "",
+   "count": 23,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "beisen:https://ctf.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "周大福人寿 CTF Life"
+   ],
+   "error": "",
+   "count": 2,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://career.bowtie.com.hk/pages/intern-recruitment": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "保泰人寿 Bowtie"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "Actuarial/ Insurance Product Intern (2027 H2)",
+    "Actuarial/ Insurance Product Intern (2027 H1)"
+   ]
+  },
+  "page:1/1/https://welab.bamboohr.com/careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "WeLab Bank"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:https://www.hangseng.com/en-hk/about/careers/internship-opportunities/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "恒生银行 Hang Seng"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "Internship Opportunities - Hang Seng Bank",
+    "Quick Links Manage Your Banking Profile Forms & Document Centre Account Opening \",\"usefulInfoTitle\":\"Quick Links\",\"hasEntrancePoint\":\"hasEntrancePoint\",\"entranceTitle\":\"Banking Overview\",\"entrancePoint\":\"/en-hk/personal/banking-services/\",\"offerContainerTitle\":\"Hot Offers\",\"hasOfferSection\":\"true\",\"limitedTimeContent\":\"Limited time\",\"disclaimerContent\":\"T&Cs apply.\"}\">",
+    "Quick Links Investment Academy Family Wealth Planning Explore all products \",\"usefulInfoTitle\":\"Quick Links\",\"hasEntrancePoint\":\"hasEntrancePoint\",\"entranceTitle\":\"Investments Overview\",\"entrancePoint\":\"/en-hk/personal/investment/\",\"offerContainerTitle\":\"Hot Offers\",\"hasOfferSection\":\"true\",\"limitedTimeContent\":\"Limited time\",\"disclaimerContent\":\"T&Cs apply.\"}\">",
+    "Quick Links Online Document Submission Customer Service Hotline Forms & Documents Centre \",\"usefulInfoTitle\":\"Quick Links\",\"hasEntrancePoint\":\"hasEntrancePoint\",\"entranceTitle\":\"Cards Overview\",\"entrancePoint\":\"/content/wpb/hase/en_hk/personal/cards/\",\"offerContainerTitle\":\"Hot Offers\",\"hasOfferSection\":\"true\",\"limitedTimeContent\":\"Limited time\",\"disclaimerContent\":\"T&Cs apply.\"}\">",
+    "Quick Links Key Facts Statement FAQ​s Online Document Submission \",\"usefulInfoTitle\":\"Quick Links\",\"hasEntrancePoint\":\"hasEntrancePoint\",\"entranceTitle\":\"Loan Overview\",\"entrancePoint\":\"/en-hk/personal/loans/\",\"offerContainerTitle\":\"Hot Offers\",\"hasOfferSection\":\"true\",\"limitedTimeContent\":\"Limited time\",\"disclaimerContent\":\"T&Cs apply.\"}\">",
+    "Quick Links Mortgage Appointment Form​ Online Document submission Forms and Document Centre​ \",\"usefulInfoTitle\":\"Quick Links\",\"hasEntrancePoint\":\"hasEntrancePoint\",\"entranceTitle\":\"Mortgages Overview\",\"entrancePoint\":\"/en-hk/personal/mortgages/\",\"offerContainerTitle\":\"Hot Offers\",\"hasOfferSection\":\"true\",\"limitedTimeContent\":\"Limited time\",\"disclaimerContent\":\"T&Cs apply.\"}\">",
+    "Quick Links Forms & Documents Center Document Submission Claims Procedures \",\"usefulInfoTitle\":\"Quick Links\",\"hasEntrancePoint\":\"hasEntrancePoint\",\"entranceTitle\":\"Insurance & MPF Overview\",\"entrancePoint\":\"/en-hk/personal/insurance-mpf/\",\"offerContainerTitle\":\"Hot Offers\",\"hasOfferSection\":\"true\",\"limitedTimeContent\":\"Limited time\",\"disclaimerContent\":\"T&Cs apply.\"}\">",
+    "Quick Links Mobile Account Opening Personal e-Banking Security \",\"usefulInfoTitle\":\"Quick Links\",\"hasEntrancePoint\":\"hasEntrancePoint\",\"entranceTitle\":\"Digital Banking Overview\",\"entrancePoint\":\"/en-hk/personal/digital/\",\"offerContainerTitle\":\"Hot Offers\",\"hasOfferSection\":\"true\",\"limitedTimeContent\":\"Limited time\",\"disclaimerContent\":\"T&Cs apply.\"}\">",
+    "Mobile account opening",
+    "Internship opportunities",
+    "Explore your future career via internship",
+    "Internship Opportunities",
+    "Management Trainee Programme",
+    "Other graduate opportunities",
+    "Job openings",
+    "Through our internship programmes, you can explore your career interest and obtain insight in your preferred banking profession prior to graduation. We welcome university students from all disciplines to our internship programmes.",
+    "Student Internship Programme",
+    "Summer Seed Programme",
+    "We are Hong Kong’s leading domestic bank. This strong local identity gives our people a powerful sense of pride, purpose and belonging. Join us and you too can become a valuable member of our team. We welcome all full-time university students from different disciplines to join our Student Internship Programme.",
+    "6-month full-time internship",
+    "Internship Period",
+    "January 2027 – June 2027 (subject to availability, early onboarding can be considered.)",
+    "Apply now",
+    "Programme overview",
+    "Potential career path – consider for early selection of graduate opportunities if your performance is satisfactory",
+    "Good knowledge of application software (MS Word, Excel, PowerPoint) & Chinese Word Processing",
+    "Summer Seed Programme offers valuable opportunities for students to get exposure in Hang Seng’s key businesses.",
+    "Joining our Summer Seed Programme, you would be assigned challenging projects and work with a team of banking professionals across departments. Programme incumbents with outstanding performance will be granted the privilege to be pre-selected for our Management Trainee Programme.",
+    "Early selection of Hang Seng Management Trainee Programme for outstanding performers",
+    "Talented students from all disciplines in their penultimate year of undergraduate study from an accredited university, with outstanding academic performance",
+    "Sign up and join our Student and Graduate talent community to get updates of our job openings",
+    "Application hints and tips"
+   ]
+  },
+  "beisen:https://jiaoyinguoji.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "交银国际 BOCOM Intl"
+   ],
+   "error": "",
+   "count": 5,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://careers.allianz.com/global/en/allianz-commercial-early-careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "安联投资 Allianz GI"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://careers.moodys.com/en/category/early-career-opportunities-and-programs-jobs/49841/9442032/1": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "穆迪 Moody's"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "google:": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "Google"
+   ],
+   "error": "",
+   "count": 30,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 86
+  },
+  "page:1/https://www.sas.com/en_us/careers/students-and-graduates/internships-and-fellowships.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "SAS"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": []
+  },
+  "smartrecruiters:CarousellGroup": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Carousell"
+   ],
+   "error": "",
+   "count": 77,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "smartrecruiters:Wavestone1": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Wavestone"
+   ],
+   "error": "",
+   "count": 285,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "smartrecruiters:QIMA": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "QIMA 启迈"
+   ],
+   "error": "",
+   "count": 693,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://www.everestglobal.com/us-en/career-opportunities/early-talent/internship": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Everest Group"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.emerton.co/careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Emerton"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "successfactors:https://jobs.jebsen.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "捷成集团 Jebsen"
+   ],
+   "error": "",
+   "count": 9,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 29
+  },
+  "page:1/1/https://www.jardines.com/en/careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "怡和集团 Jardine"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://careers.deutsche-boerse.com/trainee": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "德意志交易所 Deutsche Börse"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/computersharecareers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Computershare"
+   ],
+   "error": "",
+   "count": 44,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Computershare"
+   ],
+   "error": "",
+   "count": 44,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://www.marex.com/careers/student-graduate-careers/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Marex"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "2027 UK Graduate Program are now closed",
+    "Last year, we welcomed an exceptional group of graduates into multiple business areas in our London office. Their energy, curiosity and fresh perspectives are already making a meaningful impact. Applications for the 2027 UK Graduate Program are now closed – thank you to everyone who applied and expressed an interest in joining Marex."
+   ]
+  },
+  "page:1/1/https://www.fubonlife.com.hk/life_hk/html/en/career-opportunity.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "富邦人寿（香港）"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "oracle:fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "SCOR 再保险"
+   ],
+   "error": "",
+   "count": 54,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/jobsearch": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "SCOR 再保险"
+   ],
+   "error": "",
+   "count": 54,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/CX": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "SCOR 再保险"
+   ],
+   "error": "",
+   "count": 54,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://careers.milliman.com/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Milliman 明德"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/1/https://job.shinewing.com/job/campus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "信永中和（香港）"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.bdo.com.hk/en-gb/careers/students-graduates": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "BDO 香港立信德豪"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "successfactors:https://jobs.pradagroup.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Prada"
+   ],
+   "error": "",
+   "count": 9,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 29
+  },
+  "page:1/https://careers.bat.com/en/early-careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "英美烟草 BAT"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "oracle:fa-eqgp-saasfaprod1.fa.ocs.oraclecloud.com/CX_1001": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "鹰君集团 Great Eagle"
+   ],
+   "error": "",
+   "count": 31,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://www.hanglung.com/zh-cn/careers/internship-program": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "恒隆地产 Hang Lung"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "successfactors:https://job.pccw.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "香港电讯 / 电讯盈科 HKT"
+   ],
+   "error": "",
+   "count": 26,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "successfactors:https://careers.lanecrawford.com.hk": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "连卡佛 Lane Crawford"
+   ],
+   "error": "",
+   "count": 5,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://www.kln.com/en/careers/young-executives-academy/hong-kong": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "嘉里物流 Kerry Logistics"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "Recent University Graduates (2027/2026) in any disciplines"
+   ]
+  },
+  "oracle:fa-eoic-saasfaprod1.fa.ocs.oraclecloud.com/jobsearch": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "爱马仕 Hermès"
+   ],
+   "error": "",
+   "count": 55,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:fa-eoic-saasfaprod1.fa.ocs.oraclecloud.com/CX_12001": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "爱马仕 Hermès"
+   ],
+   "error": "",
+   "count": 55,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:fa-eoic-saasfaprod1.fa.ocs.oraclecloud.com/CX": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "爱马仕 Hermès"
+   ],
+   "error": "",
+   "count": 55,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:eljs.fa.us2.oraclecloud.com/jobsearch": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "LVMH"
+   ],
+   "error": "",
+   "count": 90,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:eljs.fa.us2.oraclecloud.com/CX": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "LVMH"
+   ],
+   "error": "",
+   "count": 90,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/https://www.elcompanies.com/en/careers/students/internships": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "雅诗兰黛 Estée Lauder"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "Applications for the 2026 CEO Global Presidential Internship Program are now open and will close November 15, 2025. Applications for the 2027 Graduate/MBA Lauder Summer Internship are now open.",
+    "Applications for the 2027 Lauder Internship Program are now closed. Applications for the 2027 Lauder Undergraduate Internship Program are now closed.",
+    "--> Applications for the 2027 Lauder Internship Program will open in September 2026 and close October 2026.",
+    "Applications for the 2027 Lauder Summer Masters/MBA Internship Program are now open."
+   ]
+  },
+  "successfactors:https://careers.underarmour.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "安德玛 Under Armour"
+   ],
+   "error": "",
+   "count": 21,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://www.squarepoint-capital.com/early-careers": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Squarepoint"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.bamfunds.com/careers/internships": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "Balyasny"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "oracle:iabhtj.fa.ocs.oraclecloud.com/CLP-Recruitment-System": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中电 CLP"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:https://www.clp.com.hk/en/careers/internship-trainee-programmes/internship": {
+   "fails": 32,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中电 CLP"
+   ],
+   "error": "HTTPError 403 403 Client Error: Forbidden for url: https://www.clp.com.hk/en/careers/internship-trainee-programmes/internship"
+  },
+  "page:https://www.hongkongairport.com/en/careers/programmes/internship.page": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "香港机场管理局"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": [
+    "Internship Programme, Programmes - Hong Kong International Airport Skip to Primary navigation",
+    "Close Important Notice",
+    "Open Menu",
+    "Open Search bar",
+    "Close search bar",
+    "Close Bookmark",
+    "Close Menu",
+    "Programmes",
+    "Summer Internship Programme",
+    "Management Trainee Programme",
+    "Graduate Engineer Programme",
+    "IT Trainee Programme",
+    "Interns with high caliber and outstanding performance will be prioritised and may gain a fast-track opportunity in the AAHK Management Trainee Programme and Graduate Engineer Programme selection process.",
+    "Programme Structure",
+    "Application",
+    "Application Procedure",
+    "Stephanie Yung (Management Trainee / Intern 2020)",
+    "“The level of exposures offered by AAHK summer internship programme was incredible”",
+    "The internship programme here at AAHK embarked a remarkable start for my journey in airport management.",
+    "For aviation enthusiasts, I could proudly say that this programme is a perfect starter guide to your journey in the industry.",
+    "Ivan Li (Graduate Engineer / Intern 2020)",
+    "\"The summer internship programme gave me a promising head start in my career\"",
+    "I had the pleasure of joining Airport Authority Hong Kong (AAHK) as a summer intern and embarking on a remarkable and valuable journey.",
+    "Interning at HKIA was a unique learning experience. The airport possesses many special systems and installations that cannot be found elsewhere in Hong Kong. During my internship, I was lucky enough to work on the Automated People Mover system. It definitely broadened my horizons!",
+    "In short, the programme gave me a promising head start in my career. If you are an engineering undergraduate who wants to make the most of your summer, grasp the opportunity to intern at AAHK!",
+    "Addes MAK (Management Trainee / Intern 2021)",
+    "\"The internship programme has reinforced my commitment and passion towards aviation.\"",
+    "The internship programme consists of many customised learning activities and site visits that introduced me to the \"Airport City\" vision and HKIA's strategic position in the promising GBA market.",
+    "During job attachment, I took up a key role in several important projects on digital business and the MyHKG mobile app, and conducted a comprehensive analysis on the business travel market. Through these projects, I gained deeper understanding on smart airport development and the application of technologies in business value creation.",
+    "After completing the internship programme, my commitment and passion towards aviation was reinforced.",
+    "The Summer Internship Programme is open for applications from late March to April each year."
+   ]
+  },
+  "oracle:hktdc-iabptj.fa.ocs.oraclecloud.com/CX_1": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "香港贸发局 HKTDC"
+   ],
+   "error": "",
+   "count": 32,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "page:1/1/https://www.cyberport.hk/en/entrepreneurship/hyab_youth_start_up_internship_programme_2026/": {
+   "fails": 32,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "数码港 Cyberport"
+   ],
+   "error": "RuntimeError  页面没有可读内容（可能需要浏览器）"
+  },
+  "beisen:https://foundersc.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "方正证券"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "beisen_html:https://bocichina.zhiye.com//Campus//Intern": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中银证券"
+   ],
+   "error": "",
+   "count": 0,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "page:1/1/https://www.hkelectric.com/en/our-people/job-opportunities/graduate-trainee": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "香港电灯 HK Electric"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.towngas.com/careers/job-opportunities/towngas-summer-internship-programme-hong-kong/": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "中华煤气 Towngas"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "page:1/https://www.gac.com.cn/cn/talent": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "广汽集团"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T14:40:12",
+   "lines": []
+  },
+  "oracle:fa-erar-saasfaprod1.fa.ocs.oraclecloud.com/watsonsmy": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "屈臣氏集团 A.S. Watson"
+   ],
+   "error": "",
+   "count": 100,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "oracle:fa-erar-saasfaprod1.fa.ocs.oraclecloud.com/aswatson-hk": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [
+    "屈臣氏集团 A.S. Watson"
+   ],
+   "error": "",
+   "count": 100,
+   "last_ok": "2027-01-02T14:40:12",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "feed_jlqz": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T11:16:37",
+   "companies": [],
+   "error": "",
+   "count": 1716,
+   "last_ok": "2027-01-02T11:16:37"
+  },
+  "feed_workopia": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T11:16:37",
+   "companies": [],
+   "error": "",
+   "count": 121,
+   "last_ok": "2027-01-02T11:16:37"
+  },
+  "feed_hkcw": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-01T17:37:48",
+   "companies": [],
+   "error": "",
+   "count": 487,
+   "last_ok": "2027-01-01T17:37:48"
+  },
+  "feed_econ": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T11:49:21",
+   "companies": [],
+   "error": "",
+   "count": 17,
+   "last_ok": "2027-01-02T11:49:21"
+  },
+  "news_ruc": {
+   "fails": 0,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [],
+   "error": "",
+   "count": 20,
+   "last_ok": "2027-01-02T14:40:12"
+  },
+  "news_sufe": {
+   "fails": 13,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [],
+   "error": "ConnectionError  HTTPSConnectionPool(host='career.sufe.edu.cn', port=443): Max retries exceeded with url: /career//zpxx/search/sxzpxx (Ca",
+   "count": 10,
+   "last_ok": "2026-12-31T09:16:56"
+  },
+  "news_dufe": {
+   "fails": 0,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [],
+   "error": "",
+   "count": 70,
+   "last_ok": "2027-01-02T14:40:12"
+  },
+  "news_zuel": {
+   "fails": 11,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [],
+   "error": "SSLError  HTTPSConnectionPool(host='jyzx.zuel.edu.cn', port=443): Max retries exceeded with url: /api/publicly/recruit/list?page=1",
+   "count": 100,
+   "last_ok": "2026-12-31T22:50:01"
+  },
+  "news_zju": {
+   "fails": 0,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [],
+   "error": "",
+   "count": 14,
+   "last_ok": "2027-01-02T14:40:12"
+  },
+  "news_cuhksz": {
+   "fails": 0,
+   "ready": false,
+   "last_try": "2027-01-02T14:40:12",
+   "companies": [],
+   "error": "",
+   "count": 40,
+   "last_ok": "2027-01-02T14:40:12"
+  },
+  "workday:ShellCareers/shell.wd3.myworkdayjobs.com/shell": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "relay": "2027-01-02T16:29:47",
+   "companies": [
+    "壳牌 Shell"
+   ],
+   "error": "",
+   "count": 3,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 44
+  },
+  "workday:WME/wmeimg.wd1.myworkdayjobs.com/wmeimg": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:14:29",
+   "relay": "2027-01-02T15:55:17",
+   "companies": [
+    "WME"
+   ],
+   "error": "",
+   "count": 6,
+   "last_ok": "2027-01-02T16:14:29",
+   "avg": 0.0,
+   "checks": 7
+  },
+  "workday:CMP/lilly.wd115.myworkdayjobs.com/lilly": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:14:29",
+   "relay": "2027-01-02T15:55:17",
+   "companies": [
+    "礼来 Lilly"
+   ],
+   "error": "",
+   "count": 20,
+   "last_ok": "2027-01-02T16:14:29",
+   "avg": 0.0,
+   "checks": 8
+  },
+  "workday:LLY/lilly.wd115.myworkdayjobs.com/lilly": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:14:29",
+   "relay": "2027-01-02T15:55:17",
+   "companies": [
+    "礼来 Lilly"
+   ],
+   "error": "",
+   "count": 40,
+   "last_ok": "2027-01-02T16:14:29",
+   "avg": 0.0,
+   "checks": 8
+  },
+  "workday:roche-ext/roche.wd3.myworkdayjobs.com/roche": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:14:29",
+   "relay": "2027-01-02T15:55:17",
+   "companies": [
+    "罗氏 Roche"
+   ],
+   "error": "",
+   "count": 40,
+   "last_ok": "2027-01-02T16:14:29",
+   "avg": 0.0,
+   "checks": 7
+  },
+  "workday:MKSCareersAsia/mksinst.wd1.myworkdayjobs.com/mksinst": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:14:29",
+   "relay": "2027-01-02T15:55:17",
+   "companies": [
+    "MKS 万机仪器"
+   ],
+   "error": "",
+   "count": 24,
+   "last_ok": "2027-01-02T16:14:29",
+   "avg": 0.0,
+   "checks": 8
+  },
+  "tupu:https://careersite.tupu360.com/accentureats": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:45:41",
+   "companies": [
+    "埃森哲 Accenture"
+   ],
+   "error": "",
+   "count": 15,
+   "last_ok": "2027-01-02T15:45:41",
+   "avg": 0.0,
+   "checks": 8
+  },
+  "tupu:https://jobs.siemens.com.cn/siemens": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:45:41",
+   "companies": [
+    "西门子 Siemens"
+   ],
+   "error": "",
+   "count": 21,
+   "last_ok": "2027-01-02T15:45:41",
+   "avg": 0.0,
+   "checks": 8
+  },
+  "eploy:https://careers.occstrategy.com": {
+   "fails": 13,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "OC&C 欧晰析咨询"
+   ],
+   "error": "HTTPError 530 530 Server Error: <none> for url: https://careers.occstrategy.com/vacancies/vacancy-search-results.aspx",
+   "count": 11,
+   "last_ok": "2027-01-02T04:58:44",
+   "avg": 0.0,
+   "checks": 32
+  },
+  "page:1/https://www.zs.com/careers/find-your-path/internships": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "ZS 致盛咨询"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": []
+  },
+  "page:1/https://www.shell.com.cn/careers/students-and-graduates/assessed-internships.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "壳牌 Shell"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "lines": [
+    "实习生计划 | 壳牌在中国 跳至主目录",
+    "实习生计划",
+    "发现壳牌毕业生计划的诸多优势。 了解关于申请的更多信息和正在等待您的机会。",
+    "*以下为职位\"快速申请通道\", 建议使用Hotmail, iCloud 等国际邮箱服务器进行申请。",
+    "壳牌暑期实习生计划正在火热招聘中，立即申请吧！",
+    "这个为期两个月的全职实习计划将带你初步了解壳牌业务。你将不断磨砺能力，开阔眼界，收获意义非凡的职场初体验。顺利完成实习测评后，便可获得转正机会， 加入壳牌毕业生英才计划",
+    "我们会在“壳牌中国招聘“官方微信公众号上持续更新宣讲会和具体岗位的详细信息，请密切关注。",
+    "使用搜索栏查找你所在国家的毕业生计划。 完成在线申请——提示，提供您在领英的档案链接可以为您节省时间。 在申请之前，请确保您在该计划所在国工作是合法的。 申请所需时间不超过5-10分钟。",
+    "这是最后一轮评估阶段。 包含一个与来自壳牌的两名教授进行现场在线会话。 在此会话期间，请您对一个案例研究进行讨论，给出自己的想法，在会话开始前48小时您有机会审视该案例。 您需要阅读案例并进行准备，但是不用担心，临近会话开始前，我们会提供更多信息。 在评估当天，你会被分到一个与您的案例研究相关的话题，然后给您20分钟（非英语母语者为30分钟）准备，最后进行5分钟的演示。 演示之后，评估者会进行提问和其他安排，不超过40分钟。 当您通过本轮评估后，我们会给您提供评估实习生的机会。",
+    "壳牌实习生",
+    "在成功完成评估后，您会获得加入实习生计划的机会。",
+    "在评估实习生期间，您与您的导师和主管会有一次正式的中期回顾。 实习期最后会有一次期末回顾，这也是为了第二阶段部分评估的目的。 您需要参加一次能否胜任职位的面试。 届时会请您制备一个有关您项目的演示文稿。",
+    "如果在评估实习阶段获得成功，您将有机会获得全职工作任职邀请。",
+    "管理你的申请"
+   ]
+  },
+  "greenhouse:optiverus": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:45:41",
+   "companies": [
+    "Optiver 澳帝桦"
+   ],
+   "error": "",
+   "count": 125,
+   "last_ok": "2027-01-02T15:45:41",
+   "avg": 0.0,
+   "checks": 8
+  },
+  "page:1/https://careers.dlapiper.com/early-careers/asia-pacific/hk/summer-internship.html": {
+   "fails": 9,
+   "ready": false,
+   "last_try": "2027-01-02T15:45:41",
+   "companies": [
+    "DLA Piper 欧华律师事务所"
+   ],
+   "error": "HTTPError 503 503 Server Error: Service Unavailable for url: https://careers.dlapiper.com/early-careers/asia-pacific/hk/summer-interns"
+  },
+  "page:1/https://www.lwcareers.com/en/beginning-your-legal-career/china": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:45:41",
+   "companies": [
+    "瑞生律师事务所 Latham & Watkins"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T15:45:41",
+   "lines": []
+  },
+  "beisen:https://michelin.zhiye.com": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:45:41",
+   "companies": [
+    "米其林 Michelin"
+   ],
+   "error": "",
+   "count": 6,
+   "last_ok": "2027-01-02T15:45:41",
+   "avg": 0.0,
+   "checks": 8
+  },
+  "page:1/1/https://www.waters.com/nextgen/us/en/about-waters/careers/student-opportunities.html": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T15:45:41",
+   "companies": [
+    "沃特世 Waters"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T15:45:41",
+   "lines": []
+  },
+  "sf_jobs:https://jobs.aiib.org/{'9829601': 'summer', '9829501': 'campus'}/en_US": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "亚投行 AIIB"
+   ],
+   "error": "",
+   "relay": "2027-01-02T16:29:47",
+   "count": 5,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 44
+  },
+  "csod:worldbankgroup/1": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "世界银行集团（含 IFC）"
+   ],
+   "error": "",
+   "count": 80,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "impactpool:jobs-at-adb-asian-development-bank": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "亚开行 ADB"
+   ],
+   "error": "",
+   "count": 7,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 31
+  },
+  "sf_legacy:newdevelop/career15.sapsf.cn": {
+   "fails": 0,
+   "ready": true,
+   "last_try": "2027-01-02T16:46:05",
+   "companies": [
+    "新开发银行 NDB"
+   ],
+   "error": "",
+   "count": 1,
+   "last_ok": "2027-01-02T16:46:05",
+   "avg": 0.0,
+   "checks": 31
+  }
+ },
+ "last_digest": "2027-01-02",
+ "pages": [],
+ "notices": [],
+ "news": {
+  "news_ruc:https://mp.weixin.qq.com/s/0fGEWinpLg-lvt8tKOvLsQ": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/mIxWdvgJb5YzcrKjBCJm4g": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/DkTST44DdDK2jNu0AkjSMw": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/n-apR8EWW4Sjn4ebhavKyA": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/6oz5EMqKdvbvtfEfFPVQmA": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/bMIJ05QBa8N0mN6ZvGq-jQ": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/ASQ4HSy0sT9csG2OK2Po1w?poc_token=HFhokGqjKHO2Iaen4yVsONuOUtySpTDWwYFoTSeA": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/pNgHdFYLpKBXI2xokhalLQ": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/usEjyh-cpuIIAg4dUjXUOg": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/UzjFpcGw_HvsgyGa7WvrkQ": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/qOWlUyBoG0twATngiWUYjQ": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/Q9jdXYNQvUu7NozbxyhzEg": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/bVECX_9KzJJDjC_5ylLGIA": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/7pfpCWfC2jWuaHsEOlkuaQ": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/ueampjWZmLnUumzIhnxDvg": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/g89wJg8Dgl7Soqu1xkJ5oA": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/4PJfFCR3ABj1cnX2pCZLBA": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/9b7a9Jrk0armsU2RBvnhCw": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/_3oDJCNbsaQPwaXVAWe8vA": "2026-12-26",
+  "news_ruc:https://mp.weixin.qq.com/s/8gJodNIsid6hjzVfUbuefA": "2026-12-26",
+  "news_sufe:275928654574391296": "2026-12-26",
+  "news_sufe:275630272609914880": "2026-12-26",
+  "news_sufe:275628275827609600": "2026-12-26",
+  "news_sufe:273111303739019264": "2026-12-26",
+  "news_sufe:273398419765202944": "2026-12-26",
+  "news_sufe:271315875662008320": "2026-12-26",
+  "news_sufe:270981976213819392": "2026-12-26",
+  "news_sufe:270958459644678144": "2026-12-26",
+  "news_sufe:270133892135129088": "2026-12-26",
+  "news_sufe:269106460552728576": "2026-12-26",
+  "news_dufe:8e1fa5874a0d495daf7e7b1a75498b34": "2026-12-26",
+  "news_dufe:eadcbef6798e4776bc4da6f64de58e47": "2026-12-26",
+  "news_dufe:8c93d7bc61044c2b9f47c56a831c46f9": "2026-12-26",
+  "news_dufe:f8e397bb81dd4f6cb96832b017553e7c": "2026-12-26",
+  "news_dufe:51f0edfd8f834980a29f0cfaaa93f31b": "2026-12-26",
+  "news_dufe:d9952fc812064da3ad7b6410ef170233": "2026-12-26",
+  "news_dufe:05fbd043f1ea48dbaa73506fbd72ce2d": "2026-12-26",
+  "news_dufe:a03e5f4f372842bd9adfdbe157d4f68e": "2026-12-26",
+  "news_dufe:12cae55142764b8aa2204eb133a3fded": "2026-12-26",
+  "news_dufe:4d19743beb9142998f27dbe6b832dd6b": "2026-12-26",
+  "news_dufe:5f171c785d0d4fe686b2218c5cf43f9f": "2026-12-26",
+  "news_dufe:fd5f704862054e98914c6a4f14b42e4a": "2026-12-26",
+  "news_dufe:9361904528fd4d95ae023a621922cee9": "2026-12-26",
+  "news_dufe:10448b2e2da34d0d893b75beac513201": "2026-12-26",
+  "news_dufe:acf83ee1e8a444139be479885e2c86e9": "2026-12-26",
+  "news_dufe:2cd6fdebbdfd4f27bc319ec2a422d291": "2026-12-26",
+  "news_dufe:6396def2bf4047ff9948ad1314727e57": "2026-12-26",
+  "news_dufe:d9c0909589f6428ea475508d2faf8d0a": "2026-12-26",
+  "news_dufe:1b8bae5f679a4164bd5638032b5531c6": "2026-12-26",
+  "news_dufe:5f2736e1d6a546b99118e05464897260": "2026-12-26",
+  "news_dufe:81ff4cac252246bd8aa1912d8b633db8": "2026-12-26",
+  "news_dufe:260b59e427ba40108f72b8ab96fc1552": "2026-12-26",
+  "news_dufe:1280961c57074ffb8088faa74d2ee33d": "2026-12-26",
+  "news_dufe:7dfd99f90b51421985f599e3a8152950": "2026-12-26",
+  "news_dufe:652ccb774d3548099a1b1a026865de79": "2026-12-26",
+  "news_dufe:c66cb667b992460bad2e9a9c18fd30e5": "2026-12-26",
+  "news_dufe:774b330660d94e5587cdb106945747d5": "2026-12-26",
+  "news_dufe:f71e1389540a414fb5eb6807551d508f": "2026-12-26",
+  "news_dufe:3429cadf23bb4e9a885eeec11d3b319a": "2026-12-26",
+  "news_dufe:ce54162dcb3a45189b7e253c745ccd97": "2026-12-26",
+  "news_dufe:42217a2a497749ea8a37153d59fa30d8": "2026-12-26",
+  "news_dufe:e093e0ea98f34924aceed433f8c99ffb": "2026-12-26",
+  "news_dufe:4a25f9c9a95443f18e5614d3ee2a470c": "2026-12-26",
+  "news_dufe:2917178e0fad43feb5aa2c00e32b04e2": "2026-12-26",
+  "news_dufe:00bec93c5559426f9a48289840e2bb7a": "2026-12-26",
+  "news_dufe:47ddeb2c6c4b433ca110339a32a0c288": "2026-12-26",
+  "news_dufe:b3427765db264c7d9ef592c7129cd830": "2026-12-26",
+  "news_dufe:00df9b0b57af4ca88a45fe9398954844": "2026-12-26",
+  "news_dufe:ead544e60476463abcbab73ca9489c97": "2026-12-26",
+  "news_dufe:dd23336edab74d53871852441eb718f2": "2026-12-26",
+  "news_dufe:43c355a28fb4476e98c14866dcb435a7": "2026-12-26",
+  "news_dufe:35a971f68a0043b58c6b97abbd06cb5d": "2026-12-26",
+  "news_dufe:6de6cdc1133f486090e60d7bccac24ed": "2026-12-26",
+  "news_dufe:28ab61633694469e935000efb376136a": "2026-12-26",
+  "news_dufe:6e67d94ac9f54194ae2968d5d2ffe197": "2026-12-26",
+  "news_dufe:e57dc00627d04d2b80dad718a1ae77ef": "2026-12-26",
+  "news_dufe:ac4f736347fd42aaa298c92c50d277f5": "2026-12-26",
+  "news_dufe:01003b2669fb4713921a5f8a6a778f87": "2026-12-26",
+  "news_dufe:aa0e5a5cc6f2407c80ae98eda6029237": "2026-12-26",
+  "news_dufe:79e6570074814811bde02dd23ba0141f": "2026-12-26",
+  "news_dufe:c46324d8f3bc4c9bba91cba9a255d243": "2026-12-26",
+  "news_dufe:2094099e0c70452a85b3a640b77fdef5": "2026-12-26",
+  "news_dufe:5754dde1f146418187d541bed05eeb63": "2026-12-26",
+  "news_dufe:2aa11858ee7e4da7b1d4f70e21b47685": "2026-12-26",
+  "news_dufe:eded3211c5564ca8a7fe66952cdae71b": "2026-12-26",
+  "news_dufe:ce14f75639ea4149906668e5727bd0d2": "2026-12-26",
+  "news_dufe:64a1556da164402783b365f6c349179d": "2026-12-26",
+  "news_dufe:dabf7428018b4d4187f51d7cb403cc6b": "2026-12-26",
+  "news_dufe:f909bb5f4a2d468a854b6be8f4e374d4": "2026-12-26",
+  "news_dufe:fa9b6bb79b824d9b9444a41fd1a4eae1": "2026-12-26",
+  "news_dufe:ad32c77663674723bf7b8bf52b485597": "2026-12-26",
+  "news_dufe:e8b9e248b6b34152afc3ec72ee76d5b9": "2026-12-26",
+  "news_dufe:e684d47c84034e2fa23f6693c621a153": "2026-12-26",
+  "news_dufe:7e7ef960daa04917b55e0bdb0cdd4071": "2026-12-26",
+  "news_dufe:3a40ab894d2446adb118d188c76841f4": "2026-12-26",
+  "news_dufe:d6d4c7f39a77485081a02be6953fa8ab": "2026-12-26",
+  "news_dufe:eb9f1d7eb4a34dbaa891e8d24f628950": "2026-12-26",
+  "news_dufe:18bd901d52de4eb7a86c1472c84393d0": "2026-12-26",
+  "news_dufe:e7b458bfc5ba4df2a4e91d64da472de7": "2026-12-26",
+  "news_dufe:91e03df6c68941389109d7cb4793237b": "2026-12-26",
+  "news_dufe:2cb89aeaf7d14511a60614d782f3aea0": "2026-12-26",
+  "news_zuel:44674": "2026-12-26",
+  "news_zuel:43750": "2026-12-26",
+  "news_zuel:43659": "2026-12-26",
+  "news_zuel:43623": "2026-12-26",
+  "news_zuel:43566": "2026-12-26",
+  "news_zuel:43554": "2026-12-26",
+  "news_zuel:43365": "2026-12-26",
+  "news_zuel:43219": "2026-12-26",
+  "news_zuel:41759": "2026-12-26",
+  "news_zuel:41758": "2026-12-26",
+  "news_zuel:41747": "2026-12-26",
+  "news_zuel:41405": "2026-12-26",
+  "news_zuel:41389": "2026-12-26",
+  "news_zuel:41188": "2026-12-26",
+  "news_zuel:40937": "2026-12-26",
+  "news_zuel:40865": "2026-12-26",
+  "news_zuel:40737": "2026-12-26",
+  "news_zuel:40551": "2026-12-26",
+  "news_zuel:40402": "2026-12-26",
+  "news_zuel:40124": "2026-12-26",
+  "news_zuel:39683": "2026-12-26",
+  "news_zuel:39673": "2026-12-26",
+  "news_zuel:39672": "2026-12-26",
+  "news_zuel:39649": "2026-12-26",
+  "news_zuel:39632": "2026-12-26",
+  "news_zuel:39628": "2026-12-26",
+  "news_zuel:39594": "2026-12-26",
+  "news_zuel:39553": "2026-12-26",
+  "news_zuel:38719": "2026-12-26",
+  "news_zuel:38696": "2026-12-26",
+  "news_zuel:38681": "2026-12-26",
+  "news_zuel:38320": "2026-12-26",
+  "news_zuel:37319": "2026-12-26",
+  "news_zuel:37277": "2026-12-26",
+  "news_zuel:36870": "2026-12-26",
+  "news_zuel:36587": "2026-12-26",
+  "news_zuel:35953": "2026-12-26",
+  "news_zuel:33926": "2026-12-26",
+  "news_zuel:33915": "2026-12-26",
+  "news_zuel:33912": "2026-12-26",
+  "news_zuel:33788": "2026-12-26",
+  "news_zuel:33776": "2026-12-26",
+  "news_zuel:33729": "2026-12-26",
+  "news_zuel:33429": "2026-12-26",
+  "news_zuel:33279": "2026-12-26",
+  "news_zuel:33169": "2026-12-26",
+  "news_zuel:32950": "2026-12-26",
+  "news_zuel:32251": "2026-12-26",
+  "news_zuel:30797": "2026-12-26",
+  "news_zuel:30750": "2026-12-26",
+  "news_zuel:17075": "2026-12-26",
+  "news_zuel:17845": "2026-12-26",
+  "news_zuel:24666": "2026-12-26",
+  "news_zuel:26690": "2026-12-26",
+  "news_zuel:29760": "2026-12-26",
+  "news_zuel:19965": "2026-12-26",
+  "news_zuel:28512": "2026-12-26",
+  "news_zuel:17833": "2026-12-26",
+  "news_zuel:26962": "2026-12-26",
+  "news_zuel:22501": "2026-12-26",
+  "news_zuel:28122": "2026-12-26",
+  "news_zuel:26827": "2026-12-26",
+  "news_zuel:17930": "2026-12-26",
+  "news_zuel:16348": "2026-12-26",
+  "news_zuel:29938": "2026-12-26",
+  "news_zuel:28290": "2026-12-26",
+  "news_zuel:27032": "2026-12-26",
+  "news_zuel:18409": "2026-12-26",
+  "news_zuel:28620": "2026-12-26",
+  "news_zuel:26851": "2026-12-26",
+  "news_zuel:20832": "2026-12-26",
+  "news_zuel:18996": "2026-12-26",
+  "news_zuel:17157": "2026-12-26",
+  "news_zuel:26107": "2026-12-26",
+  "news_zuel:18713": "2026-12-26",
+  "news_zuel:22622": "2026-12-26",
+  "news_zuel:22167": "2026-12-26",
+  "news_zuel:23470": "2026-12-26",
+  "news_zuel:29809": "2026-12-26",
+  "news_zuel:22995": "2026-12-26",
+  "news_zuel:22766": "2026-12-26",
+  "news_zuel:24811": "2026-12-26",
+  "news_zuel:23324": "2026-12-26",
+  "news_zuel:30674": "2026-12-26",
+  "news_zuel:23679": "2026-12-26",
+  "news_zuel:22936": "2026-12-26",
+  "news_zuel:22206": "2026-12-26",
+  "news_zuel:18817": "2026-12-26",
+  "news_zuel:28858": "2026-12-26",
+  "news_zuel:22527": "2026-12-26",
+  "news_zuel:21013": "2026-12-26",
+  "news_zuel:30606": "2026-12-26",
+  "news_zuel:30206": "2026-12-26",
+  "news_zuel:16778": "2026-12-26",
+  "news_zuel:20835": "2026-12-26",
+  "news_zuel:19749": "2026-12-26",
+  "news_zuel:26501": "2026-12-26",
+  "news_zuel:25259": "2026-12-26",
+  "news_zuel:27663": "2026-12-26",
+  "news_zuel:17217": "2026-12-26",
+  "news_zju:05723b08fc0bd756dffa1974106dae1d": "2026-12-26",
+  "news_zju:d03c91048cdc9a259f82ef91b99020e2": "2026-12-26",
+  "news_zju:76d8d843e121e61eb37105d44c2585db": "2026-12-26",
+  "news_zju:6ee547fd493fade8968e4b6a023852a9": "2026-12-26",
+  "news_zju:244ce1b83938ef12ed584b67b4062961": "2026-12-26",
+  "news_zju:0094a210cbc577af8733396dd6daee68": "2026-12-26",
+  "news_zju:ae48767df8d74b77b58a7859ba2fa4cc": "2026-12-26",
+  "news_zju:9e5bc8c16d7881dab34826288e1005fc": "2026-12-26",
+  "news_zju:cc0dd3665f6b5918534110ec48146b92": "2026-12-26",
+  "news_zju:bfb5e1588060f98d2225c972b3af010f": "2026-12-26",
+  "news_zju:c815f4b579c4f6ba5b68c56be855720e": "2026-12-26",
+  "news_zju:1a380667ea52280a94d34bd5ad08a8a4": "2026-12-26",
+  "news_zju:7bb8614d577e2dce72b5fb514e02d425": "2026-12-26",
+  "news_zju:1ae2be22a6dbb86f0162085a5f0d8da3": "2026-12-26",
+  "news_zju:11ba85ec53c0e0d488babf57c6242ec4": "2026-12-26",
+  "news_zju:9cc17b68631ddeaea023629d2c232f8f": "2026-12-26",
+  "news_zju:d41fdd788c8f1ea463a9bd5febcb183e": "2026-12-26",
+  "news_zju:ad2701ac24cc2d7c7befc54e965cf15e": "2026-12-26",
+  "news_zju:e3ba2e40518051b5e33568054d5c01e4": "2026-12-26",
+  "news_zju:7d5453bccf97217f65cc82f34be48a6a": "2026-12-26",
+  "news_zju:2a3dd00857c145def76fcd914a92f62c": "2026-12-26",
+  "news_zju:44286f8327c6113cdda2f949be2f9f03": "2026-12-26",
+  "news_zju:24266e34aa4d59141ddbfcd06feecc20": "2026-12-26",
+  "news_cuhksz:/job/view/id/470405": "2026-12-26",
+  "news_cuhksz:/job/view/id/470404": "2026-12-26",
+  "news_cuhksz:/job/view/id/470403": "2026-12-26",
+  "news_cuhksz:/job/view/id/470401": "2026-12-26",
+  "news_cuhksz:/job/view/id/470385": "2026-12-26",
+  "news_cuhksz:/job/view/id/470375": "2026-12-26",
+  "news_cuhksz:/job/view/id/470378": "2026-12-26",
+  "news_cuhksz:/job/view/id/470377": "2026-12-26",
+  "news_cuhksz:/job/view/id/470368": "2026-12-26",
+  "news_cuhksz:/job/view/id/470358": "2026-12-26",
+  "news_cuhksz:/job/view/id/470353": "2026-12-26",
+  "news_cuhksz:/job/view/id/470339": "2026-12-26",
+  "news_cuhksz:/job/view/id/470328": "2026-12-26",
+  "news_cuhksz:/job/view/id/470324": "2026-12-26",
+  "news_cuhksz:/job/view/id/470329": "2026-12-26",
+  "news_cuhksz:/job/view/id/470317": "2026-12-26",
+  "news_cuhksz:/job/view/id/470313": "2026-12-26",
+  "news_cuhksz:/job/view/id/470311": "2026-12-26",
+  "news_cuhksz:/job/view/id/470301": "2026-12-26",
+  "news_cuhksz:/job/view/id/470283": "2026-12-26",
+  "news_cuhksz:/job/view/id/470260": "2026-12-26",
+  "news_cuhksz:/job/view/id/470254": "2026-12-26",
+  "news_cuhksz:/job/view/id/470259": "2026-12-26",
+  "news_cuhksz:/job/view/id/470257": "2026-12-26",
+  "news_cuhksz:/job/view/id/470247": "2026-12-26",
+  "news_cuhksz:/job/view/id/470242": "2026-12-26",
+  "news_cuhksz:/job/view/id/470251": "2026-12-26",
+  "news_cuhksz:/job/view/id/470239": "2026-12-26",
+  "news_cuhksz:/job/view/id/470222": "2026-12-26",
+  "news_cuhksz:/job/view/id/470184": "2026-12-26",
+  "news_cuhksz:/job/view/id/470153": "2026-12-26",
+  "news_cuhksz:/job/view/id/470152": "2026-12-26",
+  "news_cuhksz:/job/view/id/470165": "2026-12-26",
+  "news_cuhksz:/job/view/id/470071": "2026-12-26",
+  "news_cuhksz:/job/view/id/470061": "2026-12-26",
+  "news_cuhksz:/job/view/id/470045": "2026-12-26",
+  "news_cuhksz:/job/view/id/470047": "2026-12-26",
+  "news_cuhksz:/job/view/id/470030": "2026-12-26",
+  "news_cuhksz:/job/view/id/470017": "2026-12-26",
+  "news_cuhksz:/job/view/id/470021": "2026-12-26",
+  "news_sufe:277813688826728448": "2026-12-29",
+  "news_sufe:277008583533662208": "2026-12-29",
+  "news_cuhksz:/job/view/id/470423": "2026-12-29",
+  "news_sufe:278539480544186368": "2026-12-30",
+  "news_cuhksz:/job/view/id/470429": "2026-12-30",
+  "news_cuhksz:/job/view/id/470455": "2026-12-31"
+ },
+ "news_ready": [
+  "news_ruc",
+  "news_sufe",
+  "news_dufe",
+  "news_zuel",
+  "news_zju",
+  "news_cuhksz"
+ ],
+ "mac_seen": "2027-01-02T16:29:47",
+ "rules": 2
+}
