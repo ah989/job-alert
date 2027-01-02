@@ -1,0 +1,23 @@
+name: Mac 送来结果
+# 这个文件跟着 Mac 的结果一起推到 mac 分支。推送一到，就启动一轮“盯岗位”。20分钟内刚跑过的就不重复跑。
+on:
+  push:
+    branches: [mac]
+permissions:
+  actions: write
+concurrency:
+  group: mac
+  cancel-in-progress: true
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          last=$(gh run list --workflow watch.yml --limit 1 --json createdAt,status --jq '.[0] | if . == null then 0 elif .status != "completed" then now else (.createdAt | fromdate) end')
+          age=$(( $(date +%s) - ${last%.*} ))
+          echo "上一轮是$((age / 60))分钟前"
+          if [ "$age" -gt 1200 ]; then gh workflow run watch.yml --ref main -f mode=正常跑一轮; echo "已启动一轮"; fi
